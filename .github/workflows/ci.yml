@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
-        skill: [stop-yap, interrogate, ship-release, visual-pass, auto-context, ai-job-application]
+        skill: [stop-yap, interrogate, ship-release, visual-pass, auto-context, ai-job-application, premium-feel]
     runs-on: ${{ matrix.os }}
     defaults:
       run:

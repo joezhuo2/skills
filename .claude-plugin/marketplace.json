@@ -46,6 +46,11 @@
       "name": "linkedin-post-writer",
       "source": "./linkedin-post-writer",
       "description": "Drafts, rewrites and reviews LinkedIn posts: idea first, three hooks, then a body where each section pulls into the next."
+    },
+    {
+      "name": "premium-feel",
+      "source": "./premium-feel",
+      "description": "Designs and builds interfaces that feel premium: landing pages, sites, apps and dashboards, with scripts that check the result."
     }
   ]
 }

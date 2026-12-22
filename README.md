@@ -13,9 +13,10 @@
   <a href="#license">License</a>
 </p>
 
-> Eight Claude Code plugins in one repo. They make Claude talk less, ask first,
-> hand off work, check its own UI, save context, ship releases, apply for jobs
-> and write LinkedIn posts. Install only the ones you want.
+> Nine Claude Code plugins in one repo. They make Claude talk less, ask first,
+> hand off work, design better pages, check its own UI, save context, ship
+> releases, apply for jobs and write LinkedIn posts. Install only the ones you
+> want.
 
 ## Skills
 
@@ -31,6 +32,7 @@ settings.
 | [visual-pass](visual-pass/README.md) | Makes Claude check the UI it just changed | [`visual-pass`](https://www.npmjs.com/package/visual-pass) |
 | [auto-context](auto-context/README.md) | Keeps tool output out of the context window | [`@crystalflux/auto-context`](https://www.npmjs.com/package/@crystalflux/auto-context) |
 | [ai-job-application](ai-job-application/README.md) | Finds postings, scores your fit and tailors your resume | [`ai-job-application`](https://www.npmjs.com/package/ai-job-application) |
+| [premium-feel](premium-feel/README.md) | Designs pages and apps that feel premium | [`premium-feel`](https://www.npmjs.com/package/premium-feel) |
 | [linkedin-post-writer](linkedin-post-writer/README.md) | Drafts and reviews LinkedIn posts | Not on npm |
 
 > [!NOTE]

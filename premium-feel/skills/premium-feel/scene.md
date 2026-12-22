@@ -1,0 +1,74 @@
+# Building the place
+
+## The six layers
+
+| Layer | What goes in it | Cheap way to make it |
+|---|---|---|
+| **Back** | A wall, horizon, room, sky or structure. Never only a gradient | Large mesh with a noise texture lit by the key light, wireframe room, distant repeated shapes in fog |
+| **Ground** | What the thread rests on, with contact shadow and reflected light | Textured plane, rings, tiles, scattered debris, grid |
+| **Thread** | The hero object with three levels of detail (below) | Modelled from parts, not one primitive |
+| **Companions** | 5 to 500 related things at other depths | `InstancedMesh` with random size, rotation and tint |
+| **Foreground** | Something close, blurred, crossing a screen edge | 2 to 6 big instances near the camera, blurred by `aperture` |
+| **Air** | Dust, steam, sparks, haze, light shafts | `Points` with soft round sprites in 2 or 3 sizes, `FogExp2` |
+
+At least once, part of the thread passes in front of a display-size headline without hiding a whole letter. Small text never sits on a busy object.
+
+## Three levels of detail on the thread
+
+1. **Silhouette:** at least 6 distinct parts. Add the parts a maker would need: seams, hinges, feet, screws, cable, handle, vents.
+2. **Edges:** bevel or chamfer everything so edges catch light. A perfect 90 degree edge looks computer-made.
+3. **Surface:** a bump and roughness map on every large face, plus small marks: engraved name, serial line, scale ticks, wear, fingerprints, grain direction.
+
+Make maps in a canvas once, at 512 or 1024 px, and reuse them:
+
+```js
+function surface(size, draw) {
+  const c = Object.assign(document.createElement('canvas'), { width: size, height: size });
+  draw(c.getContext('2d'), size);
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8;
+  return t;
+}
+const speckle = surface(1024, (g, s) => {
+  g.fillStyle = '#808080'; g.fillRect(0, 0, s, s);
+  for (let i = 0; i < 26000; i++) {
+    const v = Math.random() < .5 ? 0 : 255;
+    g.fillStyle = `rgba(${v},${v},${v},${Math.random() * .22})`;
+    g.beginPath(); g.arc(Math.random() * s, Math.random() * s, Math.random() ** 3 * 5 + .4, 0, 7); g.fill();
+  }
+});
+```
+
+Stack at least two scales of noise: broad unevenness and fine grain. One scale looks like static.
+
+## Light
+
+- One key light from the source on the sheet, one weak rim from behind in a different temperature, very low fill. Turn on soft shadows for the key.
+- Metals and gloss need something to reflect: `RoomEnvironment` through `PMREMGenerator`, or a small scene of bright strips. Turn its intensity down to .2 to .5.
+- Emissive parts go above 1 (`color.multiplyScalar(4)`) so bloom comes from them. A glow with nothing glowing inside it looks fake.
+- The light touches its surroundings: put a `PointLight` at the source and let it color the ground, the companions and the text's accent.
+- `ACESFilmicToneMapping` on dark scenes, `NoToneMapping` or `AgXToneMapping` on light ones.
+
+## Color worlds
+
+Each scene has its own color world: background, fog and light change together. Take the colors from the subject's materials at that moment. Neighbouring scenes should differ enough that a tiny thumbnail tells them apart.
+
+## Instruments
+
+One main one, at most two small ones, never more than two in view. A second readout of something the scene already shows is clutter.
+
+Small, true and useful. Pin them to the page margin on the edges and corners.
+
+- A live value that rolls as the scene changes
+- A scale, ruler or timeline with every stop labelled, which you can click to jump, built with the seven parts in [interface.md](interface.md)
+- A thin callout line from a part of the thread to a 1 to 3 word label, following it in 3D
+- A chapter list with the current one bright and the rest dim
+- A custom cursor or hint that names what a click will do here
+
+Every moment of the scroll has something to read or watch: no stretch longer than half a screen of scroll shows one flat color or a scene with no words and no event.
+
+Four instruments with true values beat ten decorative ones. Never invent a statistic to fill a slot.
+
+## Without 3D
+
+The same six layers work with SVG, canvas 2D, photos or CSS. Use at least 4 parallax depths, masks between scenes, one real texture and one shader or canvas for the air.

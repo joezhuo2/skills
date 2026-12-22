@@ -1,0 +1,107 @@
+<h1 align="center">premium-feel</h1>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/premium-feel"><img src="https://img.shields.io/npm/v/premium-feel?logo=npm&color=orange" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/premium-feel"><img src="https://img.shields.io/npm/dt/premium-feel?logo=npm&color=blue" alt="npm downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows | macOS | Linux">
+  <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node-18%2B-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 18+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> •
+  <a href="#what-it-does">What it does</a> •
+  <a href="#usage">Usage</a> •
+  <a href="#files">Files</a> •
+  <a href="#development">Development</a> •
+  <a href="#license">License</a>
+</p>
+
+> premium-feel is a Claude Code skill for interfaces that should look and move
+> like someone cared. Claude picks a direction that only fits your product,
+> builds it, then checks its own work in a browser.
+
+## Install
+
+Pick one. All of them install the same plugin.
+
+- **npx:** nothing stays installed besides the plugin.
+
+  ```bash
+  npx premium-feel
+  ```
+
+- **npm, global:** installs the `premium-feel` command, which you then run once.
+
+  ```bash
+  npm i -g premium-feel
+  ```
+
+  ```bash
+  premium-feel
+  ```
+
+- **Claude Code plugin marketplace:** run these inside Claude Code.
+
+  ```
+  /plugin marketplace add joezhuo2/skills
+  /plugin install premium-feel@joezhuo2
+  ```
+
+Restart Claude Code afterwards. The checks need a browser tool, such as the
+[Playwright MCP server](https://github.com/microsoft/playwright-mcp).
+
+## What it does
+
+| Part | What happens |
+|------|--------------|
+| Direction | Draws one of six options for each of six choices: signature, opening, story, ground, type and interface. Builds of the same product get different draws. |
+| Scene and motion | One object or effect runs through the whole page, and every big movement shows something the text claims. |
+| Small motions | Nothing snaps: the page coasts after you let go of the wheel, links travel, folds open, buttons turn into their answer. |
+| Pictures | Uses your real screenshots and recordings, and names the ones that are missing or too soft. |
+| Apps | Dashboards and tools follow their own, calmer rules. |
+| Checks | Scripts look for overlaps, weak contrast, uneven padding, missing hover, snapping and slow frames. |
+
+> [!TIP]
+> Give it sharp pictures. A window shown across a 1440 px page needs a 2880 px
+> screenshot, and a recording should be at least 1920 px wide.
+
+## Usage
+
+Ask for what you want, and Claude picks the skill up by itself:
+
+```
+make a landing page for the product in this repo
+```
+
+Or call it directly. Add `audit` to review an existing design instead of
+building one:
+
+```
+/premium-feel:premium-feel audit the settings page
+```
+
+## Files
+
+Everything the skill reads is in `skills/premium-feel/`.
+
+| Path | Purpose |
+|------|---------|
+| `SKILL.md` | The procedure Claude follows. |
+| `site.md`, `scene.md`, `motion.md` | Sites, 3D scenes and movement. |
+| `interface.md`, `details.md`, `app.md` | Controls, type, color, speed and app screens. |
+| `audit.md` | How to review an existing design. |
+| `controls.css`, `controls.js`, `glass.js` | Code to start from: buttons, nav, small motions, 3D glass. |
+| `draw.mjs` | Draws the six directions. |
+| `check.js`, `audit.js`, `feel.js`, `speed.js` | The browser checks. |
+
+## Development
+
+```bash
+npm test
+```
+
+## License
+
+[MIT](LICENSE)

@@ -1,0 +1,214 @@
+---
+name: premium-feel
+description: Use when designing, building or improving any user interface that should feel premium, expensive, polished or memorable, in any framework or platform. Covers landing pages, marketing sites, portfolios, scroll stories, web, desktop and mobile apps, dashboards, forms, checkout, onboarding, settings, chat, game menus, widgets and component libraries. Also when something looks simple, flat, generic, cluttered, empty or AI-made, and for spacing, type, color, buttons, navigation, motion, hover effects, transitions or liquid glass. Add the word audit to review instead of build: use it when asked to review, critique or find what is off in an existing design.
+argument-hint: "[audit] [what to build, improve or review]"
+---
+
+# Premium feel
+
+A premium page is a **place with something happening in it**, described in very few words. A generic page is one nice object on an empty gradient with paragraphs beside it.
+
+Detail goes into the scene and into how things move. It never goes into more copy, more labels or more controls. **Rich picture, calm interface:** the scene may be full, what lies on top of it may not.
+
+## Be inventive by default
+
+A correct, tidy, expected result is a failure of this skill. In every project, for the part people will remember:
+
+- Write three signatures from the source you drew in "Draw the direction", drop the one everybody would think of first, and build the one that is **hardest to imagine on another product**.
+- Let it return in new roles: it tells the story, frames a picture, becomes a chart, shapes the buttons, carries the last action.
+- Raise Presence and Motion of a page or scenic app by 1 over what step 0 finds. If they are already 3, the signature gets stranger, not the page fuller.
+- One rule of this skill may be broken on purpose where it makes the idea stronger: name it in the report.
+- **In an app or tool** the invention is one control, view or transition that only this product could have. Everything around it stays familiar, and Motion stays at 1 or lower where people work for hours.
+- The invention reaches the small things: at least one button, fold or slider answers in a way only this product would (Small motions in motion.md).
+- Inventive is not crowded: "Calm" in details.md holds. Budget 3 stays 3, and the product's identity is kept.
+
+**The word "audit"** in the request, or review, critique, "what is off": build nothing, follow [audit.md](audit.md) and stop there.
+
+## 0. What does premium mean for this product?
+
+It means something else in every product. Work it out before choosing anything, without asking the user:
+
+1. **Read what exists**, in this order: the design doc and decisions, project instructions, README, theme or token file, a screenshot of the running app. A new project has only the brief: use that.
+2. **Write one sentence:** "Premium here means ___, because people come to ___ and would be annoyed by ___."
+3. **Set five dials** from evidence, and name the evidence for each:
+
+| Dial | 0 | 3 | Decided by |
+|---|---|---|---|
+| **Presence** | The interface disappears behind the work | The scene is the interface | Is the picture itself the information, or is the user's own content? |
+| **Motion** | Instant, state changes only | Things travel, bend and settle | How many times an hour is this action done? More often means lower |
+| **Density** | One thing on screen | Hundreds of rows | How many items does a real user have open? |
+| **Budget** | Effects are free | Every ms and MB is a promise | What the README boasts about: speed and size, or looks |
+| **Warmth** | Exact, neutral, cool | Material, tactile, characterful | The existing palette, name and tone |
+
+4. **Identity is kept.** The product's own decisions, accent, light source and signature beat every default in this skill. Make them more precise; do not replace them. If this skill contradicts a written decision, follow the decision and mention it.
+5. **Modes get their own dials.** An app with a scenic and a plain layout is set twice, and shares type, accent and icons.
+
+The same word leads to very different work:
+
+| | Banking app | Recipe app | Control room dashboard | Puzzle game menu |
+|---|---|---|---|---|
+| Premium means | You trust the number at once | Your hands are full and it still works | You see the one thing that is wrong from across the room | You want to touch it before you play |
+| Dials P M D B W | 0 1 2 2 1 | 1 1 1 1 3 | 2 1 3 2 0 | 3 3 0 1 3 |
+| Spend the effort on | Figures, alignment, what happens after a tap, error states | Photos, type size, steps that stay on screen | Contrast between normal and wrong, stable positions, live values | Material, sound, springs, transitions into the game |
+| Wrong here | A scene, playful bounces | Small type, hidden steps | Decoration that moves without meaning | A settings list on a grey panel |
+
+These are examples of the method, not styles to copy. **Swap test:** if your sentence and dials would also fit the last product you worked on, read more and write them again.
+
+**A page about a tool is not the tool.** It takes Budget, Warmth, accent and signature from the app, but gets its own Presence, Motion and Density, because it is read once and not used for hours. A text editor may be 0 1 3 3 0 while its landing page is 1 2 1 3 0, before the 1 that "Be inventive" adds to Presence and Motion.
+
+**On a page, Motion counts moments:** 1 is one moment, 2 is two, 3 is three and a traveller between sections. Scroll-driven motion has no duration, so the caps below do not touch it.
+
+**What the dials change in a tool:** Presence 0 or 1 means no stage, no glass and app.md in full. Presence 3 means scene.md and motion.md apply inside an app too. Motion 0 or 1 caps durations at 150 ms. Density 3 uses the row rules in app.md. Budget 3 means measuring startup, memory and frame time before and after, and dropping any effect that costs a visible part of them.
+
+**Any stack, any project.** The rules are about what people see, so they hold for web, mobile, desktop, games and embedded screens. The files are web code:
+
+- **Work with what the project has:** its framework, components, tokens, icons and naming. Put the values from this skill into its theme; do not add a second system beside it, and do not add a dependency for a look.
+- **React, Vue, Svelte, plain HTML:** the css and js files can be used directly or moved into components.
+- **iOS, Android, Flutter, React Native:** rebuild the recipes of controls.css with the platform's own layers, gradients and shadows. Keep the platform's navigation, back gesture, safe areas, text scaling and haptics; hit areas are 44 pt on iOS and 48 dp on Android. Pointer effects become press and drag effects.
+- **Desktop toolkits and game engines** (egui, Qt, WPF, SwiftUI, Unity, Godot): the same recipes in the engine's own drawing. Keep window controls, shortcuts and focus as the system has them; a game also needs every menu to work with a controller.
+- **Outside the browser** glass.js, check.js, audit.js, feel.js and speed.js do not run. Use the project's screenshot and performance tools, or take screenshots by hand, and fill in the table of step 8 from those.
+
+## Draw the direction
+
+Right after step 0 and before the sheet, for a new page, site, campaign, portfolio, story or game menu. Skip it for a tool, an audit, or a change to something that exists.
+
+Your first idea for a brief is the same one every time, and so is your second. Ten good designers would hand in ten different pages. So the starting point is drawn, and your work is to make that draw look inevitable.
+
+1. Run `node <this skill's folder>/draw.mjs <product name>` once and write the six numbers down before you think about the look. It remembers what was drawn for this product on this computer, so other versions, also ones being built right now, get other cells. Without a shell, use the browser tool: `() => Array.from(crypto.getRandomValues(new Uint32Array(6)), (n) => n % 6 + 1)`. Numbers you make up yourself are not random.
+2. Read one cell per column, first number for the first column:
+
+| | Signature comes from | Opening picture | How it is told | Ground | Display type | Interface character |
+|---|---|---|---|---|---|---|
+| 1 | The product's own gesture: how it opens, moves, answers | The picture fills the window, the headline sits in its quiet part | One session from start to end | The product's own ground | Tight, heavy sans | Machined: small radius, bright top edge |
+| 2 | The shape of the logo | The headline is the picture: full width, the product seen through or between the letters | From the whole down to the smallest part | The opposite of the app's theme | Large, regular weight, neutral | Soft: larger radius, wide shadow |
+| 3 | Its smallest part (a line, a row, a tick), many times | Headline along the top edge, the product rises from the bottom, cut off | The old way, then this one | The accent's own family, deep or pale, as a full field | Wide | Flat: ink outlines, no gradients |
+| 4 | The thing it removes or replaces | One detail so close it is almost abstract; the scroll pulls back | The claim, then proof after proof, strongest first | Dark at one end of the page, light at the other | Condensed and tall | Glowing edges on dark bodies, or crisp shadow lines on light |
+| 5 | A true number made physical: its size, time or count | The object in the true middle, short texts at the edges of the window | One item followed through the whole product | The signature's material: paper, metal, glass, cloth, stone | Serif or slab | Cut or notched corners taken from the product |
+| 6 | What the user's hand does: a key, a drag, a command | A band of pictures runs off both sides, the headline stands in a gap | The reader operates each part in turn | Two grounds meeting at an edge that moves with the scroll | Two very different weights of one family | No boxes: type, space and lines; only the main button is solid |
+
+3. Every other rule still holds, and so does the identity: logo, accent and what the product has written down about its **website or brand**. Decisions about the inside of the app (its fonts, its theme, its layout) do not decide the page: the app's typeface stays in the app and its pictures, and the effect the app is known for may appear on the page beside the drawn signature. If a cell breaks a written decision, draw that column again (`draw.mjs <product name> <column>`) and say so. A cell that is difficult or not what you pictured is kept.
+4. Do not open other versions of the same page that lie nearby, and do not repeat one you remember.
+
+## Which kind is it?
+
+| Building | Follow |
+|---|---|
+| A tool whose live picture is the information (Presence 3) | scene.md and motion.md for the stage, [app.md](app.md) for every panel, list and form on top of it. Inside a panel app.md wins; how a panel opens and closes belongs to the stage |
+| Landing page for one object or idea, story, portfolio, campaign | Everything below. Do not open app.md |
+| Site for a company or software with 4 or more features to explain | [site.md](site.md) replaces step 2, unless one 3D or canvas scene fills the window behind the whole page, and says how step 3 applies. The rest applies. Do not open app.md |
+| A screen that watches one thing: a machine, a trip, an order | Everything below, as **Dashboard** |
+| A tool people work in for hours with many items: messages, issues, files, payments, customers, settings, admin | [app.md](app.md) first. It replaces steps 2, 3 and 7. From the sheet, fill in only Materials and Type. Steps 4, 5 and 8 still apply |
+| A phone app | [app.md](app.md) for lists and work, with one screen at a time: one main action within thumb reach, the rest of the page rules only for its first-run and empty screens |
+| A flow: sign-up, checkout, booking, onboarding, a long form | [app.md](app.md), Density 0 or 1. One question or one decision per step, progress and price always visible, answers kept when going back, a clear end state |
+| A small surface: widget, tray window, browser extension, pop-over, watch | [app.md](app.md), with one answer readable in a second, at most 3 blocks, and no nav |
+| Game menu, HUD, kiosk, TV | scene.md and motion.md for menus. A HUD is Presence 0: at the edges, readable over any picture, seen in a glance. Text at least 24 px on a TV |
+| A component library or design system | [details.md](details.md), [interface.md](interface.md) and controls.css, with every state of every part on one page |
+| One part of an existing product | Its own system first. Match the neighbours, improve only what was asked for, and name what else you saw |
+| Something not listed | Step 0, then the row whose user behaves most like yours |
+| A product site with an app behind it | Two separate designs that share only materials, type and accent |
+
+## 1. Fill in this sheet before writing code
+
+Read the files that steps 2 to 5 name for your kind of project first. Then write the sentence and dials from step 0 and the answers, before any code; only the type pick may wait until its candidates are rendered. With site.md, **Thread** is the traveller or the signature wherever it returns, **Place** is the grounds, and **Scenes** are the sections. Every line is required, with two exceptions: a tool at Presence 0 to 2 fills in only Materials and Type, and a change to part of an existing app takes its lines from the app and fills in only what is new.
+
+| Slot | Answer |
+|---|---|
+| **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
+| **Thread** | The one physical thing that is on screen from first pixel to footer, and what it becomes in each scene |
+| **Place** | Where the thread is: ground, back, air, what is in front of the camera |
+| **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
+| **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one hardest to imagine elsewhere: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
+| **Scenes** | 4 to 7. For each: camera position, color world, its one line of copy, and the transform that turns it into the next |
+| **Instruments** | One main live readout or control taken from the subject, and at most two small ones. Never more than two on screen at once |
+| **Pictures** | Every real screenshot, recording and still there is, and the section it goes to. See Pictures in [site.md](site.md) |
+| **Moments** | The big movements of the page, as many as the Motion dial says, from [motion.md](motion.md): what moves, what it turns into, what the scroll does to it |
+| **Small motions** | One line for every link to a place, fold, button, slider, tab and pop-up on the page: what it does between before and after. From the table in [motion.md](motion.md) |
+| **Materials** | Body, mark, fill and action for the interface, from [interface.md](interface.md) |
+| **Type** | Three candidates from the Type part of [details.md](details.md), rendered side by side with the real headline, then the pick, its weight and tracking |
+| **Composition** | Where the headline sits in each scene. Headline left with object right may appear once at most |
+
+If a line would also fit a different product, rewrite it. If the product comes with an obvious setting (a kitchen counter, a desk, a plain studio), write two less obvious places first and choose among the three.
+
+## 2. Build the place
+
+Read [scene.md](scene.md). Every scene ships with all six layers: back, ground, thread, companions, foreground, air. The thread fills 60 to 120% of the viewport height in at least two scenes, cropped by the screen edge in one.
+
+## 3. Make scenes transform
+
+Read [motion.md](motion.md). One stage is fixed behind the whole page and lasts to the footer. Specs, pricing and sign-up happen inside it as the last scenes. Scroll drives the camera and is never locked. The intro takes about 1.5 seconds with no enter screen.
+
+## 4. Build the interface from the same materials
+
+Read [interface.md](interface.md) before drawing any timeline, chart, slider, button, menu or pop-up. Instruments get as much care as the thread.
+
+Buttons and nav start from [controls.css](controls.css): a tested base with depth, all states and a nav that is one object, with [controls.js](controls.js) for the sliding mark, the light that follows the pointer, and everything that must not snap: `coastScroll()` on every site and landing page, `travelLinks()`, `foldDetails()`, `glideSlider()`, `act()`. Set its variables from the material sheet, then change it as "Buttons" and "Nav" in interface.md say.
+
+## 5. Set the small things
+
+Read [details.md](details.md) for spacing, type, color, surfaces, states, forms, window sizes, phone and speed. Set these as CSS variables first, then only use the variables.
+
+## 6. Glass
+
+[glass.js](glass.js) is a tested three.js post pass: a real lens over the live scene, plus bloom, depth blur, speed blur and grain. Paste it as is; its look depends on its constants.
+
+```js
+const glass = createGlass(renderer, { focus: 9, aperture: 0.6 });
+glass.lens.x = distanceToThread;
+glass.lens.z = scrollSpeed;
+glass.render(scene, camera, seconds);
+```
+
+- It owns the pixel ratio and lowers it only when frames are slow. Leave `aperture` out if you never use depth blur.
+- Put `data-glass` on an element with a `border-radius` and no background. Call `glass.refresh()` after adding or removing one. Six at most.
+- `lens.z` from 0 to about 0.4 during fast camera moves, eased back to 0.
+- Light pages: `{ mid: .94, clear: 1, lift: .03, bloom: 0 }`.
+- Glass goes on **controls**: the nav pill, tab bar, main control bar, slider thumb. Panels stay plain.
+- Keep something moving or bright passing behind it. Glass over a flat color is a grey pill.
+- Keep the brightest thing in the scene out from behind its text.
+- Without WebGL: `backdrop-filter: blur(14px) saturate(1.3)` and a 1px border.
+
+In a React project, see the libraries at the end of [interface.md](interface.md) before building controls by hand.
+
+## By page type
+
+- **Landing:** the thread is the product or what it does. One solid button per screen, always the same action.
+- **Dashboard:** the answer is readable in 3 seconds. One showpiece scene shows the live state and *is* data. Everything else is calm, dense and exact. Switching views moves the same showpiece to a new place and size; it does not swap pages. The main controls sit in one glass bar. The main instrument is as rich as the showpiece.
+- **Story:** the thread changes state in every scene and the reader's scroll causes it. One idea per scene, 25 words at most.
+
+## 7. Look at it: add to the scene, take from the interface
+
+Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway through every transition, with every pop-up open, and at 390 px wide. For each one answer:
+
+1. Cover the text. Can you still tell what this product is?
+2. In the **scene**, count things at different depths. Under 8 is unfinished: go back to scene.md. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
+3. Zoom into any 300 px square of the thread. Is there texture, an edge, a mark? Smooth plastic is unfinished.
+4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
+5. Move the pointer slowly and fast over everything that reacts to it, and look at 2x zoom while it is held there. Does it stay as smooth as at rest?
+6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other?
+7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air.
+
+8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
+
+Fix and look again. The first pass usually has too little happening in the picture and too much lying on top of it, so plan for at least two rounds.
+
+## 8. Check it yourself before reporting
+
+The user should never be the one to find overlapping text or a stuttering page. The scripts run with a Playwright tool that accepts a file (`browser_run_code_unsafe` with `filename`), on the page that is already open. Without one, use the browser tool you have: run the `install` function from check.js in the page and call `__probe('')` at each size and scroll position. For contrast, call `__texts()` and `__hide(true)`, take a screenshot, call `__hide(false)`, then `await __contrast(<the PNG as base64>)`; if the tool cannot pass the picture back, calculate the ratios from the colors and say so.
+
+1. **[audit.js](audit.js)** hovers and focuses every kind of control, row and card, and lists text that touches the edge of its fill, uneven padding, reactions that move the layout, things without a reaction, and labels off center. Run it on every view; everything it lists is fixed or explained.
+2. **[feel.js](feel.js)** clicks every kind of link, fold, slider, button and pop-up and lists what changes in a single step: a page that stops dead with the wheel, links that teleport, folds that snap, pictures that jump to the slider, buttons that show nothing after the click. It takes about 40 seconds. It cannot see inside a canvas: try those by hand and take 5 screenshots, 60 ms apart.
+3. **[check.js](check.js)** scrolls through the page at nine window sizes, resizing without a reload, and lists overlapping text, text on controls, cut-off text, sideways scrolling and weak contrast. Copy it next to the page and fill `STATES` with the clicks that open **every** view, tab, menu and pop-up, for example `[], ['text=History'], ['text=Settings', 'text=Delete']`.
+4. Fix the causes, then run all three again. Repeat until every remaining row is one you have looked at in a screenshot and can explain. Mark a deliberate overlap with `data-overlap-ok`.
+5. They cannot see objects inside the 3D scene. Take screenshots at 1440x900, 1280x640, 768x1024 and 390x844 at five scroll positions each, and look for text crossing busy objects.
+6. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
+
+Delete the copies and test screenshots afterwards. The final message names the six numbers drawn and contains this table, filled in from the last run:
+
+| Check | Result |
+|---|---|
+| Window sizes and scroll positions checked | |
+| Views and pop-ups checked | |
+| Problems found, fixed, left (and why) | |
+| Hover, focus and padding check (audit.js): found, fixed, left | |
+| Small motions (feel.js): found, fixed, left | |
+| Frame time at rest and scrolling, before and after tuning | |

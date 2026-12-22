@@ -1,0 +1,31 @@
+{
+  "name": "premium-feel",
+  "version": "0.1.0",
+  "description": "Claude Code skill that designs and builds interfaces that feel premium: landing pages, sites, apps and dashboards, with scripts that check the result.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joezhuo2/skills.git",
+    "directory": "premium-feel"
+  },
+  "bin": {
+    "premium-feel": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    ".claude-plugin"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-plugin",
+    "skill",
+    "design",
+    "landing-page",
+    "animation"
+  ]
+}
