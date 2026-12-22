@@ -10,8 +10,6 @@
 <p align="center">
   <a href="#skills">Skills</a> •
   <a href="#install">Install</a> •
-  <a href="#moving-from-the-old-repos">Moving</a> •
-  <a href="#development">Development</a> •
   <a href="#license">License</a>
 </p>
 
@@ -54,45 +52,6 @@ Then install any skill by name and restart Claude Code:
 
 Most skills also install from a terminal with `npx` and the npm name above.
 Each README has the exact command.
-
-## Moving from the old repos
-
-Each skill used to have its own repo, and those are now archived. An old
-install keeps working but gets no updates.
-
-> [!IMPORTANT]
-> Remove the old copy before you install the new one. With both, the skill's
-> hooks run twice.
-
-```bash
-claude plugin uninstall stop-yap@stop-yap
-claude plugin marketplace remove stop-yap
-claude plugin marketplace add joezhuo2/skills
-claude plugin install stop-yap@joezhuo2
-```
-
-The old marketplace name is the same as the skill's name.
-
-## Development
-
-Every folder is a separate plugin with its own version, changelog and tests.
-
-```bash
-cd stop-yap
-npm test
-```
-
-To release one, bump `package.json` and `.claude-plugin/plugin.json`, add a
-`CHANGELOG.md` entry, commit, then publish from its folder and push a tag named
-`<folder>-v<version>`:
-
-```bash
-npm publish
-git tag stop-yap-v0.1.5
-git push origin stop-yap-v0.1.5
-```
-
-The tag creates the GitHub release.
 
 ## License
 
