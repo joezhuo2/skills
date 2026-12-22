@@ -1,0 +1,8 @@
+{
+  "name": "auto-context",
+  "version": "0.1.0",
+  "description": "Keeps tool output out of the context window: caps large Bash output, maps repo symbols with /repo-map, and hands a session off with /handoff.",
+  "author": { "name": "joezhuo2" },
+  "repository": "https://github.com/joezhuo2/auto-context",
+  "license": "MIT"
+}
