@@ -1,4 +1,9 @@
 .DS_Store
 node_modules/
-auto-context/
-!/auto-context/
+*.tgz
+/auto-context/out/
+/auto-context/map.md
+/auto-context/goals.md
+/auto-context/decisions.md
+/auto-context/files.md
+/auto-context/next.md

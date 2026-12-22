@@ -2,20 +2,42 @@ name: CI
 
 on:
   push:
-    branches: ['**']
-    tags: ['v*']
+    branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
-  check:
-    runs-on: windows-latest
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        skill: [stop-yap, interrogate, ship-release, visual-pass, auto-context, ai-job-application]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: ${{ matrix.skill }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-      - name: Parse PowerShell scripts
+          node-version: 22
+      - run: npm test
+
+  delegate-skills:
+    runs-on: windows-latest
+    defaults:
+      run:
         shell: pwsh
+        working-directory: delegate-skills
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Parse PowerShell scripts
         run: |
           $bad = 0
           Get-ChildItem skills -Recurse -Filter *.ps1 | ForEach-Object {
@@ -25,7 +47,6 @@ jobs:
           }
           if ($bad) { exit 1 }
       - name: CLI smoke test
-        shell: pwsh
         run: |
           node --check bin/cli.js
           $env:CLAUDE_CONFIG_DIR = Join-Path $env:RUNNER_TEMP 'claude'
@@ -44,34 +65,4 @@ jobs:
           if ((node hooks/level.js) -match 'copilot, claude|orchestrator') { throw 'level hook did not drop claude' }
           node bin/cli.js status
           node bin/cli.js uninstall
-      - name: Versions match
-        shell: pwsh
-        run: |
-          $v = (Get-Content package.json -Raw | ConvertFrom-Json).version
-          $p = (Get-Content .claude-plugin/plugin.json -Raw | ConvertFrom-Json).version
-          if ($v -ne $p) { throw "package.json $v != plugin.json $p" }
-          if ($env:GITHUB_REF_TYPE -eq 'tag' -and $env:GITHUB_REF_NAME -ne "v$v") { throw "tag $env:GITHUB_REF_NAME != v$v" }
-          if (-not (Select-String -Path CHANGELOG.md -Pattern "^## $([regex]::Escape($v))$" -Quiet)) { throw "CHANGELOG.md has no '## $v' section" }
       - run: npm pack --dry-run
-
-  release:
-    needs: check
-    if: startsWith(github.ref, 'refs/tags/v')
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-      - name: Create or update GitHub release
-        env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
-        run: |
-          awk -v v="## ${TAG#v}" '$0==v{f=1;next} /^## /{f=0} f' CHANGELOG.md > notes.md
-          npm pack
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release edit "$TAG" --notes-file notes.md
-            gh release upload "$TAG" delegate-skills-*.tgz --clobber
-          else
-            gh release create "$TAG" delegate-skills-*.tgz --title "$TAG" --notes-file notes.md --verify-tag
-          fi

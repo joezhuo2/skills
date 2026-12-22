@@ -1,0 +1,51 @@
+{
+  "name": "joezhuo2",
+  "owner": {
+    "name": "joezhuo2"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by joezhuo2."
+  },
+  "plugins": [
+    {
+      "name": "stop-yap",
+      "source": "./stop-yap",
+      "description": "Keeps every reply to one sentence per point. Toggle with /stop-yap."
+    },
+    {
+      "name": "interrogate",
+      "source": "./interrogate",
+      "description": "Makes Claude ask clarifying questions and confirm its design before implementing. Set the mode with /interrogate."
+    },
+    {
+      "name": "delegate-skills",
+      "source": "./delegate-skills",
+      "description": "Delegate light/medium tasks to Codex, Kiro, Gemini, Qwen Code and Copilot CLIs, or to Claude subagents on the model that fits, gated on plan and usage."
+    },
+    {
+      "name": "ship-release",
+      "source": "./ship-release",
+      "description": "Ships a release end to end: bump manifests, changelog, README badges, tag, GitHub release, npm publish and check."
+    },
+    {
+      "name": "visual-pass",
+      "source": "./visual-pass",
+      "description": "Makes Claude visually verify UI work at the lowest token cost. Run a pass with /visual-pass light|full|ultra."
+    },
+    {
+      "name": "auto-context",
+      "source": "./auto-context",
+      "description": "Keeps tool output out of the context window. Commands: /repo-map, /handoff."
+    },
+    {
+      "name": "ai-job-application",
+      "source": "./ai-job-application",
+      "description": "Job-application assistant. Run /ai-job-application:setup to create your project folder."
+    },
+    {
+      "name": "linkedin-post-writer",
+      "source": "./linkedin-post-writer",
+      "description": "Drafts, rewrites and reviews LinkedIn posts: idea first, three hooks, then a body where each section pulls into the next."
+    }
+  ]
+}

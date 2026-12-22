@@ -1,0 +1,32 @@
+name: Release
+
+on:
+  push:
+    tags: ['*-v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check versions, test and create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          skill="${GITHUB_REF_NAME%-v*}"
+          version="${GITHUB_REF_NAME##*-v}"
+          cd "$skill"
+          for file in package.json .claude-plugin/plugin.json; do
+            [ -f "$file" ] || continue
+            found="$(jq -r .version "$file")"
+            [ "$found" = "$version" ] || { echo "::error::$skill/$file is at $found, not $version"; exit 1; }
+          done
+          if [ -f package.json ]; then npm test --if-present; fi
+          awk -v v="$version" '/^## /{f=($2==v||$2=="["v"]");next} f' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          gh release create "$GITHUB_REF_NAME" --title "$skill v$version" --notes-file "$RUNNER_TEMP/notes.md" --verify-tag
