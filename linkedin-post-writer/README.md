@@ -1,0 +1,90 @@
+<h1 align="center">linkedin-post-writer</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows, macOS, Linux">
+  <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> •
+  <a href="#features">Features</a> •
+  <a href="#usage">Usage</a> •
+  <a href="#make-it-yours">Make it yours</a> •
+  <a href="#development">Development</a> •
+  <a href="#license">License</a>
+</p>
+
+> linkedin-post-writer is a Claude Code skill that drafts, rewrites and reviews
+> LinkedIn posts. It looks for an interesting idea before it touches the
+> wording, writes three different hooks, and checks that every section gives
+> the reader a reason to open the next one.
+
+> [!IMPORTANT]
+> The voice rules and hook examples are Joe's. The structure works for anyone,
+> but [swap in your own voice](#make-it-yours) before you post with it.
+
+## Install
+
+Run these inside Claude Code, then restart it:
+
+```
+/plugin marketplace add joezhuo2/skills
+/plugin install linkedin-post-writer@joezhuo2
+```
+
+## Features
+
+- **Idea first.** A hook has to pass five checks, such as "why should I care?",
+  before its wording is polished.
+- **Three hooks.** You get the draft with the strongest hook in place, plus two
+  others in different shapes.
+- **Flow check.** Each section answers the question the last one raised, then
+  raises the next.
+- **Made for phones.** No block runs past four lines on a narrow screen.
+- **True to what happened.** It asks for missing facts, marks guesses as
+  guesses, and never inflates a number.
+
+## Usage
+
+Ask in plain words and the skill loads by itself:
+
+```
+Write a LinkedIn post about how I cut my editor's startup time
+```
+
+```
+Review this hook: "I built a faster text editor."
+```
+
+Or call it directly:
+
+```
+/linkedin-post-writer:linkedin-post-writer
+```
+
+> [!TIP]
+> Read the draft out loud before posting, and fix any line you trip over.
+
+## Make it yours
+
+Fork the repo and edit
+[`SKILL.md`](skills/linkedin-post-writer/SKILL.md):
+
+| Section | What to change |
+| --- | --- |
+| Front matter and text | Replace "Joe" with your name |
+| Hooks | Replace the rated examples with hooks you liked and disliked |
+| Voice | Replace the rules with how you write |
+
+## Development
+
+Try local changes without installing:
+
+```bash
+claude --plugin-dir .
+```
+
+## License
+
+[MIT](LICENSE)

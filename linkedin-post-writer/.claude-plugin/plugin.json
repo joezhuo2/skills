@@ -1,0 +1,8 @@
+{
+  "name": "linkedin-post-writer",
+  "version": "0.1.0",
+  "description": "Use when drafting, rewriting or reviewing a LinkedIn post or its hook: finds an interesting idea first, writes 3 hooks, keeps each section pulling into the next, then reminds you to read it aloud.",
+  "author": { "name": "joezhuo2" },
+  "repository": "https://github.com/joezhuo2/skills/tree/main/linkedin-post-writer",
+  "license": "MIT"
+}
