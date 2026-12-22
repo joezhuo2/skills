@@ -10,8 +10,8 @@ const [cmd = 'install', arg] = process.argv.slice(2);
 
 if (cmd === 'install') {
   for (const step of [
-    'claude plugin marketplace add joezhuo2/auto-context',
-    'claude plugin install auto-context@auto-context',
+    'claude plugin marketplace add joezhuo2/skills',
+    'claude plugin install auto-context@joezhuo2',
   ]) {
     console.log(`> ${step}`);
     try {

@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows | macOS | Linux">
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node-18%2B-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 18+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/visual-pass-skill?color=green" alt="license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
 </p>
 
 <p align="center">
@@ -52,14 +52,8 @@ plugin costs nothing until you run `/visual-pass`.
 - **Claude Code plugin marketplace:** run these inside Claude Code.
 
   ```
-  /plugin marketplace add joezhuo2/visual-pass-skill
-  /plugin install visual-pass@visual-pass
-  ```
-
-- **Straight from GitHub:** no npm registry needed.
-
-  ```bash
-  npx github:joezhuo2/visual-pass-skill
+  /plugin marketplace add joezhuo2/skills
+  /plugin install visual-pass@joezhuo2
   ```
 
 The npx and npm installers run the two marketplace commands for you through
@@ -72,17 +66,17 @@ Without one, Claude says so and stops; it does not install anything.
 ### Updates
 
 ```bash
-claude plugin marketplace update visual-pass
+claude plugin marketplace update joezhuo2
 ```
 
 ```bash
-claude plugin update visual-pass@visual-pass
+claude plugin update visual-pass@joezhuo2
 ```
 
 ### Uninstall
 
 ```bash
-claude plugin uninstall visual-pass@visual-pass
+claude plugin uninstall visual-pass@joezhuo2
 ```
 
 Delete `~/.claude/.visual-pass.json` too if you had turned auto on.
@@ -183,7 +177,7 @@ session and nothing after that. Auto is off by default and can never be
 | Pass instructions and auto hook | `hooks/visual-pass.js` |
 | Hook registration | `hooks/hooks.json` |
 | Slash command | `commands/visual-pass.md` |
-| Plugin and marketplace manifests | `.claude-plugin/` |
+| Plugin manifest | `.claude-plugin/` |
 | npx / npm installer | `bin/install.js` |
 
 If `CLAUDE_CONFIG_DIR` is set, the settings file lives there instead of
@@ -220,24 +214,19 @@ claude --plugin-dir . -p "/visual-pass:visual-pass"        # run the command fro
 ### Releasing
 
 Bump the version in `package.json` and `.claude-plugin/plugin.json`, add a
-`CHANGELOG.md` entry, then push a matching `v*` tag. GitHub Actions runs
-`npm test`, checks the tag matches `package.json`, publishes to npm with
-provenance (skipped if that version is already on npm) and creates the
-GitHub release.
+`CHANGELOG.md` entry and commit. Then publish from this folder and push a
+matching tag. The tag creates the GitHub release.
 
 ```bash
-git tag v0.1.1
-git push origin v0.1.1
+npm publish
+git tag visual-pass-v0.1.1
+git push origin visual-pass-v0.1.1
 ```
-
-CI publishing needs an npm automation token saved as the `NPM_TOKEN`
-repository secret. Without it, publish by hand with `npm publish` before
-pushing the tag.
 
 ## Contributing
 
 Issues and pull requests are welcome at
-[joezhuo2/visual-pass-skill](https://github.com/joezhuo2/visual-pass-skill).
+[joezhuo2/skills](https://github.com/joezhuo2/skills).
 Keep changes small and run `npm test` before you open one.
 
 ## License

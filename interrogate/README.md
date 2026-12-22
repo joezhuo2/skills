@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows | macOS | Linux">
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node-18%2B-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 18+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/interrogate-skill?color=green" alt="license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
 </p>
 
 <p align="center">
@@ -56,14 +56,8 @@ Pick one. All of them install the same plugin, and interrogate is on in
 - **Claude Code plugin marketplace:** run these inside Claude Code.
 
   ```
-  /plugin marketplace add joezhuo2/interrogate-skill
-  /plugin install interrogate@interrogate
-  ```
-
-- **Straight from GitHub:** no npm registry needed.
-
-  ```bash
-  npx github:joezhuo2/interrogate-skill
+  /plugin marketplace add joezhuo2/skills
+  /plugin install interrogate@joezhuo2
   ```
 
 The npx and npm installers run the two marketplace commands for you through
@@ -72,17 +66,17 @@ the `claude` CLI, so it has to be on your `PATH`.
 ### Updates
 
 ```bash
-claude plugin marketplace update interrogate
+claude plugin marketplace update joezhuo2
 ```
 
 ```bash
-claude plugin update interrogate@interrogate
+claude plugin update interrogate@joezhuo2
 ```
 
 ### Uninstall
 
 ```bash
-claude plugin uninstall interrogate@interrogate
+claude plugin uninstall interrogate@joezhuo2
 ```
 
 Delete `~/.claude/.interrogate.json` too if you had changed the mode.
@@ -250,7 +244,7 @@ node bench/run.js destructive,choices                   # a subset of tasks
 | Rules and mode script | `hooks/interrogate.js` |
 | Hook registration | `hooks/hooks.json` |
 | Slash command | `commands/interrogate.md` |
-| Plugin and marketplace manifests | `.claude-plugin/` |
+| Plugin manifest | `.claude-plugin/` |
 | npx / npm installer | `bin/install.js` |
 | Benchmark | `bench/run.js`, results in `bench/results/` |
 
@@ -287,24 +281,19 @@ it back.
 ### Releasing
 
 Bump the version in `package.json` and `.claude-plugin/plugin.json`, add a
-`CHANGELOG.md` entry, then push a matching `v*` tag. GitHub Actions runs
-`npm test`, checks the tag matches `package.json`, publishes to npm with
-provenance (skipped if that version is already on npm) and creates the
-GitHub release.
+`CHANGELOG.md` entry and commit. Then publish from this folder and push a
+matching tag. The tag creates the GitHub release.
 
 ```bash
-git tag v0.1.1
-git push origin v0.1.1
+npm publish
+git tag interrogate-v0.1.1
+git push origin interrogate-v0.1.1
 ```
-
-CI publishing needs an npm automation token saved as the `NPM_TOKEN`
-repository secret. Without it, publish by hand with `npm publish` before
-pushing the tag.
 
 ## Contributing
 
 Issues and pull requests are welcome at
-[joezhuo2/interrogate-skill](https://github.com/joezhuo2/interrogate-skill).
+[joezhuo2/skills](https://github.com/joezhuo2/skills).
 Keep changes small and run `npm test` before you open one.
 
 ## License

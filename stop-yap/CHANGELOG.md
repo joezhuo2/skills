@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.5] - 2026-12-22
+
+### Changed
+
+- Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills). The installer now installs `stop-yap@joezhuo2`; remove an older copy first with `claude plugin uninstall stop-yap@stop-yap`.
+
 ## [0.1.4] - 2026-11-11
 
 ### Added

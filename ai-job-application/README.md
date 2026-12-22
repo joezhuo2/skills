@@ -48,21 +48,22 @@ GitHub CLI (`gh`).
   command, which creates the same folder.
 
   ```
-  /plugin install ai-job-application --marketplace joezhuo2/ai-job-application
+  /plugin install ai-job-application --marketplace joezhuo2/skills
   /ai-job-application:setup
   ```
 
   On Claude Code older than 2.1.275, install in two steps:
 
   ```
-  /plugin marketplace add joezhuo2/ai-job-application
-  /plugin install ai-job-application@ai-job-application
+  /plugin marketplace add joezhuo2/skills
+  /plugin install ai-job-application@joezhuo2
   ```
 
 - **git:** clone the repo and copy the blank profile.
 
   ```bash
-  git clone https://github.com/joezhuo2/ai-job-application
+  git clone https://github.com/joezhuo2/skills
+  cd skills/ai-job-application
   ```
 
   ```bash

@@ -1,13 +1,37 @@
 {
   "name": "@crystalflux/auto-context",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Claude Code plugin that keeps tool output out of the context window: caps large Bash output, maps repo symbols, and hands a session off to a fresh one.",
-  "bin": { "auto-context": "bin/cli.js" },
-  "files": ["bin", "hooks", "lib", "commands", ".claude-plugin"],
-  "scripts": { "test": "node test.js" },
-  "engines": { "node": ">=20" },
-  "keywords": ["claude-code", "claude", "plugin", "context", "tokens"],
-  "repository": "github:joezhuo2/auto-context",
-  "publishConfig": { "access": "public" },
+  "bin": {
+    "auto-context": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "hooks",
+    "lib",
+    "commands",
+    ".claude-plugin"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "plugin",
+    "context",
+    "tokens"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joezhuo2/skills.git",
+    "directory": "auto-context"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "license": "MIT"
 }

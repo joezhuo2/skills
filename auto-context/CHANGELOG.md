@@ -6,6 +6,12 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-22
+
+### Changed
+
+- Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills). The installer now installs `auto-context@joezhuo2`; remove an older copy first with `claude plugin uninstall auto-context@auto-context`.
+
 ## [0.1.0] - 2026-11-21
 
 ### Added

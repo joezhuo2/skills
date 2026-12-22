@@ -3,10 +3,9 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/delegate-skills"><img src="https://img.shields.io/npm/v/delegate-skills?logo=npm&color=orange" alt="npm"></a>
   <a href="https://www.npmjs.com/package/delegate-skills"><img src="https://img.shields.io/npm/dt/delegate-skills?logo=npm&color=blue" alt="downloads"></a>
-  <a href="https://github.com/joezhuo2/delegate-skills/releases/latest"><img src="https://img.shields.io/github/v/release/joezhuo2/delegate-skills?logo=github" alt="release"></a>
-  <a href="https://github.com/joezhuo2/delegate-skills/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/joezhuo2/delegate-skills/ci.yml?branch=claude%2Fchanges&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
+  <a href="https://github.com/joezhuo2/skills/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/joezhuo2/skills/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
   <img src="https://img.shields.io/badge/platform-Windows-lightgrey" alt="platform: Windows">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/delegate-skills?color=green" alt="license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
 </p>
 
 <p align="center">
@@ -46,8 +45,8 @@ npx delegate-skills install
 Or as a Claude Code plugin:
 
 ```
-/plugin marketplace add joezhuo2/delegate-skills
-/plugin install delegate-skills@delegate-skills
+/plugin marketplace add joezhuo2/skills
+/plugin install delegate-skills@joezhuo2
 ```
 
 Use one method, not both: with both, each session gets the level message twice.
@@ -230,20 +229,14 @@ CLAUDE_CONFIG_DIR=$(mktemp -d) node bin/cli.js install
 
 ### Releasing
 
-Bump the version in `package.json`, `.claude-plugin/plugin.json` and
-`.claude-plugin/marketplace.json`, add a `CHANGELOG.md` entry, commit, then
-push a tag:
-
-```bash
-git tag v0.1.5
-git push origin v0.1.5
-```
-
-When CI passes on the tag, it creates (or updates) the GitHub release with the
-changelog entry and the npm tarball attached. Publish to npm by hand:
+Bump the version in `package.json` and `.claude-plugin/plugin.json`, add a
+`CHANGELOG.md` entry and commit. Then publish from this folder and push a
+matching tag. The tag creates the GitHub release.
 
 ```bash
 npm publish
+git tag delegate-skills-v0.1.6
+git push origin delegate-skills-v0.1.6
 ```
 
 ## License

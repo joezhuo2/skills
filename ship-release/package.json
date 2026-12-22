@@ -1,11 +1,12 @@
 {
   "name": "ship-release-skill",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Claude Code skill that ships a release: bump manifests, changelog, README badges, tag, GitHub release, npm publish and check.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/joezhuo2/ship-release-skill.git"
+    "url": "git+https://github.com/joezhuo2/skills.git",
+    "directory": "ship-release"
   },
   "bin": {
     "ship-release-skill": "bin/install.js"

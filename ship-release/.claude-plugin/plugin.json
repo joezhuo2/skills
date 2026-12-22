@@ -1,8 +1,8 @@
 {
   "name": "ship-release",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Ships a release end to end: bump manifests, changelog, README badges, tag, GitHub release, npm publish and check.",
   "author": { "name": "joezhuo2" },
-  "repository": "https://github.com/joezhuo2/ship-release-skill",
+  "repository": "https://github.com/joezhuo2/skills/tree/main/ship-release",
   "license": "MIT"
 }

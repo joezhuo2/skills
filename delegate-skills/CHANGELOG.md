@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills).
+
 ## 0.1.5
 
 - New worker: `claude-delegate`. The main Claude session acts as orchestrator and chooses per task between an external worker and a native Claude subagent, run on the model that fits: Haiku (boilerplate, docs), Sonnet (medium features), Opus (large features, refactors, subtle bugs), Fable (hardest work only).

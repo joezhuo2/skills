@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows | macOS | Linux">
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node-18%2B-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 18+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/stop-yap?color=green" alt="license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
 </p>
 
 <p align="center">
@@ -52,14 +52,8 @@ you restart Claude Code.
 - **Claude Code plugin marketplace:** run these inside Claude Code.
 
   ```
-  /plugin marketplace add joezhuo2/stop-yap
-  /plugin install stop-yap@stop-yap
-  ```
-
-- **Straight from GitHub:** no npm registry needed.
-
-  ```bash
-  npx github:joezhuo2/stop-yap
+  /plugin marketplace add joezhuo2/skills
+  /plugin install stop-yap@joezhuo2
   ```
 
 The npx and npm installers run the two marketplace commands for you through
@@ -68,17 +62,17 @@ the `claude` CLI, so it has to be on your `PATH`.
 ### Updates
 
 ```bash
-claude plugin marketplace update stop-yap
+claude plugin marketplace update joezhuo2
 ```
 
 ```bash
-claude plugin update stop-yap@stop-yap
+claude plugin update stop-yap@joezhuo2
 ```
 
 ### Uninstall
 
 ```bash
-claude plugin uninstall stop-yap@stop-yap
+claude plugin uninstall stop-yap@joezhuo2
 ```
 
 Delete `~/.claude/.stop-yap-off` too if you had turned stop-yap off.
@@ -208,7 +202,7 @@ node bench/session.js
 | Rules and toggle script | `hooks/stop-yap.js` |
 | Hook registration | `hooks/hooks.json` |
 | Slash command | `commands/stop-yap.md` |
-| Plugin and marketplace manifests | `.claude-plugin/` |
+| Plugin manifest | `.claude-plugin/` |
 | npx / npm installer | `bin/install.js` |
 
 If `CLAUDE_CONFIG_DIR` is set, the flag lives there instead of `~/.claude`.
@@ -241,20 +235,20 @@ back.
 
 ### Releasing
 
-Bump the version in `package.json` and `.claude-plugin/plugin.json`, then
-publish and tag. Pushing a `v*` tag runs `npm test` in GitHub Actions and
-creates the GitHub release when it passes.
+Bump the version in `package.json` and `.claude-plugin/plugin.json`, add a
+`CHANGELOG.md` entry and commit. Then publish from this folder and push a
+matching tag. The tag creates the GitHub release.
 
 ```bash
 npm publish
-git tag v0.1.4
-git push origin v0.1.4
+git tag stop-yap-v0.1.5
+git push origin stop-yap-v0.1.5
 ```
 
 ## Contributing
 
 Issues and pull requests are welcome at
-[joezhuo2/stop-yap](https://github.com/joezhuo2/stop-yap). Keep changes small
+[joezhuo2/skills](https://github.com/joezhuo2/skills). Keep changes small
 and run `npm test` before you open one.
 
 ## License

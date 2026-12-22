@@ -2,8 +2,8 @@
 const { execSync } = require('child_process');
 
 for (const cmd of [
-  'claude plugin marketplace add joezhuo2/visual-pass-skill',
-  'claude plugin install visual-pass@visual-pass',
+  'claude plugin marketplace add joezhuo2/skills',
+  'claude plugin install visual-pass@joezhuo2',
 ]) {
   console.log(`> ${cmd}`);
   try {

@@ -1,13 +1,12 @@
 <h1 align="center">auto-context</h1>
 
 <p align="center">
-  <a href="https://github.com/joezhuo2/auto-context/releases/latest"><img src="https://img.shields.io/github/v/release/joezhuo2/auto-context?logo=github&color=orange" alt="release"></a>
   <a href="https://www.npmjs.com/package/@crystalflux/auto-context"><img src="https://img.shields.io/npm/v/%40crystalflux%2Fauto-context?logo=npm&color=blue" alt="npm"></a>
-  <a href="https://github.com/joezhuo2/auto-context/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/joezhuo2/auto-context/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
+  <a href="https://github.com/joezhuo2/skills/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/joezhuo2/skills/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows | macOS | Linux">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/node-20%2B-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 20+">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/auto-context?color=green" alt="license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
 </p>
 
 <p align="center">
@@ -37,8 +36,8 @@ This runs the two Claude Code commands below for you. You can also run them
 yourself inside Claude Code:
 
 ```
-/plugin marketplace add joezhuo2/auto-context
-/plugin install auto-context@auto-context
+/plugin marketplace add joezhuo2/skills
+/plugin install auto-context@joezhuo2
 ```
 
 Restart Claude Code afterwards. auto-context needs Node 20 or later and a
@@ -179,23 +178,13 @@ claude --plugin-dir /path/to/auto-context
 ### Releasing
 
 Bump the version in `package.json` and `.claude-plugin/plugin.json`, add a
-`CHANGELOG.md` entry, and push to `main`.
-
-When CI passes on `main` and the version in `package.json` has no tag yet, CI
-creates the tag and starts the Release workflow. A tag pushed with
-`GITHUB_TOKEN` does not start workflows, so CI starts it directly.
-
-`.github/workflows/release.yml` runs the tests, checks that both manifests
-match the tag, packs the npm tarball and attaches it to a **draft** release.
-A second job downloads the tarball from the draft, installs it, and runs
-`auto-context map` with it. If that works, the workflow publishes the release
-and marks it latest. If it fails, the draft stays a draft: re-run the failed
-jobs from the Actions tab.
-
-npm is published by hand, from the same commit:
+`CHANGELOG.md` entry and commit. Then publish from this folder and push a
+matching tag. The tag creates the GitHub release.
 
 ```bash
 npm publish
+git tag auto-context-v0.1.1
+git push origin auto-context-v0.1.1
 ```
 
 ### Tests
@@ -207,7 +196,7 @@ npm test   # output cap, saved files and cleanup, the hook's JSON, the map for f
 ### Layout
 
 ```
-.claude-plugin/     plugin.json and marketplace.json
+.claude-plugin/     plugin.json
 bin/cli.js          install (default), map, init
 commands/           handoff.md, repo-map.md
 hooks/
@@ -218,7 +207,6 @@ lib/
   dir.js            repo root and the auto-context/ directory
   map.js            file list and symbol patterns
 test.js             all tests
-.github/workflows/  ci.yml (tests on push and PR, tags new versions), release.yml (draft, check, publish)
 ```
 
 ## Contributing

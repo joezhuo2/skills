@@ -2,8 +2,8 @@
 const { execSync } = require('child_process');
 
 for (const cmd of [
-  'claude plugin marketplace add joezhuo2/stop-yap',
-  'claude plugin install stop-yap@stop-yap',
+  'claude plugin marketplace add joezhuo2/skills',
+  'claude plugin install stop-yap@joezhuo2',
 ]) {
   console.log(`> ${cmd}`);
   try {

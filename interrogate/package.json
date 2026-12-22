@@ -1,11 +1,12 @@
 {
   "name": "interrogate-skill",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Claude Code plugin that makes Claude ask clarifying questions and confirm its design before implementing. Modes: lite, full, ultra.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/joezhuo2/interrogate-skill.git"
+    "url": "git+https://github.com/joezhuo2/skills.git",
+    "directory": "interrogate"
   },
   "bin": {
     "interrogate-skill": "bin/install.js"

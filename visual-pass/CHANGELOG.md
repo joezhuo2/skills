@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.1] - 2026-12-22
+
+### Changed
+
+- Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills). The installer now installs `visual-pass@joezhuo2`; remove an older copy first with `claude plugin uninstall visual-pass@visual-pass`.
+
 ## [0.1.0] - 2026-11-11
 
 ### Added

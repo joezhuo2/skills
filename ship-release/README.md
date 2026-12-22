@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows | macOS | Linux">
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node-18%2B-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 18+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/ship-release-skill?color=green" alt="license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
 </p>
 
 <p align="center">
@@ -46,8 +46,8 @@ Pick one. All of them install the same plugin.
 - **Claude Code plugin marketplace:** run these inside Claude Code.
 
   ```
-  /plugin marketplace add joezhuo2/ship-release-skill
-  /plugin install ship-release@ship-release
+  /plugin marketplace add joezhuo2/skills
+  /plugin install ship-release@joezhuo2
   ```
 
 Restart Claude Code afterwards. The skill needs `git` and the
@@ -99,7 +99,7 @@ Or call the skill directly:
 | Path | Purpose |
 |------|---------|
 | `skills/ship-release/SKILL.md` | The release procedure Claude follows. |
-| `.claude-plugin/` | Plugin manifest and marketplace entry. |
+| `.claude-plugin/` | Plugin manifest. |
 | `bin/install.js` | The `npx ship-release-skill` installer. |
 | `test.js` | Self-test: versions agree and the skill is well formed. |
 

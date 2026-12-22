@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-22
+
+### Changed
+
+- Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills).
+
 ## [0.1.5] - 2026-11-17
 
 ### Added

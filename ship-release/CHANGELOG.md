@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.7] - 2026-12-22
+
+### Changed
+
+- Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills). The installer now installs `ship-release@joezhuo2`; remove an older copy first with `claude plugin uninstall ship-release@ship-release`.
+
 ## [0.1.6] - 2026-12-21
 
 ### Added
