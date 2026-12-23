@@ -6,7 +6,9 @@ Studied: Stripe, Vercel, Mercury and Apple product pages. Take the methods, not 
 
 ## One signature, used everywhere
 
-Pick one thing made for this brand and let it do all the decorating:
+Pick one thing made for this brand and let it do all the decorating. It has a body, as in [scene.md](scene.md), fills the hero or stands in it as its largest thing, and returns at 60% of the window height or more in at least two later sections, doing something else each time: it opens into the product, comes apart into the features, closes into the download.
+
+**Screenshots are what it delivers, never the signature.** A page of sharp captures, large headlines and a clever edge between them is a tidy page nobody remembers. These are ways to look, not replacements for the body:
 
 - **A living form** that crosses the hero, runs off an edge and passes behind the headline. Its colors come back later as the ground behind product pictures (Stripe).
 - **One way of drawing:** every illustration, down to a two-bar chart or a switch, made with the same light, blur and two or three tones (Mercury).

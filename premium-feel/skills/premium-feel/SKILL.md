@@ -15,6 +15,7 @@ Detail goes into the scene and into how things move. It never goes into more cop
 A correct, tidy, expected result is a failure of this skill. In every project, for the part people will remember:
 
 - Write three signatures from the source you drew in "Draw the direction", drop the one everybody would think of first, and build the one that is **hardest to imagine on another product**.
+- On a page it has a **body**: something built and lit that could stand in a room. See "A signature has a body" in [scene.md](scene.md). A line, a glow, an edge between two grounds, a ruler, a big number or a screenshot is not one.
 - Let it return in new roles: it tells the story, frames a picture, becomes a chart, shapes the buttons, carries the last action.
 - Raise Presence and Motion of a page or scenic app by 1 over what step 0 finds. If they are already 3, the signature gets stranger, not the page fuller.
 - One rule of this skill may be broken on purpose where it makes the idea stronger: name it in the report.
@@ -95,7 +96,7 @@ Your first idea for a brief is the same one every time, and so is your second. T
 |---|---|
 | A tool whose live picture is the information (Presence 3) | scene.md and motion.md for the stage, [app.md](app.md) for every panel, list and form on top of it. Inside a panel app.md wins; how a panel opens and closes belongs to the stage |
 | Landing page for one object or idea, story, portfolio, campaign | Everything below. Do not open app.md |
-| Site for a company or software with 4 or more features to explain | [site.md](site.md) replaces step 2, unless one 3D or canvas scene fills the window behind the whole page, and says how step 3 applies. The rest applies. Do not open app.md |
+| Site for a company or software with 4 or more features to explain | Step 2 for the signature, then [site.md](site.md) for the sections around it. It says how step 3 applies. The rest applies. Do not open app.md |
 | A screen that watches one thing: a machine, a trip, an order | Everything below, as **Dashboard** |
 | A tool people work in for hours with many items: messages, issues, files, payments, customers, settings, admin | [app.md](app.md) first. It replaces steps 2, 3 and 7. From the sheet, fill in only Materials and Type. Steps 4, 5 and 8 still apply |
 | A phone app | [app.md](app.md) for lists and work, with one screen at a time: one main action within thumb reach, the rest of the page rules only for its first-run and empty screens |
@@ -116,6 +117,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
 | **Thread** | The one physical thing that is on screen from first pixel to footer, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
+| **Body** | What the signature is made of, its parts, its edge, its surface, how it is drawn (WebGL, or canvas for many thin parts), and the three or more sections it fills |
 | **Hero** | Sparse or rich, with the reason, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
@@ -131,11 +133,17 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 
 If a line would also fit a different product, rewrite it. If the product comes with an obvious setting (a kitchen counter, a desk, a plain studio), write two less obvious places first and choose among the three.
 
+**Long jobs.** New captures, demo data and research can use up the memory that the page itself needs.
+
+- Fill in the sheet first, then list the pictures it needs, eight at most, and take only those. Give the capturing to a subagent if there is one.
+- Build the signature before taking or cutting pictures. It must work with none.
+- Save the filled-in sheet in a file outside the project. If the conversation was summarized, read that file, steps 2, 7 and 8 here and scene.md again before the next change.
+
 ## 2. Build the place
 
-Read [opening.md](opening.md) and settle the opening, the route and what the hero does. On the **sparse** route the hero is one picture, object or word with one effect, and the six layers are not needed there.
+Read [scene.md](scene.md) first, for every new page and on both routes: the signature is built from it, and it gets the first and the largest part of the work. Then read [opening.md](opening.md) and settle the opening, the route and what the hero does. The opening serves the signature: it is how the signature arrives.
 
-On the **rich** route, and for every later scene that is a place, read [scene.md](scene.md). Every such scene ships with all six layers: back, ground, thread, companions, foreground, air. The thread fills 60 to 120% of the viewport height in at least two scenes, cropped by the screen edge in one.
+On the **sparse** route the hero is one picture, object or word with one effect, and the six layers are not needed there. On the **rich** route, and for every later scene that is a place, every scene ships with all six layers: back, ground, thread, companions, foreground, air. The thread fills 60 to 120% of the viewport height in at least two scenes, cropped by the screen edge in one.
 
 ## 3. Make scenes transform
 
@@ -183,7 +191,7 @@ Before building a control, hero effect, chart or view change by hand, see the li
 
 Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway through every transition, with every pop-up open, and at 390 px wide. For each one answer:
 
-1. Cover the text. Can you still tell what this product is?
+1. Cover the text. Can you still tell what this product is? Then cover every screenshot and recording too. **If nothing is left that people would describe to a friend, the page has no signature: go back to step 2, do not polish.**
 2. In the **scene**, count things at different depths. Under 8 is unfinished: go back to scene.md. A sparse hero is not counted: ask instead whether it is one idea, seen in a second, and excellent as a still. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
 3. Zoom into any 300 px square of the thread. Is there texture, an edge, a mark? Smooth plastic is unfinished.
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
@@ -193,7 +201,7 @@ Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway throug
 
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
 
-Fix and look again. The first pass usually has too little happening in the picture and too much lying on top of it, so plan for at least two rounds.
+Fix and look again. The first pass usually has too little happening in the picture and too much lying on top of it, so plan for five rounds or more. The first two are about the signature and the scenes, the later ones about the interface. The scripts of step 8 find faults; they never say that a page is good.
 
 ## 8. Check it yourself before reporting
 

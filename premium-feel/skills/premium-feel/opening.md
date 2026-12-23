@@ -81,7 +81,7 @@ Both are premium. Choose one for the page, name the reason in the sheet.
 
 | | **Sparse** | **Rich** |
 |---|---|---|
-| Choose it when | One picture says it all: a photogenic product, a place, a person, food, clothes, a strong name. Or the page has no material for a scene | What it does cannot be photographed: a process, a system, something invisible or invented. Or the subject has a world of its own |
+| Choose it when | One picture says it all: a photogenic product, a place, a person, food, clothes, a strong name. **Not for software:** a window full of text is not a photogenic picture, however sharp | What it does cannot be photographed: an app, a tool, a process, a system, something invisible or invented. Or the subject has a world of its own |
 | It is | One photo, video, object or giant word, and **one** effect | A place with six layers ([scene.md](scene.md)) |
 | Where the detail is | Inside the picture: light, texture, grain, a sharp edge. In the type: size, crop, spacing | In things at many depths |
 | Check | One idea, seen in a second, still good as a still | At least 8 things at different depths |

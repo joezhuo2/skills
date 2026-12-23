@@ -1,8 +1,20 @@
 # Building the place
 
+## A signature has a body
+
+People remember a thing, not a layout. So the signature is built like one:
+
+- **It has mass.** Thickness, an edge that catches the light, a surface, a shadow on its ground. Or it is hundreds of thin parts that move as one body.
+- **It is drawn live,** in WebGL, or on a canvas for thin parts, so it can turn, come apart and answer the hand. CSS boxes and a blurred edge are not enough.
+- **It is the claim.** For a moving company that needs one van: forty wooden crates stand in the hero, fold into each other, and the last one closes as the van's door. The number, the promise and the product are one object.
+- **It carries the page.** At least three sections use it, each in a new role, and the last one is the button or the thing next to it.
+- **It survives two tests.** With every text and screenshot hidden, the hero is still a picture worth keeping. Described in one sentence, it names an object and what happens to it: "crates that pack themselves into a van", not "a line that separates before and after".
+
+If the drawn cells point to something flat (a line, a tick, an edge, a number), ask what it would be if somebody had to manufacture it, and build that.
+
 ## The six layers
 
-For the rich route and for later scenes. A sparse hero ([opening.md](opening.md)) does without them.
+For every scene that is a place. Only a sparse hero ([opening.md](opening.md)) does without them, and it still has a body.
 
 | Layer | What goes in it | Cheap way to make it |
 |---|---|---|
