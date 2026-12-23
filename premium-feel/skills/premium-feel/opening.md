@@ -92,7 +92,6 @@ A sparse hero is not an empty one:
 
 - The picture fills the window, or the word fills its width, or an object stands so well in its space that the empty part looks placed. A small object in the middle of a gradient is none of these.
 - The picture is excellent and sharp at 2x. If the only one there is is weak, build the rich route or lead with type.
-- At most four pieces of text: name, headline, one button, one quiet link.
 - The six layers do not apply to it. Everything about type, spacing, states and speed applies twice, because there is nothing to hide behind.
 - Later sections of a sparse page may be richer. It never turns into rows of cards.
 
@@ -101,6 +100,7 @@ A sparse hero is not an empty one:
 The first and the last screen are read in a second, on both routes. **This is about the picture at rest, not about how it gets there.** A calm frame with a weak entrance is only plain: the opening, and the way into the ending, are two of the strongest moments of the page.
 
 - **One object, one line, the button.** Nothing else asks to be read: no second picture beside or on the object, no text in the scene that competes with the headline.
+- **Read in one place, on both routes.** Besides the menu bar there are at most three pieces of text: the headline, one short line that says what the product is, the button. If the headline already says it, the line goes. They stand together, so the eye makes one stop; a headline cut in two across the window, a line in another corner and a hint at the bottom are five things to read. No written hint about what can be clicked: the object shows it by moving ("It answers a click" in [scene.md](scene.md)).
 - **The product is in the first screen,** not only its logo or a stand-in for it. Within five seconds a stranger knows what it is and what they would do with it, from picture and headline together. For software that means some of its real interface is seen and recognised, even if only through a shape or in part.
 - **People can say what the object is.** Cover the text and ask what is in the picture. "Some glass", "something blue" is a fail: step back until the outline, the edges and the ground it stands on are in view. A close-up of a surface is for the middle of the page, when people have seen the whole.
 - **About half of the window is calm:** ground, light, air, nothing with an edge or a letter in it. A picture that fills the window is calm where it is soft.
@@ -114,15 +114,14 @@ The first and the last screen are read in a second, on both routes. **This is ab
 - **The ending has room and one button.** Platforms, versions and notes are behind it or in one quiet line. If its object can answer the hand in a way worth trying, it does; if the only idea is an ordinary one, it rests.
 - **Look at the corners and edges of a shaped panel.** What is left over beside a cut or rounded shape is part of the picture: it shows the section before, or a ground that belongs there, never two dark triangles.
 
-## The ground is never one color
+## The ground lets the object speak
 
-On both routes, a hero on one flat color, or on a gradient within one hue, looks unfinished however good the object is.
+The ground is quieter than what stands on it, on both routes. Plain black, plain white or a plain grey is a good ground when the object has color, detail or movement of its own, and the first thing to try.
 
-- At least two clearly different tones meet in it, such as warm against cool or deep against bright, and they come from the light, the material or the place, not from a gradient laid behind the object.
-- The light does something to the ground: a pool, a long shadow, a reflection, haze with depth.
-- **Test:** shrink the hero to 40 px wide. If it is one color with a spot in the middle, go back to Place and Light in the sheet.
-- **The colors and the texture belong to the product:** its own colors, one that complements them, or black, white and their greys. The texture is that of the page's material. Smoke, clouds and haze in a color found nowhere else on the page look borrowed.
-- A brand that is strictly one color gets the difference from brightness and texture, over most of the range from dark to light.
+- **No colored haze.** Two colored lights from two sides (red and green, blue and orange, purple and teal), a blurred spot of the accent behind the object, a tint over the whole window: that is the look of generated pages, also when the colors are the brand's. The accent sits on the thing itself, not in the air around it.
+- What keeps a plain ground from looking unfinished is what the object does to it: a contact shadow, a long shadow, a sharp reflection, an edge where floor meets wall, the grain of a real material. Differences come from bright and dark, in greys without a hue or in the color of a real material that is there.
+- A second color is right when the picture really has one: a photo, a place, a material, a color field with a clear edge. It is seen as a thing, not as light.
+- **Test:** take the object away. If the ground that is left could be the background of any other generated page, make it plain. Then put the object back: it stands on something, and does not float in one flat color.
 
 ## The hero does one thing
 

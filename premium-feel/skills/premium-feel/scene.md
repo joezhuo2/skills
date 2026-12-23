@@ -110,10 +110,11 @@ Stack at least two scales of noise: broad unevenness and fine grain. One scale l
 
 ## Light
 
-- One key light from the source on the sheet, one weak rim from behind in a different temperature, very low fill. Turn on soft shadows for the key.
+- One key light from the source on the sheet, one weak rim from behind, nearly white, very low fill. Turn on soft shadows for the key.
 - Metals and gloss need something to reflect: `RoomEnvironment` through `PMREMGenerator`, or a small scene of bright strips. Turn its intensity down to .2 to .5.
 - Emissive parts go above 1 (`color.multiplyScalar(4)`) so bloom comes from them. A glow with nothing glowing inside it looks fake.
-- The light touches its surroundings: put a `PointLight` at the source and let it color the ground, the companions and the text's accent.
+- **Glow is for things that really shine:** a lamp, a flame, a screen in a dark room, hot metal. At most one per window, and small. Data, lines, edges, buttons, cards and logos do not shine; they get their strength from a full color, a crisp edge and contrast. Turn all bloom and colored shadows off and compare: if the picture is still clear, leave them off.
+- The light touches its surroundings: put a `PointLight` at the source and let it reach the ground and the companions near it, not the whole window.
 - `ACESFilmicToneMapping` on dark scenes, `NoToneMapping` or `AgXToneMapping` on light ones.
 
 ## Color worlds

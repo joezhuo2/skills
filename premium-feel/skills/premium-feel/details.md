@@ -96,7 +96,7 @@ A title of a list entry is the text size in weight 600, not a size of its own.
 ## Color
 
 - Take the palette from the subject's own materials. Name each color by what it is.
-- One ground, one ink, one accent per section; a page may change ground with its subject, and the accent is then tuned to each. Ink at 100, 64 and 40% makes the text levels; 40% only for large or unimportant text. Ground and ink both carry a little of the scene's hue; no pure black or white fields.
+- One ground, one ink, one accent per section; a page may change ground with its subject, and the accent is then tuned to each. Ink at 100, 64 and 40% makes the text levels; 40% only for large or unimportant text. Black, white and greys without a hue are good grounds, and often the calmest; a tint only when it comes from a material or picture that is really there, never to make a page look designed.
 - The accent covers under 5% of the interface: the main button and the live state. The scene may use as much color as it likes.
 - Get the layout right in greys, then add color.
 - Text contrast 4.5:1, large text and icons 3:1, measured over the brightest frame behind it.
@@ -159,6 +159,8 @@ One set, one line thickness (1.5 px at 20 px), sized to the text's capital heigh
 | Dotted texture as decoration | Dots only as a transition or a real halftone |
 | "Quiet", "real", "crafted", pairs of two-word sentences | One specific fact |
 | Sparkle icons, purple gradients | Nothing |
+| Colored glow around buttons, cards, lines, pictures or text | A crisp edge, and a dark, soft shadow below |
+| Dark page tinted with two colored lights | Plain black, white or grey, and the color on the object |
 
 ## Fitting every window
 

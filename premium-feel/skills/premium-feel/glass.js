@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 
 export function createGlass(renderer, opts = {}) {
-  const o = { mid: 0.34, clear: 0.85, lift: 0, bloom: 0.5, grain: 0.02, focus: 0, aperture: 0, max: 6, ratio: 1.5, samples: 2, auto: true, onScale: null, ...opts };
+  const o = { mid: 0.34, clear: 0.85, lift: 0, bloom: 0.12, grain: 0.02, focus: 0, aperture: 0, max: 6, ratio: 1.5, samples: 2, auto: true, onScale: null, ...opts };
   renderer.setPixelRatio(Math.min(devicePixelRatio, o.ratio));
   const size = new THREE.Vector2();
   const target = new THREE.WebGLRenderTarget(1, 1, {

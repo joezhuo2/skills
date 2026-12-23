@@ -67,7 +67,7 @@ A flat colored rectangle next to an underlined link is what a page looks like be
 - **The second action is a button too,** same height and radius, in ink at 7% with an inner line. Underlined links belong inside paragraphs and in the footer.
 - **Its color belongs to the page:** the accent of the product or a strong tone of the scene. A color that appears nowhere else looks like a part of another site.
 - **One detail from the material sheet** on the main button only: the edge catches light from the scene's side, the fill moves like the subject, the pressed state behaves like the material. This is what makes it the button of this product.
-- **Change the character with the product.** Machined (radius 6 to 8, strong top edge, dark ring), soft (radius 12 to 16, wide colored shadow), paper or flat (no gradient, 1.5 px ink border, moves 2 px when pressed), light (dark body, glowing rim). Do not ship the base unchanged.
+- **Change the character with the product.** Machined (radius 6 to 8, strong top edge, dark ring), soft (radius 12 to 16, wide soft shadow), paper or flat (no gradient, 1.5 px ink border, moves 2 px when pressed), light (dark body, thin bright rim, no glow around it). Do not ship the base unchanged.
 - Hover, press, focus and disabled all look different, and press is quicker than hover.
 - **After the click the button turns into its answer** and back, as in Small motions in [motion.md](motion.md). Press alone is not an answer. Links to a place on the page answer by travelling.
 
@@ -86,6 +86,8 @@ A button that only gets a little lighter feels dead. A good hover answers three 
 - Keyboard focus gets the same picture plus the ring. Under `(hover: none)` the press state carries all of it.
 
 **Nobody has to search for the result of a click.** A press that exchanges a picture for one that looks almost the same feels broken, however correct it is. The changed place is large enough to read when the button is pressed (come closer or enlarge it), the change visibly goes from the button to the place where it lands, and what is new stands out for a moment. The place is inside the window at every size, not cut off at its edge. Compare the screenshots before and after for one second each: what changed?
+
+**What people start gets an end.** If the page asks for a choice, a guess, a try or a drag, it says what came of it: when the movement stops, the result stands there large, in a few words or one number, in the place people are looking at (right or wrong, won or lost, how much, how fast, what it became). It comes from what really happened, not a sentence that fits every choice. Then the next step is offered in the same place: the other choice, another round, on to the next part. A movement that just stops, with the answer in small print inside a picture, leaves people waiting.
 
 **Buttons that do different things look different when they do them.** If every one of them sends the same effect through the picture, it says "something happened", not what. The motion is the action itself: a filter lets the rest fall away, a stronger setting swells, a delete crumples, a comparison pushes the two apart. The page's material may carry all of them, but with the text covered people can still tell which one was pressed.
 
