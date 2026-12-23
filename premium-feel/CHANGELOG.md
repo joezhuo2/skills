@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.0] - 2026-12-22
+
+### Added
+
+- Rules for how a page opens: about 2 seconds, five openings to choose from, and the last frame is the hero. It can be skipped and plays only once per visit.
+- A sparse route for heroes with one picture or word and one effect, beside the rich scene.
+- The hero does one thing that shows what its headline says, with a touch version.
+- `open.js`, a browser check for white flashes, empty stretches, hard cuts, late headlines and openings that run too long.
+- `audit.js` also finds text blocks with more than 3 left edges, quote marks that do not hang, and a missing page title, description or preview picture.
+- Nine more component, shader, transition and chart libraries, sorted by need, with their license limits.
+
 ## [0.1.0] - 2026-12-22
 
 First release.
