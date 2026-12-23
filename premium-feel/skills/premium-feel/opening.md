@@ -110,14 +110,28 @@ A sparse hero is not an empty one:
 
 The first and the last screen are read in a second, on both routes. **This is about the picture at rest, not about how it gets there.** A calm frame with a weak entrance is only plain: the opening, and the way into the ending, are two of the strongest moments of the page.
 
-- **One object, one line, the button.** Nothing else asks to be read: no second picture beside or on the object, no text in the scene that competes with the headline.
+- **One thing is seen first, with few words and one main button.** It may be an object, a picture, a video, a working piece of the product or the words themselves. Nothing competes with it: no second picture of the same weight, no text in the scene beside the headline.
 - **Read in one place, on both routes.** Besides the menu bar there are at most three pieces of text: the headline, one short line that says what the product is, the button. If the headline already says it, the line goes. They stand together, so the eye makes one stop; a headline cut in two across the window, a line in another corner and a hint at the bottom are five things to read. No written hint about what can be clicked: the object shows it by moving ("It answers a click" in [scene.md](scene.md)).
 - **The product is in the first screen,** not only its logo or a stand-in for it. Within five seconds a stranger knows what it is and what they would do with it, from picture and headline together. For software that means some of its real interface is seen and recognised, even if only through a shape or in part.
 - **People can say what the object is.** Cover the text and ask what is in the picture. "Some glass", "something blue" is a fail: step back until the outline, the edges and the ground it stands on are in view. A close-up of a surface is for the middle of the page, when people have seen the whole.
 - **About half of the window is calm:** ground, light, air, nothing with an edge or a letter in it. A picture that fills the window is calm where it is soft.
 - A crowd is right only when the crowd is the message, such as thousands of orders in one evening. Even then the middle, or the place of the headline, stays clear.
 - **Test:** look for one second, look away. If you remember two things or a pattern, take things out. Then look at it at 390 px wide: buttons and text stand on calm ground there too.
-- The ending is not a second hero with more in it. It has the same object at rest, or what became of it, and it arrives there with weight: parts come together, the light changes, the camera sets down. The object is there to look at and play with; the button under it is the only thing that downloads or buys.
+
+## The ending
+
+It is chosen for this page like the hero is, and not filled into a form. **The logo or the signature floating in the middle, a line under it and a button below is the ending every page gets.** Take it only if two others lose against it. Write down three endings that could stand on no other page, and what people feel or know at that moment that they did not know at the top. Ways to look for one:
+
+- The thing people did or built on the way down is finished, and it is theirs: their choice, their score, their version.
+- The product is in use for the first time in full: the whole view, the real room, the evening it was bought for, with nothing beside it.
+- The first picture comes back changed: solved, full, empty, quiet, seen from the other side.
+- The page turns into the first step of using the product: a field to type in, a key to press, a size to choose.
+- The last feature simply does not stop: it grows until it is the ending, and the button belongs to it.
+- Words alone, very large, if they are the strongest thing the page has to say.
+
+What it shows may be a scene, a photo, a video, a working piece of the product or type. The composition differs from the hero's and from a centered stack, unless the center is the point. Whatever it is:
+
+- The button is the only thing that downloads or buys.
 - **It finishes the story of the page.** What the hero started is solved, complete or in use here: a question is answered, the parts have become one, something people followed has arrived, the product is in the hands or the place it was made for. A logo standing alone, or a new claim that was not made before, is a stop and not an ending.
 - **Its best moment plays once by itself** when people arrive, and a click plays it again. If the line says how fast, how light or how quiet something is, that is seen happening while the line is read.
 - **It looks as expensive as the best section.** Same material, texture, light and detail at the same size. Put its still beside the strongest one: smoother, flatter or emptier than that one is unfinished.
@@ -125,14 +139,15 @@ The first and the last screen are read in a second, on both routes. **This is ab
 - **The ending has room and one button.** Platforms, versions and notes are behind it or in one quiet line. If its object can answer the hand in a way worth trying, it does; if the only idea is an ordinary one, it rests.
 - **Look at the corners and edges of a shaped panel.** What is left over beside a cut or rounded shape is part of the picture: it shows the section before, or a ground that belongs there, never two dark triangles.
 
-## The ground lets the object speak
+## The ground suits the product
 
-The ground is quieter than what stands on it, on both routes. Plain black, plain white or a plain grey is a good ground when the object has color, detail or movement of its own, and the first thing to try.
+The ground is chosen for this product, on both routes: a plain color, a photo, a video, the product's own screen or recording, a drawn or built place, a material, a full field of a strong color. None of them is the default. Write down why it is this one, and what it adds to what the hero says.
 
-- **No colored haze.** Two colored lights from two sides (red and green, blue and orange, purple and teal), a blurred spot of the accent behind the object, a tint over the whole window: that is the look of generated pages, also when the colors are the brand's. The accent sits on the thing itself, not in the air around it.
-- What keeps a plain ground from looking unfinished is what the object does to it: a contact shadow, a long shadow, a sharp reflection, an edge where floor meets wall, the grain of a real material. Differences come from bright and dark, in greys without a hue or in the color of a real material that is there.
-- A second color is right when the picture really has one: a photo, a place, a material, a color field with a clear edge. It is seen as a thing, not as light.
-- **Test:** take the object away. If the ground that is left could be the background of any other generated page, make it plain. Then put the object back: it stands on something, and does not float in one flat color.
+- **Pictures and videos** may come from the project, from your own captures, or from a source online whose license allows the use. Save them with the page, keep the license and the source in the report, and never show a stock picture as if it were the product or its customers. They are sharp at the size shown, and a video is muted, short, has a still and can be paused.
+- **Plain** black, white or grey is strong when the object has color, detail or movement of its own. The object does something to it: a shadow, a reflection, an edge it stands on.
+- **The words and the object stay first.** On a busy ground the headline has a calm part of the picture, or the ground goes darker, softer or stiller there.
+- **No colored haze.** Two colored lights from two sides (red and green, blue and orange, purple and teal), a blurred spot of the accent behind the object, a faint tint over the whole window: that is the look of generated pages, also when the colors are the brand's.
+- **Test:** take the object away. Could this ground be behind any other generated page? Then choose one that says something about the product, or make it plain.
 
 ## The hero does one thing
 

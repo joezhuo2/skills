@@ -19,9 +19,9 @@ If an illustration would fit a site about anything, redraw it. The product's own
 
 ## Sections
 
-- 4 to 6 sections, each making **one** point with **one** picture: full width, content left, content right, a row running off the edge, one huge close-up. The same composition never comes twice in a row.
+- As many sections as there are strong things to show, usually 4 to 8, each making **one** point with **one** picture: full width, content left, content right, a row running off the edge, one huge close-up. The same composition never comes twice in a row.
 - **Each section shows one thing the product does, while it does it,** and the effect of the section makes that easier to understand: it leads the eye, compares, enlarges, turns before into after. Cover the effect: if the feature is as clear without it, the effect is on the wrong thing.
-- Rank the features, or whatever speaks for the product: a taste, a material, a service. The best 3 or 4 get a section, and if there are no more, the page ends there. All others are a link to the full list, or one thing to explore: something made from this page in which every part is a feature and opens to show it. **Names in rows are not a section:** nobody reads them and they impress nobody, also as large type, bars or cards, with or without a line of description. If the amount is the point, see "Calm" in details.md. A page that explains everything sells nothing.
+- Rank the features, or whatever speaks for the product: a taste, a material, a service. Every one that is worth seeing gets a section, also when there are more than a handful; one that is only useful to know does not. If there are few, the page is short. Order and rhythm keep a long page awake: strongest first, a big one after two quick ones, no two alike in a row. All others are a link to the full list, or one thing to explore: something made from this page in which every part is a feature and opens to show it. **Names in rows are not a section:** nobody reads them and they impress nobody, also as large type, bars or cards, with or without a line of description. If the amount is the point, see "Calm" in details.md. A page that explains everything sells nothing.
 - The hero and how the page opens follow [opening.md](opening.md).
 - The hero holds a headline, one button with one quiet link, and one picture. A sentence is added only if the headline and picture together do not say what the product is, 12 words at most. Measurements, stamps, switches, legends and footnotes are never in it.
 - The ground changes with the subject (night, paper, ice, brand dark), and the nav bar changes with it. Edges between grounds are clean cuts at section borders.
@@ -55,7 +55,7 @@ A page with one screenshot and a lot of text does not show a product.
 - Different views beat more views of the same: a list, a detail, a menu open, the other theme, the other layout.
 - **Sharp enough.** Compare the pixels of every picture and recording with the size it is shown at: 2x the CSS size for a crop people read, never under 1x. A window across a 1440 px page needs a 2880 px capture, a recording at least 1920 px wide. If the app can be started, capture again at 200% scaling or in a larger window before building. If not, show the picture smaller or crop less, and never let a zoom rest on a soft picture.
 - If the inventory is thin and the app can be started with sample data, capture more. If not, name the missing pictures in the report, with the exact view and size wanted, and do the same for every picture that is too soft for its place.
-- All of them get the same frame, corner radius and shadow, and sit in the page's light: a glow or tint from the scene falls on their edge.
+- All of them get the same frame, corner radius and shadow, and sit in the page's light.
 
 ## Showing the product
 

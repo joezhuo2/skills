@@ -33,7 +33,7 @@ Watch it as well as measure it: take 8 screenshots in a row, 50 ms apart, during
 Basic motion: things fade or slide in once when they appear, each alone, and then nothing happens. Hover changes a color. To get past that:
 
 1. **Motion explains.** Every big movement shows something the text claims: faster, smaller, many into one, inside out. If the claim is understood as well from a still picture, choose another movement.
-2. **Parts, not blocks.** In a big moment, a thing comes apart where it really has joints: its panels, its layers, its pieces, each with its own start and path. A picture is not cut into strips, tiles or letters that it does not have; without real joints it moves whole.
+2. **Parts, not blocks.** In a big moment, a thing comes apart where it really has joints: its panels, its layers, its pieces, each with its own start and path. Strips, tiles or letters are right where they suit the subject or the claim; without a reason a picture moves whole.
 3. **Cause and follow-through.** One thing moves first and the others answer 40 to 120 ms later: the ground takes the light, neighbours make room, a trailing part lags, overshoots a little and settles.
 4. **Two properties that disagree.** Position arrives before scale, the edge opens faster than the content inside it moves. Everything on one curve and one duration looks like a preset.
 5. **It can be steered.** The scroll scrubs it forwards and backwards, the pointer bends it, and grabbing it mid-way works. Speed matters: a fast scroll stretches, bends or blurs it, and it relaxes after.
@@ -149,7 +149,7 @@ The big moments make people look, the small motions make them believe it. **What
 
 **The same thing from another side is not a new scene.** Put the stills of all scenes next to each other. If they show one object in one room and only the camera has moved, something still has to happen to the thing or its world: it changes its state, its form or its use, or becomes the tool that explains the next claim. Whether the color of the page turns with it, or a section gets a form of its own, follows from what that section has to show. None of these is a duty: a page that is strongest in one room stays there and can say why. The same goes for the shapes of the logo: good where they do something, decoration where they are only repeated.
 
-Give every scene change a different one, chosen because the subject would do it. **This is where a page is most often remembered:** people describe how one part turned into the next. So the border between two sections, above all where the ground goes from dark to light, is designed and not left to a straight edge. The shape, the material or an object of the first part becomes something in the second. All of them belong to one family of shapes. A plain cut is fine where the subject stays the same.
+**A good one is remembered:** people describe how one part turned into the next. Choose the one or two places where that says something, most often where the ground goes from dark to light, and let a shape, a material or an object of the first part become something in the second. The others may be a plain cut or share one simple move. Some ways, if one suits the subject:
 
 - **Open from a strip:** the first image grows from a thin line to full screen
 - **Pass through:** the camera goes into an opening, lens or gap in the thread and comes out in the next scene

@@ -8,13 +8,13 @@ Premium in most of these means calm, exact, instant: the interface disappears an
 
 | Elsewhere | In an app |
 |---|---|
-| A place in 3D behind everything | No stage, no scroll scenes, no intro. The material sheet gives the greys their tint, the accent, the corner family and the main control |
+| A place in 3D behind everything | No stage and no intro in the views people work in. **Scroll scenes where they fit the app:** a yearly review, a story, a lesson, a trip, a product page inside a shop, first run, "what is new", or an app that is itself about looking and exploring. They follow [motion.md](motion.md), can be left at any time and never stand between people and a task. The material sheet gives the greys their tint, the accent, the corner family and the main control |
 | Display type 88 px and up | Text 13 to 15, titles 20 to 24, nothing larger |
 | Few words, much space | Many items, tight rows, space between groups |
 | Things transform | Things respond: 80 to 150 ms, and no entrance animation on content seen every day |
 | Six layers of detail | Detail in alignment, states and keyboard use |
 
-At Presence 0 or 1 a scene may appear in three spots only: sign-in, first run, and empty states. At Budget 3, not even there.
+At Presence 0 or 1 a scene appears where nobody is in the middle of work: sign-in, first run, empty states, and the scroll scenes named above. At Budget 3 it must not cost a visible part of start, memory or frame time.
 
 ## Pick the frame by the content
 

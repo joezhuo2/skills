@@ -25,7 +25,7 @@ For every landing page, site, portfolio, campaign and story, whatever it is abou
 - **The visual proves the line.** The claim happens in the picture: "half the weight" is a scale that tips, not a number beside a photo. If the line needs a caption to be understood, change the line or the visual.
 - **Look at all small texts together,** not section by section: write them into one list, with what people would miss without each. A reason that starts with "it is also useful to know" is none. If one goes, others of the same kind and weight go too, so the page does not explain itself in one place and stay silent in the next. None of them in a moving moment.
 - **Proof is a link.** How something was measured, tested, sourced or certified is one quiet link to the public page that says it. No note and no fold on this page. The basis of a comparison (which product, which setup) belongs there too, and the link stands near the claim once the movement has ended. That link is enough. Only if there is no such page, the basis stands on this one, in one short line.
-- **The last section is the signature, one line and the button** ("Calm at both ends" in [opening.md](opening.md)). It does not repeat what the page behind the button says: versions, options, steps, conditions, delivery. Open that page and check that it does say it. If something people must know before they decide is missing there, report it to the user, and keep it here as one quiet link until it is fixed.
+- **The last section is short and has one main button.** What it shows is chosen for this page ("The ending" in [opening.md](opening.md)). It does not repeat what the page behind the button says: versions, options, steps, conditions, delivery. Open that page and check that it does say it. If something people must know before they decide is missing there, report it to the user, and keep it here as one quiet link until it is fixed.
 
 ## Spacing
 
@@ -96,7 +96,7 @@ A title of a list entry is the text size in weight 600, not a size of its own.
 ## Color
 
 - Take the palette from the subject's own materials. Name each color by what it is.
-- One ground, one ink, one accent per section; a page may change ground with its subject, and the accent is then tuned to each. Ink at 100, 64 and 40% makes the text levels; 40% only for large or unimportant text. Black, white and greys without a hue are good grounds, and often the calmest; a tint only when it comes from a material or picture that is really there, never to make a page look designed.
+- One ground, one ink, one accent per section; a page may change ground with its subject, and the accent is then tuned to each. Ink at 100, 64 and 40% makes the text levels; 40% only for large or unimportant text. Black, white and greys without a hue are good grounds, and often the calmest; a photo, a video, the product's own screen or a strong color field is as good when it suits the product. No faint tint only to make a page look designed.
 - The accent covers under 5% of the interface: the main button and the live state. The scene may use as much color as it likes.
 - Get the layout right in greys, then add color.
 - Text contrast 4.5:1, large text and icons 3:1, measured over the brightest frame behind it.
@@ -136,7 +136,7 @@ One set, one line thickness (1.5 px at 20 px), sized to the text's capital heigh
 ## Page parts
 
 - Nav: one object, as in Nav in interface.md. It gets out of the way going down and returns going up.
-- Footer: the last scene, with the thread at rest. Large, calm, few links.
+- Footer: part of the ending or a quiet strip after it, with few links.
 - Opening: see [opening.md](opening.md).
 - Loading: see "The loading state" in [opening.md](opening.md). The first frame has the ground color, the headline and a shape of the thread before 3D is ready. Never an empty half.
 
@@ -160,7 +160,7 @@ One set, one line thickness (1.5 px at 20 px), sized to the text's capital heigh
 | "Quiet", "real", "crafted", pairs of two-word sentences | One specific fact |
 | Sparkle icons, purple gradients | Nothing |
 | Colored glow around buttons, cards, lines, pictures or text | A crisp edge, and a dark, soft shadow below |
-| Dark page tinted with two colored lights | Plain black, white or grey, and the color on the object |
+| Dark page tinted with two colored lights | A ground with a reason: plain, a photo, a video, a screen or one full color, and the accent on the object |
 
 ## Fitting every window
 

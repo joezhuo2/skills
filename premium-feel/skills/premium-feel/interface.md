@@ -61,7 +61,7 @@ The same rules cover the rest: menus grow from their button, messages appear at 
 
 A flat colored rectangle next to an underlined link is what a page looks like before anyone designed it. Start from [controls.css](controls.css).
 
-- **Depth in five parts:** a fill with a slight change from top to bottom, a bright inner top edge, a 1 px outer ring in a darker tone of the fill, a tight dark shadow, a wide soft shadow in the color of the fill. Each one is hardly visible alone.
+- **Depth in five parts:** a fill with a slight change from top to bottom, a bright inner top edge, a 1 px outer ring in a darker tone of the fill, a tight dark shadow, a wide soft shadow in a dark neutral tone. Each one is hardly visible alone.
 - **The label is set, not dropped in:** 15 px, weight 600, in a 48 px button; 14 px in a 40 px one. An icon of 16 px with 1.75 px lines sits before it. Text at 17 px weight 400 inside a button looks like body text with a box around it.
 - **The main button says one useful thing more** in small dimmed type after a hairline, if there is a true one: the platform, the size, the version, the price.
 - **The second action is a button too,** same height and radius, in ink at 7% with an inner line. Underlined links belong inside paragraphs and in the footer.
@@ -135,6 +135,9 @@ Loose words spread over the top of the page are a list of links. A nav is one ob
 
 They save time on behaviour (keyboard, focus, gestures, springs) and on shaders, not on looks: take the mechanics, then restyle body, mark, fill and action from the material sheet. Left as shipped, they look like everybody else's site.
 
+- **Start with a wish list, not with this table.** After the sheet, write down the parts you wish you had for this page or app, as if everything existed: "a headline that is typed by the product", "a list that sorts itself when a filter is chosen", "a slider that bends what it moves". Three to six, each with the section it is for and what it has to do.
+- **Then look for each wish:** first in the libraries below, then online, in other component libraries, their showcase pages, shader and effect collections, and the sites and short videos where designers show such parts. A cheaper subagent can search; it returns two or three candidates per wish with name, link, license, needed packages and what it really does. Search for the behaviour ("list reorder animation", "image reveal on drag"), not for "cool component".
+- **See it run before you decide.** Take the one that fits the product, take only its mechanics, or build your own if none is good enough. An idea seen in a video or on a site without a license may be rebuilt in your own way; its code and pictures are not copied. In the report, name each wish, what was found and what was used.
 - **Use them for the show pieces.** The headline's entrance, the pointer effect of a scene and the glass bar are where a tested part beats a quick one of your own. A page that uses none of them says why.
 - Use at most two for controls, and read the site's `/llms.txt` first if it has one. Pointer effects come from wherever the right one is, also from a library that is not listed, if its license allows it.
 - Copy the source of the one part you need. Prefer a part that needs no package the project lacks.

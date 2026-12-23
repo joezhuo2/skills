@@ -16,10 +16,13 @@ A page exists to show a product. The most beautiful page about a metaphor sells 
 
 ## A signature has a body
 
-People remember a thing, not a layout. So the signature is built like one:
+People remember a thing, not a layout. That thing can be solid or flat. Choose what suits the product and write the reason in the sheet:
 
-- **It has mass.** Thickness, an edge that catches the light, a surface, a shadow on its ground. Or it is hundreds of thin parts that move as one body.
-- **It can move as a real thing does:** turn, come apart, answer the hand. Usually that means drawn live in WebGL; a blurred edge or a row of CSS boxes is not enough.
+- **Solid** has mass: thickness, an edge that catches the light, a surface, a shadow on its ground, or hundreds of thin parts that move as one body. It turns, comes apart and answers the hand, usually drawn live in WebGL. It is the choice when the request says cinematic, 3D or creative.
+- **Flat** is a full choice, not a lesser one: drawing, type, shapes, photos, video, a real interface. It is precise, large and full of character, and it does something: it is drawn, unfolds, sorts itself, changes, answers. It does not imitate depth with tilted cards. It suits products that are flat themselves, exact, editorial or playful in a graphic way.
+
+For both:
+
 - **It is the claim.** For a moving company that needs one van: forty wooden crates stand in the hero, fold into each other, and the last one closes as the van's door. The number, the promise and the product are one object.
 - **It comes back where it has something to do,** each time in a new role: telling, comparing, opening, closing. Not in every section, and never only to be seen again.
 - **It answers a click, not only the pointer.** A click on an object is an invitation to play: it cracks, spins, scatters, rings, opens. Something follows from it: the next click goes on from there, a part can be thrown or stacked, a trace stays for a while. A big effect that only runs backwards looks like an undo.
@@ -34,7 +37,7 @@ People remember a thing, not a layout. So the signature is built like one:
 
 - **Leave it out, then compare.** Look at the section with and without the effect. It stays if people understand more with it, feel more of what the product is, or will tell others about it. If the page is as good without it, it goes.
 - **It belongs to this product and this sentence.** Say in one line why it is this movement and no other. Water, ink, smoke, shards or strips in a page that has nothing to do with them are borrowed, however well they are made.
-- **The signature's treatment stays with the signature.** If the hero is cut, folded, frozen or dotted, the pictures after it are not. A picture that people should look at is shown whole, sharp and still; so is every picture in a set of pictures.
+- **The signature's treatment stays with the signature.** If the hero is cut, folded, frozen or dotted, the pictures after it are not treated that way by habit. Cutting a picture into strips or pieces is fine where it says something or makes a moment better, and the picture can be seen whole before or after. Pictures that people came to look at, such as a set of views, are easy to see.
 - **What people read, study or look up stays calm:** documentation, technical stories, timelines, numbers, long lists. There an effect explains a step or it goes.
 - **What already works is not decorated.** When improving a page, fix what is unclear, slow or broken first. A new effect needs a problem that it solves.
 
@@ -42,8 +45,8 @@ People remember a thing, not a layout. So the signature is built like one:
 
 - **Where a section passed the test above, ask what the pointer and a click could do there.** What the product or its material would really do comes first.
 - **The picture itself changes, not only its position:** something is uncovered, opened, filled, sorted, taken apart or put to use.
-- **For the one or two strongest places, look at what exists before deciding.** Go through the pointer and picture effects of a few libraries (Libraries at the end of [interface.md](interface.md)) and write down at least three candidates, each with what it would do to this product. A cheaper subagent can do the search: give it the product, the material and the sections, and ask for name, link, license, what it does and whether it runs without a framework. The choice stays with you.
-- **No kind of effect comes twice on a page.** They share one material, color and weight, so they still belong together.
+- **For the one or two strongest places, look at what exists before deciding.** Put them on the wish list, search the libraries and then online ("Libraries" at the end of [interface.md](interface.md)), and write down at least three candidates, each with what it would do to this product. The choice stays with you.
+- **Not one trick for everything.** An effect may come back, and the same kind of part always behaves the same way: all buttons of a kind, all rows, the menu bar on every view. What to avoid is a page whose only answer everywhere is the same one. Effects share material, color and weight, so they belong together.
 - At most one strong pointer effect per section, and sections without one are normal. It runs in the scene or behind the text; text and screenshots can be read, and it rests when the hand does.
 - **Test:** hold the camera still and compare a screenshot at rest with one while the pointer moves, and one after a click. If you have to search for the difference, make it clear or take it out.
 
@@ -65,13 +68,13 @@ It need not be something no competitor could show. Real content of the product i
 There is no required place and no required amount. Go through the sections one by one and ask what 3D would show there that a sharp picture, a recording or type could not: how parts relate, scale, inside and outside, one thing becoming another. Where it has an answer, use it, in every section if every section has one. Where it has none, the sharp picture is better.
 
 - Where it is used, it is real: geometry with thickness, lit by the scene's light, seen by a camera that moves.
-- If the page has none at all, name the thing that makes it memorable instead. Pages of captures with a clever line between them are where this goes wrong.
+- If the page has none at all, that is fine: name the thing that makes it memorable instead.
 - Pictures that belong to the object stand in its space: on a face of it, held by it or lit by it.
 - Repeated parts are instanced, so 200 cost about as much as one. That is no reason to have 200.
 
 **The user decides.** If the request, or a written decision of the project, asks for no 3D, no WebGL or a flat look, there is none, and no imitation of it either: no tilted cards, no fake perspective, no rendered pictures of 3D objects. The signature is then built from flat shapes, line, type, photos or paper-like layers, and still answers a click. "Clean", "simple" or "minimal" alone means fewer things around the object, not that there is none. Do not ask; say in the report which way you took it.
 
-If the drawn cells point to something flat (a line, a tick, an edge, a number), ask what it would be if somebody had to manufacture it, and build that.
+If the drawn cells point to something thin (a line, a tick, an edge, a number), it is a beginning. On the solid way ask what it would be if somebody had to manufacture it; on the flat way, what it can draw, sort, open or become.
 
 ## The six layers
 
@@ -147,4 +150,4 @@ Four instruments with true values beat ten decorative ones. Never invent a stati
 
 ## Without 3D
 
-Only when the user or the project rules 3D out, or as the still that stands in when WebGL fails; never because it is quicker. The same six layers work with SVG, canvas 2D, photos or CSS. Use at least 4 parallax depths, masks between scenes, one real texture and one shader or canvas for the air.
+When the signature is flat, when the user or the project rules 3D out, or as the still that stands in when WebGL fails; never only because it is quicker. A flat page needs no layers. If a place is wanted, the same six layers work with SVG, canvas 2D, photos or CSS. Use at least 4 parallax depths, masks between scenes, one real texture and one shader or canvas for the air.
