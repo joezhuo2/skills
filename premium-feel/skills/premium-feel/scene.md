@@ -30,9 +30,9 @@ People remember a thing, not a layout. So the signature is built like one:
 
 ### Something to touch, where it belongs
 
-**Simple is where every section starts.** A clear sentence beside a sharp picture is a finished section. An effect comes in only when it wins against that version:
+**The product decides how much happens.** A game, a drink or a playful tool may be full of effects, a technical story or a tool for experts may need almost none, and one page may hold both. Neither rich nor simple is the default: write down which this product asks for, and why. Then every effect is checked:
 
-- **Leave it out, then compare.** Look at the section with and without the effect. It stays if people understand more with it, or if it is the one moment of the page they will tell others about. "It looks richer" is not enough.
+- **Leave it out, then compare.** Look at the section with and without the effect. It stays if people understand more with it, feel more of what the product is, or will tell others about it. If the page is as good without it, it goes.
 - **It belongs to this product and this sentence.** Say in one line why it is this movement and no other. Water, ink, smoke, shards or strips in a page that has nothing to do with them are borrowed, however well they are made.
 - **The signature's treatment stays with the signature.** If the hero is cut, folded, frozen or dotted, the pictures after it are not. A picture that people should look at is shown whole, sharp and still; so is every picture in a set of pictures.
 - **What people read, study or look up stays calm:** documentation, technical stories, timelines, numbers, long lists. There an effect explains a step or it goes.

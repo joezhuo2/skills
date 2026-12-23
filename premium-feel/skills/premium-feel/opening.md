@@ -16,10 +16,21 @@ The first three seconds decide whether a page feels expensive. Most pages waste 
 - The headline can be read by 1.6 s, in a 3 s opening by 2 s. The nav and main button work as soon as they can be seen.
 - **Any wheel, touch, click or key ends it** within a quarter of a second, and that first scroll already moves the page.
 - **Once per visit.** Coming back in the same session plays the same opening five times faster, or not at all.
-- Slow loading never makes it longer. If the picture or 3D is late, the opening runs on a still of it, and the live version fades in over the same frame.
+- After the loading state, slow loading never makes it longer. If the picture or 3D is late, the opening runs on a still of it, and the live version fades in over the same frame.
 - With reduced motion the finished hero is there at once.
-- No enter button, no percent counter, no sound.
+- The times count from the end of the loading state. No enter button, no percent counter, no sound.
 - **The ground color is in the first line of the page:** `<html style="background:#…">`, and in `theme-color`. A white frame before a dark page is the cheapest looking fault there is.
+
+## The loading state
+
+A landing page, campaign, portfolio or story has one by default, before the opening. Leave it out when it does not fit (docs, tools, shops, pages people come back to daily, a page with nothing heavy to load) or when the request says so.
+
+- **It covers real work:** fonts, the hero picture, the 3D scene and its shaders. It ends when these are ready. It stays about 0.6 s at least, so that it does not flash, and is never held longer for show.
+- **It is the first frame of the opening.** Same ground, same object or mark in its simplest state, and what it does shows progress: it fills, draws itself, gathers or lights up as things arrive. When everything is ready it goes on into the opening without a cut.
+- **It belongs to the product.** No spinner, no bare bar, no percent number, no "Loading". One thing, no sentence to read.
+- After 4 s the page opens with a still of the hero, and the live version takes over when it is ready. If something fails to load, the page opens too.
+- In the same session it does not come again. With reduced motion it is a still. The words of the page are in the HTML underneath from the start, and without script the page is simply there.
+- **Test** with an empty cache, on a slow connection and on a weak graphics card: is something moving within 0.3 s, is there no jump into the opening, does it always end?
 
 ## Choose an opening
 

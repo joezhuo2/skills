@@ -21,7 +21,7 @@ A correct, tidy, expected result is a failure of this skill. In every project, f
 - One rule of this skill may be broken on purpose where it makes the idea stronger: name it in the report.
 - **In an app or tool** the invention is one control, view or transition that only this product could have. Everything around it stays familiar, and Motion stays at 1 or lower where people work for hours.
 - The invention reaches the small things: at least one button, fold or slider answers in a way only this product would (Small motions in motion.md).
-- **Inventive once, simple everywhere else.** The invention goes into the signature and the one or two moments that carry the claim. The other sections are plain, sharp and quick to understand, and an existing page that people like keeps its calm.
+- **As much as the product carries.** How rich or how plain the page is follows from step 0, not from habit. An existing page that people like keeps its character.
 - Inventive is not crowded: "Calm" in details.md holds. Budget 3 stays 3, and the product's identity is kept.
 
 **The word "audit"** in the request, or review, critique, "what is off": build nothing, follow [audit.md](audit.md) and stop there.
@@ -124,7 +124,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
 | **Body** | What the signature is made of, its parts, its edge, its surface, the sections where it has something to do, where 3D is used and what it shows there that a picture could not, and what people can do with it, by pointer and by click |
 | **Hero** | Sparse or rich, with the reason, its ground and why it is quieter than the object, its few pieces of text and the one place they stand, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
-| **Pointer** | Which sections stay simple, and which few get an effect. For those: what it explains, why it is this one for this product, what the pointer and a click change in the picture, the candidates you looked at, and the library part you take or why your own is better. No kind twice, and a moving camera or shifting parts do not count. "Something to touch, where it belongs" in [scene.md](scene.md) |
+| **Pointer** | How much this product asks for, and which sections get an effect. For those: what it explains, why it is this one for this product, what the pointer and a click change in the picture, the candidates you looked at, and the library part you take or why your own is better. No kind twice, and a moving camera or shifting parts do not count. "Something to touch, where it belongs" in [scene.md](scene.md) |
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
 | **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one that says most about this product: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |

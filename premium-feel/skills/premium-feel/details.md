@@ -19,7 +19,7 @@ Clutter comes from many small things of equal strength, not from a rich picture.
 
 For every landing page, site, portfolio, campaign and story, whatever it is about. Not for tools, docs, forms and checkouts, where people need the explanation.
 
-- **The big line usually stands alone:** a headline and a picture. A section at rest **may** have a short body text under it, two lines at most, if the headline and the picture leave out something people need there. That is a decision for the one section, not a pattern for all of them. Labels on controls, prices, opening hours, addresses and legal text stay.
+- **The big line usually stands alone:** a headline and a picture. A section at rest **may** have a short body text under it, two lines at most, if the headline and the picture leave out something people need there. That is a decision for the one section, not a pattern for all of them. Labels on controls, prices, opening hours, addresses and text that the law really asks for on this page stay; a careful extra notice ("example data", "not advice") is not that and goes behind a link.
 - **Every line makes sense on its own** and is finished on the screen where it starts. A sentence that is split over two scroll steps reads as a riddle. Then ask what the line is for. If nobody would miss it, it goes, also when it is a headline.
 - **While something moves, there is one line to read:** 8 words at most, beside one visual, and nothing else. A long moment may have several steps, each with its own line, but only one line is on screen at a time, and it stands still while it is read. A step whose picture says it alone has no line.
 - **The visual proves the line.** The claim happens in the picture: "half the weight" is a scale that tips, not a number beside a photo. If the line needs a caption to be understood, change the line or the visual.
@@ -138,7 +138,7 @@ One set, one line thickness (1.5 px at 20 px), sized to the text's capital heigh
 - Nav: one object, as in Nav in interface.md. It gets out of the way going down and returns going up.
 - Footer: the last scene, with the thread at rest. Large, calm, few links.
 - Opening: see [opening.md](opening.md).
-- Loading: the first frame has the ground color, the headline and a shape of the thread before 3D is ready. Never an empty half.
+- Loading: see "The loading state" in [opening.md](opening.md). The first frame has the ground color, the headline and a shape of the thread before 3D is ready. Never an empty half.
 
 ## Swap these
 
