@@ -39,7 +39,7 @@ Basic motion: things fade or slide in once when they appear, each alone, and the
 5. **It can be steered.** The scroll scrubs it forwards and backwards, the pointer bends it, and grabbing it mid-way works. Speed matters: a fast scroll stretches, bends or blurs it, and it relaxes after.
 6. **It ends as something.** The last frame of a movement is the layout of the next part, not an empty place where something was.
 
-Plan as many **moments** as the Motion dial says, 1 to 3, that follow all six, and leave everything else nearly still. Answers to a click or drag (Small motions, below) are not moments and are not counted: all of them ship. Ten small effects that play by themselves are clutter; three big ones are a page people describe to a friend.
+Plan as many **moments** as the Motion dial says, 1 to 3, that follow all six. Between them the page stays alive in a quieter way ("Between the moments", below). Answers to a click or drag (Small motions, below) are not moments and are not counted: all of them ship. Ten small effects that play by themselves are clutter; three big ones are a page people describe to a friend.
 
 **Storyboard each moment first:** five frames, at 0, 25, 50, 75 and 100%, one line each, saying where every part is and which single line of text is on screen, if any. If two neighbouring frames read the same, something is missing between them.
 
@@ -60,6 +60,8 @@ parts.forEach((el, i) => {
 ```
 
 **Shape to shape, the middle must also be a shape.** Lines or particles that fly straight from one form to the next pass through a knot. Let them travel in order along the form (first line first, 2 to 3% of the scroll apart), match each point to the nearest point of the next form, or gather them into one simple form in between: a line, a bundle, a circle. Stop the scroll at 30, 50 and 70% and look: if it is a tangle, it is not finished.
+
+**Between the moments.** Go through the other sections and ask of each what would make it feel less like a printed page: something that answers the hand, a picture that changes with the text, a part that arrives in its own way, a detail that lives. Use it where it fits, and keep it small: subtle is enough, and not everything has to be cinematic. Where nothing fits, a sharp picture and good type stay still, and that is better than an effect put there to have one. Two or three still sections in a row are the sign that the search was given up too early. Sections that fade up do not count.
 
 **No empty window.** Between two moments, no more than half a window height without a picture or a headline. Check it at every half window of scroll.
 
@@ -143,7 +145,7 @@ The big moments make people look, the small motions make them believe it. **What
 
 ## Scene transforms
 
-Give every scene change a different one, chosen because the subject would do it.
+Give every scene change a different one, chosen because the subject would do it. **This is where a page is most often remembered:** people describe how one part turned into the next. So the border between two sections, above all where the ground goes from dark to light, is designed and not left to a straight edge. The shape, the material or an object of the first part becomes something in the second. All of them belong to one family of shapes. A plain cut is fine where the subject stays the same.
 
 - **Open from a strip:** the first image grows from a thin line to full screen
 - **Pass through:** the camera goes into an opening, lens or gap in the thread and comes out in the next scene
@@ -159,6 +161,7 @@ During a transform, text leaves first (about 200 ms), the scene moves, then new 
 
 - Headlines rise out of a line mask, by letter or word: `overflow: clip` on the line, `translateY(110%)` to 0. Keep the full text for screen readers and hide the split copies with `aria-hidden`.
 - Secondary text: 8 px of blur, 12 px of travel and opacity, together.
+- **Text moves with its picture.** When a step, a tab or an object changes, its number counts or rolls and its words change in the same movement, from the same side and with the same weight. A picture that transforms beside text that is simply swapped feels half finished.
 - A plain fade up on every section reads as a template. Use a mask, or nothing. The same mask on every headline is a template too: hero and moments only.
 
 ## Interface feedback

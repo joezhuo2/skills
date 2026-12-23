@@ -84,6 +84,8 @@ A button that only gets a little lighter feels dead. A good hover answers three 
 - In within 120 to 180 ms, out within 250 to 350 ms. Nothing changes the layout, nothing jumps by more than 2 px, text does not get blurry.
 - Keyboard focus gets the same picture plus the ring. Under `(hover: none)` the press state carries all of it.
 
+**Point at what you mean.** Where a list, a step or a recording stands beside a picture, people have to find by themselves what the words are about. Connect them: when a line is hovered, chosen or played, the place in the picture answers, and where it makes sense the other way round too. A box drawn around it is the first idea and the dullest. Look for one from this page: a lens in the signature's shape travels there and enlarges it, light falls on it and the rest goes dark, the part lifts out of the picture, everything else loses its color, the camera leans in. It travels from place to place, it does not blink on and off, and what it shows stays readable.
+
 **Fills need room.** Anything that gets a background on hover, focus, press or selection already needs the padding for it at rest: 12 to 16 px at the sides, 8 px or more above and below. To keep its text on the page's edge, let the box stick out by the same amount (negative margin), and end the hairlines at the text. Text that starts exactly at the edge of its fill is the most common mistake in lists.
 
 ## Nav
@@ -102,7 +104,8 @@ Loose words spread over the top of the page are a list of links. A nav is one ob
 - Outer radius = inner radius + the space between. The action inside a 52 px bar is 40 px high with 6 px around it.
 - On a light page the bar is lighter than the ground, on a dark one a little brighter: set `--bar`, for example the ground mixed with 45% white. The colors can be set again on any section or on the bar itself.
 - It has its own ground so that text never shows through, and takes the tone of the section behind it.
-- **One main button and one product name on screen at a time.** While the hero, a section or the ending shows the main button, the one in the nav is gone or a quiet link. The footer does not repeat the name while the nav shows it.
+- **One main button and one product name on screen at a time.** While the hero, a section or the ending shows the main button, the one in the nav is gone or a quiet link. The footer does not repeat the name while the nav shows it. Which of the two stays is a choice: a hero with a strong picture may leave the button to the bar and keep its corner free.
+- **Links beside the main button** (source, releases, community) can be icon buttons in the bar when the icon is widely known, each with a name for screen readers and its own small answer to hover and click. They need not stand as words in the hero or the ending.
 - **What is selected says so.** If one part of a group is raised, colored or larger, people can tell at once why, and what it changed. A group that has no selection has no part that stands out.
 - A click on a link travels to its section, and the mark goes with it. It never teleports.
 - On a phone: brand and action, and one menu button if there are more than 3 sections.

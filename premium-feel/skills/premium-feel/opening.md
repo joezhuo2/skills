@@ -106,6 +106,8 @@ The first and the last screen are read in a second, on both routes. **This is ab
 - A crowd is right only when the crowd is the message, such as thousands of orders in one evening. Even then the middle, or the place of the headline, stays clear.
 - **Test:** look for one second, look away. If you remember two things or a pattern, take things out. Then look at it at 390 px wide: buttons and text stand on calm ground there too.
 - The ending is not a second hero with more in it. It has the same object at rest, or what became of it, and it arrives there with weight: parts come together, the light changes, the camera sets down. The object is there to look at and play with; the button under it is the only thing that downloads or buys.
+- **The ending has room and one button.** Platforms, versions and notes are behind it or in one quiet line. If its object can answer the hand in a way worth trying, it does; if the only idea is an ordinary one, it rests.
+- **Look at the corners and edges of a shaped panel.** What is left over beside a cut or rounded shape is part of the picture: it shows the section before, or a ground that belongs there, never two dark triangles.
 
 ## The ground is never one color
 
@@ -114,6 +116,7 @@ On both routes, a hero on one flat color, or on a gradient within one hue, looks
 - At least two clearly different tones meet in it, such as warm against cool or deep against bright, and they come from the light, the material or the place, not from a gradient laid behind the object.
 - The light does something to the ground: a pool, a long shadow, a reflection, haze with depth.
 - **Test:** shrink the hero to 40 px wide. If it is one color with a spot in the middle, go back to Place and Light in the sheet.
+- **The colors and the texture belong to the product:** its own colors, one that complements them, or black, white and their greys. The texture is that of the page's material. Smoke, clouds and haze in a color found nowhere else on the page look borrowed.
 - A brand that is strictly one color gets the difference from brightness and texture, over most of the range from dark to light.
 
 ## The hero does one thing

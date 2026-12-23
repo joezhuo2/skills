@@ -17,10 +17,17 @@ People remember a thing, not a layout. So the signature is built like one:
 
 The sections between the ends are where people have time to play, and where pages usually go still. A camera that tilts with the pointer is the base, not an answer.
 
-- **Every section with a scene or an object has one answer to the pointer and one to a click** that belong to what is there: the ground ripples, parts make way and lean back, a surface is wiped clear, ink or air swirls behind the pointer, a piece is picked up and thrown.
+- **Ask of every section with a scene or an object what the pointer and a click could do there,** and build it where it fits what is there: the ground ripples, parts make way and lean back, a surface is wiped clear, ink or air swirls behind the pointer, a piece is picked up and thrown. Where nothing fits, leave it out: an effect without an idea is worse than none.
 - They come from one family, so the page feels like one material, and differ in what they do.
 - One strong pointer effect per section. It runs in the scene or behind the text; text and screenshots stay sharp, and it rests when the hand does.
 - Fluid, ripple and distortion effects are in Libraries at the end of [interface.md](interface.md), in the colors and with the weight of this page.
+
+### The same thing, as good everywhere
+
+An object that comes back is recognised by its material, not only by its outline. A richly lit, textured shape in the hero that returns as a flat outline with a word in it looks like a part that was not finished.
+
+- By default it keeps texture, light, edge and sharpness at every size, also as a button, a list or a small mark.
+- A plainer version is right when it is **meant**: a drawing of the object, a sign, a quiet state that fills in on hover. Then it is clearly different, not slightly worse, and you can say why.
 
 ### Where the idea comes from
 
