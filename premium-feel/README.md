@@ -57,7 +57,7 @@ Restart Claude Code afterwards. The checks need a browser tool, such as the
 | Part | What happens |
 |------|--------------|
 | Direction | Draws one of six options for each of six choices: signature, opening, story, ground, type and interface. Builds of the same product get different draws. |
-| Scene and motion | One object or effect runs through the whole page, and every big movement shows something the text claims. |
+| Scene and motion | One 3D object runs through the whole page and answers a click, and every big movement shows something the text claims. |
 | Small motions | Nothing snaps: the page coasts after you let go of the wheel, links travel, folds open, buttons turn into their answer. |
 | Pictures | Uses your real screenshots and recordings, and names the ones that are missing or too soft. |
 | Apps | Dashboards and tools follow their own, calmer rules. |
@@ -80,6 +80,12 @@ building one:
 
 ```
 /premium-feel:premium-feel audit the settings page
+```
+
+Pages get 3D unless you say otherwise:
+
+```
+make a landing page for the product in this repo, no 3D
 ```
 
 ## Files

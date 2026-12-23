@@ -4,6 +4,22 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.2] - 2026-12-22
+
+### Added
+
+- Pages are built around a real 3D object: at least 12 solid parts in the hero, and 3D in at least half of the sections.
+- If your prompt or project rules out 3D, there is none, not even an imitation. What your prompt asks for beats every rule of the skill.
+- The object answers a click, tap or key, not only the pointer.
+- Sliders that compare two pictures reach both ends and have hover, press and focus states.
+- Rules for long jobs, so new screenshots do not use up the memory the page needs.
+
+### Changed
+
+- Far less small text on pages: a section is a headline and a picture. How something was measured is a link.
+- The last section no longer repeats what the page behind its button says.
+- A hero holds a headline, one button and one quiet link, and its ground is never one flat color.
+
 ## [0.1.1] - 2026-12-22
 
 ### Added
