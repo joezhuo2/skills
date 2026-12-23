@@ -58,13 +58,13 @@ Switzer, General Sans, Gambetta and Sentient come from Fontshare, the rest from 
 | Voice | Setting |
 |---|---|
 | Display | as above, full ink |
-| Lead, the one sentence under a headline | 18 to 20 px, weight 400, ink at 72%, at most 34 em wide |
+| Lead, the sentence under a headline, only where it is needed | 18 to 20 px, weight 400, ink at 72%, at most 34 em wide |
 | Control: buttons, nav, tabs | 14 to 15 px, weight 500 to 600, tracking -.005em |
 | Small: captions, notes, table heads | 13 px, weight 500, ink at 60% |
 
 A title of a list entry is the text size in weight 600, not a size of its own.
 
-**Render before deciding.** Put the real first screen (nav, headline, lead, both buttons) in all three candidates on one page, on the real ground color, and look at the screenshot. Then run `[...document.fonts].filter(f => f.status === 'loaded').map(f => f.family + f.weight)`: a family missing from it has silently fallen back to a system font. Reject one that has a letter you notice before the word, numbers that sit at different heights, or strokes that vanish on the ground.
+**Render before deciding.** Put the real first screen (nav, headline, both buttons) in all three candidates on one page, on the real ground color, and look at the screenshot. Then run `[...document.fonts].filter(f => f.status === 'loaded').map(f => f.family + f.weight)`: a family missing from it has silently fallen back to a system font. Reject one that has a letter you notice before the word, numbers that sit at different heights, or strokes that vanish on the ground.
 
 **What makes type look cheap:**
 

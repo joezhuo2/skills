@@ -8,6 +8,7 @@ People remember a thing, not a layout. So the signature is built like one:
 - **It is drawn live,** in WebGL, or on a canvas for thin parts, so it can turn, come apart and answer the hand. CSS boxes and a blurred edge are not enough.
 - **It is the claim.** For a moving company that needs one van: forty wooden crates stand in the hero, fold into each other, and the last one closes as the van's door. The number, the promise and the product are one object.
 - **It carries the page.** At least three sections use it, each in a new role, and the last one is the button or the thing next to it.
+- **It answers a click, not only the pointer.** In the hero and where it stands last, a click, tap or Enter makes it do its own thing, bigger than the hover: the crates burst open and pack themselves again. It starts within 100 ms from the point that was hit, can be clicked again midway, ends where it began, and never gets in the way of the button. It is a real button with a name for the keyboard, and the pointer shows that it can be pressed.
 - **It survives two tests.** With every text and screenshot hidden, the hero is still a picture worth keeping. Described in one sentence, it names an object and what happens to it: "crates that pack themselves into a van", not "a line that separates before and after".
 
 If the drawn cells point to something flat (a line, a tick, an edge, a number), ask what it would be if somebody had to manufacture it, and build that.

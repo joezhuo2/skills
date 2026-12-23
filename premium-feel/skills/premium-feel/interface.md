@@ -27,6 +27,13 @@ Every one ships with all seven parts. Draw them in canvas or SVG with the materi
 
 And three responses: hover shows a ghost head with the value there; dragging lifts the head and spreads the scale near the pointer; arrow keys move it one step with a visible focus. What it controls runs after the head and settles (`glideSlider()`); nothing jumps when the track is clicked.
 
+**A divider that compares two pictures** is a slider too, and usually the one left unfinished:
+
+- **It reaches both ends.** At 0 and at 100% one picture covers everything, with no strip or corner of the other. A slanted or curved edge needs extra travel for that: move it until its last corner has left the frame. The handle itself stays inside the frame and can be grabbed again.
+- **The handle has states.** Hover: it grows or lights up and the edge brightens. Press: it tightens and the cursor changes to `grabbing`. Focus: a ring, and arrow keys, Home and End work.
+- It can be dragged from anywhere on the picture, and a click sends it there.
+- **Try it:** drag to both ends and past them, and take a screenshot at each end, at rest, on hover and while pressed. All five differ.
+
 One instrument on the page is the **main** one and gets 80 to 200 px of height. The others are smaller relatives of it, made of the same parts.
 
 Different scenes and views may show the same data in a different form. Pick the form from the subject: a dial, a level, a map track, a stack, a strip of samples, a ring. A curve along the bottom edge is the default everybody reaches for, so use it only when the shape of the curve is itself the news.

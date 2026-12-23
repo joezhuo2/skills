@@ -33,7 +33,7 @@ Write down which one fits and why before building it. The first that comes to mi
 | **A line opens** | A thin line draws itself, stands for the horizon, a seam or a slot, then parts into the full picture | Architecture, furniture, screens, precise and calm brands | The line reads as a loading bar and nothing follows from it |
 | **The picture arrives in parts** | It unrolls along a curve, turns in as slats, or lands in strips 40 to 60 ms apart | Paper, cloth, print, travel, anything folded, rolled or stacked | The strips are even, straight and have no reason |
 
-Beats of a 2 s opening: 0 to 0.3 s ground and first mark, 0.3 to 0.9 s the one thing people watch, 0.9 to 1.6 s it turns into the hero while the headline comes in, 1.6 to 2 s nav, lead and button settle. The beats overlap; at no point does everything stand still.
+Beats of a 2 s opening: 0 to 0.3 s ground and first mark, 0.3 to 0.9 s the one thing people watch, 0.9 to 1.6 s it turns into the hero while the headline comes in, 1.6 to 2 s nav and buttons settle. The beats overlap; at no point does everything stand still.
 
 ## Build it from the end
 
@@ -90,9 +90,18 @@ A sparse hero is not an empty one:
 
 - The picture fills the window, or the word fills its width, or an object stands so well in its space that the empty part looks placed. A small object in the middle of a gradient is none of these.
 - The picture is excellent and sharp at 2x. If the only one there is is weak, build the rich route or lead with type.
-- At most four pieces of text: name, headline, one sentence, one button.
+- At most four pieces of text: name, headline, one button, one quiet link.
 - The six layers and the count of 8 do not apply to it. Everything about type, spacing, states and speed applies twice, because there is nothing to hide behind.
 - Later sections of a sparse page may be richer. It never turns into rows of cards.
+
+## The ground is never one color
+
+On both routes, a hero on one flat color, or on a gradient within one hue, looks unfinished however good the object is.
+
+- At least two clearly different tones meet in it, such as warm against cool or deep against bright, and they come from the light, the material or the place, not from a gradient laid behind the object.
+- The light does something to the ground: a pool, a long shadow, a reflection, haze with depth.
+- **Test:** shrink the hero to 40 px wide. If it is one color with a spot in the middle, go back to Place and Light in the sheet.
+- A brand that is strictly one color gets the difference from brightness and texture, over most of the range from dark to light.
 
 ## The hero does one thing
 

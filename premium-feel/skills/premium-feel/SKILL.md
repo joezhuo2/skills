@@ -117,8 +117,8 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
 | **Thread** | The one physical thing that is on screen from first pixel to footer, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
-| **Body** | What the signature is made of, its parts, its edge, its surface, how it is drawn (WebGL, or canvas for many thin parts), and the three or more sections it fills |
-| **Hero** | Sparse or rich, with the reason, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
+| **Body** | What the signature is made of, its parts, its edge, its surface, how it is drawn (WebGL, or canvas for many thin parts), the three or more sections it fills, and what a click on it does |
+| **Hero** | Sparse or rich, with the reason, the two or more tones of its ground, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
 | **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one hardest to imagine elsewhere: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
@@ -198,8 +198,9 @@ Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway throug
 5. Move the pointer slowly and fast over everything that reacts to it, and look at 2x zoom while it is held there. Does it stay as smooth as at rest?
 6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other?
 7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
-
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
+9. On a page, hide every text smaller than the headlines, except on controls. Is anything now misunderstood? What is not missed is deleted.
+10. Click the signature, and drag every slider and divider to both ends. Does the first answer, and do the others arrive with nothing left over?
 
 Fix and look again. The first pass usually has too little happening in the picture and too much lying on top of it, so plan for five rounds or more. The first two are about the signature and the scenes, the later ones about the interface. The scripts of step 8 find faults; they never say that a page is good.
 
