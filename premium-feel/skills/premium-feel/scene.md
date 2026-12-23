@@ -28,16 +28,24 @@ People remember a thing, not a layout. So the signature is built like one:
 - It starts within 100 ms from the point that was hit, can be interrupted, and never gets in the way of the button. It is a real button with a name for the keyboard, and the pointer shows that it can be pressed. Hover, ambient movement and small effects may be there simply because they are beautiful.
 - **It survives two tests.** With every text hidden, the hero is a picture worth keeping, and it shows this product or what it does. Described in one sentence, it names the product or a part of it and what happens to it: "crates that pack themselves into a van", not "a line that separates before and after", and not "a rock that breaks" for something that has nothing to do with rocks.
 
-### Something to touch in every part
+### Something to touch, where it belongs
 
-The sections between the ends are where people have time to play, and where pages usually go still. **A camera that follows the pointer, or parts that shift, lift or tilt a little under it, does not count as an effect.** It is on every page, nobody remembers it, and it makes different pages feel like one. It may run quietly underneath or be left out.
+**Simple is where every section starts.** A clear sentence beside a sharp picture is a finished section. An effect comes in only when it wins against that version:
 
-- **Ask of every section with a scene or an object what the pointer and a click could do there.** What the product or its material would really do comes first. Where nothing fits, leave it out: an effect without an idea is worse than none.
-- **The picture itself changes, not only its position.** Liquid, smoke or ink is stirred; a picture or the ground ripples or bends; something is wiped clear or uncovered; a thing breaks into pieces and gathers again. These show what is meant, they are not a menu: the best one for this page may be none of them.
-- **Look at what exists before deciding.** Go through the pointer and picture effects of a few libraries (Libraries at the end of [interface.md](interface.md)) and write down at least three candidates, each with what it would do to this product. A cheaper subagent can do the search: give it the product, the material and the sections, and ask for name, link, license, what it does and whether it runs without a framework. The choice stays with you.
+- **Leave it out, then compare.** Look at the section with and without the effect. It stays if people understand more with it, or if it is the one moment of the page they will tell others about. "It looks richer" is not enough.
+- **It belongs to this product and this sentence.** Say in one line why it is this movement and no other. Water, ink, smoke, shards or strips in a page that has nothing to do with them are borrowed, however well they are made.
+- **The signature's treatment stays with the signature.** If the hero is cut, folded, frozen or dotted, the pictures after it are not. A picture that people should look at is shown whole, sharp and still; so is every picture in a set of pictures.
+- **What people read, study or look up stays calm:** documentation, technical stories, timelines, numbers, long lists. There an effect explains a step or it goes.
+- **What already works is not decorated.** When improving a page, fix what is unclear, slow or broken first. A new effect needs a problem that it solves.
+
+**A camera that follows the pointer, or parts that shift, lift or tilt a little under it, does not count as an effect.** It is on every page, nobody remembers it, and it makes different pages feel like one. It may run quietly underneath or be left out.
+
+- **Where a section passed the test above, ask what the pointer and a click could do there.** What the product or its material would really do comes first.
+- **The picture itself changes, not only its position:** something is uncovered, opened, filled, sorted, taken apart or put to use.
+- **For the one or two strongest places, look at what exists before deciding.** Go through the pointer and picture effects of a few libraries (Libraries at the end of [interface.md](interface.md)) and write down at least three candidates, each with what it would do to this product. A cheaper subagent can do the search: give it the product, the material and the sections, and ask for name, link, license, what it does and whether it runs without a framework. The choice stays with you.
 - **No kind of effect comes twice on a page.** They share one material, color and weight, so they still belong together.
-- One strong pointer effect per section. It runs in the scene or behind the text; text and screenshots can be read, and it rests when the hand does.
-- **Test:** hold the camera still and compare a screenshot at rest with one while the pointer moves, and one after a click. If you have to search for the difference, there is no effect yet.
+- At most one strong pointer effect per section, and sections without one are normal. It runs in the scene or behind the text; text and screenshots can be read, and it rests when the hand does.
+- **Test:** hold the camera still and compare a screenshot at rest with one while the pointer moves, and one after a click. If you have to search for the difference, make it clear or take it out.
 
 ### The same thing, as good everywhere
 

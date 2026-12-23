@@ -33,7 +33,7 @@ Watch it as well as measure it: take 8 screenshots in a row, 50 ms apart, during
 Basic motion: things fade or slide in once when they appear, each alone, and then nothing happens. Hover changes a color. To get past that:
 
 1. **Motion explains.** Every big movement shows something the text claims: faster, smaller, many into one, inside out. If the claim is understood as well from a still picture, choose another movement.
-2. **Parts, not blocks.** A picture that moves as one flat rectangle is a slide. Split it: panels, rows, letters, lines, layers at different depths, each with its own start and path.
+2. **Parts, not blocks.** In a big moment, a thing comes apart where it really has joints: its panels, its layers, its pieces, each with its own start and path. A picture is not cut into strips, tiles or letters that it does not have; without real joints it moves whole.
 3. **Cause and follow-through.** One thing moves first and the others answer 40 to 120 ms later: the ground takes the light, neighbours make room, a trailing part lags, overshoots a little and settles.
 4. **Two properties that disagree.** Position arrives before scale, the edge opens faster than the content inside it moves. Everything on one curve and one duration looks like a preset.
 5. **It can be steered.** The scroll scrubs it forwards and backwards, the pointer bends it, and grabbing it mid-way works. Speed matters: a fast scroll stretches, bends or blurs it, and it relaxes after.
@@ -61,7 +61,7 @@ parts.forEach((el, i) => {
 
 **Shape to shape, the middle must also be a shape.** Lines or particles that fly straight from one form to the next pass through a knot. Let them travel in order along the form (first line first, 2 to 3% of the scroll apart), match each point to the nearest point of the next form, or gather them into one simple form in between: a line, a bundle, a circle. Stop the scroll at 30, 50 and 70% and look: if it is a tangle, it is not finished.
 
-**Between the moments.** Go through the other sections and ask of each what would make it feel less like a printed page: something that answers the hand, a picture that changes with the text, a part that arrives in its own way, a detail that lives. Use it where it fits, and keep it small: subtle is enough, and not everything has to be cinematic. Where nothing fits, a sharp picture and good type stay still, and that is better than an effect put there to have one. Two or three still sections in a row are the sign that the search was given up too early. Sections that fade up do not count.
+**Between the moments.** Go through the other sections and ask of each what would make it feel less like a printed page: something that answers the hand, a picture that changes with the text, a part that arrives in its own way, a detail that lives. Use it where it fits, and keep it small: subtle is enough, and not everything has to be cinematic. Where nothing fits, a sharp picture and good type stay still, and that is better than an effect put there to have one. Several calm sections in a row are fine when their pictures are good.
 
 **No empty window.** Between two moments, no more than half a window height without a picture or a headline. Check it at every half window of scroll.
 
@@ -144,6 +144,8 @@ The big moments make people look, the small motions make them believe it. **What
 - With reduced motion the end state is there at once, with its label and check.
 
 ## Scene transforms
+
+**A transition continues what the page is about.** It is made of what is on both sides of it: a part that stays, a picture that opens into the next, an edge that moves on. A material that appears only to change the section (a flood, a cloud, a burst of pieces) belongs to another page. A clean cut or a short move is always a good transition, and better than a clever one that needs an explanation.
 
 **The same thing from another side is not a new scene.** Put the stills of all scenes next to each other. If they show one object in one room and only the camera has moved, something still has to happen to the thing or its world: it changes its state, its form or its use, or becomes the tool that explains the next claim. Whether the color of the page turns with it, or a section gets a form of its own, follows from what that section has to show. None of these is a duty: a page that is strongest in one room stays there and can say why. The same goes for the shapes of the logo: good where they do something, decoration where they are only repeated.
 

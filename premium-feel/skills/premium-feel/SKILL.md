@@ -21,6 +21,7 @@ A correct, tidy, expected result is a failure of this skill. In every project, f
 - One rule of this skill may be broken on purpose where it makes the idea stronger: name it in the report.
 - **In an app or tool** the invention is one control, view or transition that only this product could have. Everything around it stays familiar, and Motion stays at 1 or lower where people work for hours.
 - The invention reaches the small things: at least one button, fold or slider answers in a way only this product would (Small motions in motion.md).
+- **Inventive once, simple everywhere else.** The invention goes into the signature and the one or two moments that carry the claim. The other sections are plain, sharp and quick to understand, and an existing page that people like keeps its calm.
 - Inventive is not crowded: "Calm" in details.md holds. Budget 3 stays 3, and the product's identity is kept.
 
 **The word "audit"** in the request, or review, critique, "what is off": build nothing, follow [audit.md](audit.md) and stop there.
@@ -123,7 +124,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
 | **Body** | What the signature is made of, its parts, its edge, its surface, the sections where it has something to do, where 3D is used and what it shows there that a picture could not, and what people can do with it, by pointer and by click |
 | **Hero** | Sparse or rich, with the reason, its ground and why it is quieter than the object, its few pieces of text and the one place they stand, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
-| **Pointer** | For every section with a scene or an object: what the pointer and a click change in the picture, the candidates you looked at, and the library part you take or why your own is better. No kind twice, and a moving camera or shifting parts do not count. "Something to touch in every part" in [scene.md](scene.md) |
+| **Pointer** | Which sections stay simple, and which few get an effect. For those: what it explains, why it is this one for this product, what the pointer and a click change in the picture, the candidates you looked at, and the library part you take or why your own is better. No kind twice, and a moving camera or shifting parts do not count. "Something to touch, where it belongs" in [scene.md](scene.md) |
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
 | **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one that says most about this product: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
@@ -206,10 +207,10 @@ Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway throug
 7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. Calm is not empty: something stands on the calm ground and touches it with a shadow, a reflection or an edge. A plain black or white one is fine then. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
 9. On a page, list every text smaller than the headlines that is not on a control, and read the list as a whole ("Few words on a page" in details.md). One in a moving moment is unfinished. Then read each headline alone: does it make sense, and would anyone miss it? In every step of a moment, cover the line: does the visual still show the claim?
-10. Click every object three times, in every section, and move the pointer through it. Is there something to play with, does the picture itself change and not only its angle or position, would a stranger know without being told that it can be pressed, is every result seen without searching, is no effect there twice, and does the page stay where it is? Drag every slider and divider to both ends: nothing is left over.
+10. Click every object three times, in every section, and move the pointer through it. First switch every effect and transition off, one at a time: what is as good or clearer without it goes. For those that stay: is it worth playing with, does the picture itself change and not only its angle or position, would a stranger know without being told that it can be pressed, is every result seen without searching, is no effect there twice, and does the page stay where it is? Drag every slider and divider to both ends: nothing is left over.
 11. Look for things that are there twice on one screen: main button, product name, the same number, the same picture, a second glass element, an object that does what the button beside it does.
 
-Fix and look again. The first pass usually has too little happening in the picture and too much lying on top of it, so plan for five rounds or more. The first two are about the signature and the scenes, the later ones about the interface. The scripts of step 8 find faults; they never say that a page is good.
+Fix and look again. The first pass usually says too little with its pictures and has too much lying on top of them, so plan for five rounds or more. The first two are about the signature and the scenes, the later ones about the interface. The scripts of step 8 find faults; they never say that a page is good.
 
 ## 8. Check it yourself before reporting
 
