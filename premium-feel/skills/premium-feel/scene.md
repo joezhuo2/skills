@@ -5,11 +5,24 @@
 People remember a thing, not a layout. So the signature is built like one:
 
 - **It has mass.** Thickness, an edge that catches the light, a surface, a shadow on its ground. Or it is hundreds of thin parts that move as one body.
-- **It is drawn live,** in WebGL, or on a canvas for thin parts, so it can turn, come apart and answer the hand. CSS boxes and a blurred edge are not enough.
+- **It is drawn live,** in WebGL, so it can turn, come apart and answer the hand. CSS boxes and a blurred edge are not enough.
 - **It is the claim.** For a moving company that needs one van: forty wooden crates stand in the hero, fold into each other, and the last one closes as the van's door. The number, the promise and the product are one object.
 - **It carries the page.** At least three sections use it, each in a new role, and the last one is the button or the thing next to it.
 - **It answers a click, not only the pointer.** In the hero and where it stands last, a click, tap or Enter makes it do its own thing, bigger than the hover: the crates burst open and pack themselves again. It starts within 100 ms from the point that was hit, can be clicked again midway, ends where it began, and never gets in the way of the button. It is a real button with a name for the keyboard, and the pointer shows that it can be pressed.
 - **It survives two tests.** With every text and screenshot hidden, the hero is still a picture worth keeping. Described in one sentence, it names an object and what happens to it: "crates that pack themselves into a van", not "a line that separates before and after".
+
+### How much there is
+
+One nice object on an otherwise flat page is half of it. On a page, unless the exception below holds:
+
+- **It is real 3D:** geometry with thickness, lit by the scene's light, seen by a camera that moves. A flat drawing on a canvas does not count.
+- **The hero shows 12 or more separate solid parts:** the body in its pieces, or the body with things that belong to it, at three depths or more. On the sparse route the one object has them as its own parts; if a photo or a word is the hero, they stand in it or pass in front of it.
+- **They have different jobs.** Some carry the product's pictures or marks, some move when the pointer or the scroll reaches them, some only give depth.
+- **3D is on screen in at least half of the sections,** never gone for more than two windows of scrolling, and each time in another arrangement: gathered, taken apart, in a row, close up, seen from above.
+- Screenshots and photos stand in the same space: on a face of the object, held by it or lit by it. Not in a separate block under it.
+- More parts, not more words or controls. Repeated parts are instanced, so 200 cost about as much as one.
+
+**The exception is what the user says.** If the request, or a written decision of the project, asks for no 3D, no WebGL or a flat look, there is none, and no imitation of it either: no tilted cards, no fake perspective, no rendered pictures of 3D objects. The signature is then built from flat shapes, line, type, photos or paper-like layers, with the same number of parts, the same roles in at least three sections and the same answer to a click. "Clean", "simple" or "minimal" alone means fewer things around the object, not that there is none. Do not ask; say in the report which way you took it.
 
 If the drawn cells point to something flat (a line, a tick, an edge, a number), ask what it would be if somebody had to manufacture it, and build that.
 

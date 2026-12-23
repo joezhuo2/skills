@@ -41,8 +41,9 @@ It means something else in every product. Work it out before choosing anything, 
 | **Budget** | Effects are free | Every ms and MB is a promise | What the README boasts about: speed and size, or looks |
 | **Warmth** | Exact, neutral, cool | Material, tactile, characterful | The existing palette, name and tone |
 
-4. **Identity is kept.** The product's own decisions, accent, light source and signature beat every default in this skill. Make them more precise; do not replace them. If this skill contradicts a written decision, follow the decision and mention it.
-5. **Modes get their own dials.** An app with a scenic and a plain layout is set twice, and shares type, accent and icons.
+4. **The user's words come first.** What the request asks for or rules out (no 3D, no animation, a color, a length) beats the draw, the dials and every rule here.
+5. **Identity is kept.** The product's own decisions, accent, light source and signature beat every default in this skill. Make them more precise; do not replace them. If this skill contradicts a written decision, follow the decision and mention it.
+6. **Modes get their own dials.** An app with a scenic and a plain layout is set twice, and shares type, accent and icons.
 
 The same word leads to very different work:
 
@@ -117,7 +118,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
 | **Thread** | The one physical thing that is on screen from first pixel to footer, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
-| **Body** | What the signature is made of, its parts, its edge, its surface, how it is drawn (WebGL, or canvas for many thin parts), the three or more sections it fills, and what a click on it does |
+| **Body** | What the signature is made of, its parts, its edge, its surface, how many solid parts the hero shows, the three or more sections it fills, and what a click on it does |
 | **Hero** | Sparse or rich, with the reason, the two or more tones of its ground, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
@@ -192,7 +193,7 @@ Before building a control, hero effect, chart or view change by hand, see the li
 Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway through every transition, with every pop-up open, and at 390 px wide. For each one answer:
 
 1. Cover the text. Can you still tell what this product is? Then cover every screenshot and recording too. **If nothing is left that people would describe to a friend, the page has no signature: go back to step 2, do not polish.**
-2. In the **scene**, count things at different depths. Under 8 is unfinished: go back to scene.md. A sparse hero is not counted: ask instead whether it is one idea, seen in a second, and excellent as a still. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
+2. On a page, count the solid 3D parts in the hero and the sections that have 3D in them. Under 12, or under half of the sections, is unfinished, unless the user asked for no 3D ("How much there is" in scene.md). In the **scene**, count things at different depths. Under 8 is unfinished: go back to scene.md. A sparse hero is not counted: ask instead whether it is one idea, seen in a second, and excellent as a still. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
 3. Zoom into any 300 px square of the thread. Is there texture, an edge, a mark? Smooth plastic is unfinished.
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
 5. Move the pointer slowly and fast over everything that reacts to it, and look at 2x zoom while it is held there. Does it stay as smooth as at rest?

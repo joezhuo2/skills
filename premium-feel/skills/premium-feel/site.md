@@ -23,17 +23,16 @@ If an illustration could be moved to a competitor's site unnoticed, redraw it.
 - Rank the features. The best 3 or 4 get a section. All others go together in one plain list near the end, names only or with 6 words each, 8 visible at most and the rest behind one control or a link to the docs. A page that explains everything sells nothing.
 - The hero and how the page opens follow [opening.md](opening.md).
 - The hero holds a headline, one button with one quiet link, and one picture. A sentence is added only if the headline and picture together do not say what the product is, 12 words at most. Measurements, stamps, switches, legends and footnotes are never in it.
-- How something was measured is a link, "How this was measured", to the public page that has the method (the repository, the docs). No note and no fold on this page. If a claim compares with another product and there is no such page, one short line stays.
 - The ground changes with the subject (night, paper, ice, brand dark), and the nav bar changes with it. Edges between grounds are clean cuts at section borders.
 - One grid under all of it. Very faint vertical lines at the page margins can show it. Sections may start on different columns of that grid.
 - At least one section is a rest: a headline and nothing else for most of a screen.
 
 ## Words
 
+"Few words on a page" in [details.md](details.md) comes first. What follows is for the words that are left.
+
 - **Two-tone headline:** the claim in full ink, the explanation continuing in the same size and line at 55 to 60% ink. It replaces a headline plus a grey paragraph. Two per page at most; on every section it becomes a tic and half the page's big type is grey.
 - **Key words in a muted paragraph** are lifted to full ink, two at most, so it can be read in 2 seconds.
-- **The big line stands alone.** A section is a headline and a picture. No caption, note or explanation under either, least of all in a pinned moment or a transition, where nobody can read it. Delete each small text and look again: it comes back only if people would now misunderstand the claim or not know how to use a control. Labels on controls, prices and legal text stay.
-- A small text that does stay is one line, 10 words at most, and there is one per section at most.
 - One display weight for the whole page (two if the draw says two weights: 400 or more for the lighter one), chosen as in the Type part of details.md.
 - True facts as big numbers with a small label over or under, on hairlines, without boxes.
 
@@ -69,6 +68,5 @@ A page with one screenshot and a lot of text does not show a product.
 - After the hero, a small bar keeps the product name and the one main button, always in the same place. It hides during a moment and at the footer.
 - An email field and its button are one control.
 - Price is said in the hero or right after it.
-- **The last section is the signature, one line and the button.** Do not repeat what the page behind the button says: list of installers, file types, system versions, install steps, warnings. Open that page and check that it does say it. If something people must know before they install is missing there, report it to the user, and keep it here as one quiet link until it is fixed.
 
 Then continue with steps 4 to 8 of SKILL.md. In step 7, question 2 counts per picture and not per screen.

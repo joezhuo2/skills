@@ -13,6 +13,14 @@ Clutter comes from many small things of equal strength, not from a rich picture.
 - Lists show 6 to 8 entries. Descriptions under every entry only when people choose between them.
 - Then the removal pass: hide each block in turn and look. If nothing is lost, it stays out. Do this at least once on every screen, and name what was removed in the report.
 
+## Few words on a page
+
+For every landing page, site, portfolio, campaign and story, whatever it is about. Not for tools, docs, forms and checkouts, where people need the explanation.
+
+- **The big line stands alone.** A section is a headline and a picture. No caption, note or explanation under either, least of all in a pinned moment or a transition, where nobody can read it. Delete each small text and look again: it comes back only if people would now misunderstand the claim or not know how to use a control. Labels on controls, prices, opening hours, addresses and legal text stay.
+- A small text that does stay is one line, 10 words at most, and there is one per section at most.
+- **Proof is a link.** How something was measured, tested, sourced or certified is one quiet link to the public page that says it. No note and no fold on this page. If a claim compares with a competitor and there is no such page, one short line stays.
+- **The last section is the signature, one line and the button.** It does not repeat what the page behind the button says: versions, options, steps, conditions, delivery. Open that page and check that it does say it. If something people must know before they decide is missing there, report it to the user, and keep it here as one quiet link until it is fixed.
 
 ## Spacing
 
