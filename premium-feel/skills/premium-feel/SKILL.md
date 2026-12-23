@@ -6,7 +6,7 @@ argument-hint: "[audit] [what to build, improve or review]"
 
 # Premium feel
 
-A premium page is a **place with something happening in it**, described in very few words. A generic page is one nice object on an empty gradient with paragraphs beside it.
+A premium page is a **place where something happens to the product**, described in very few words. A generic page is one nice object on an empty gradient with paragraphs beside it.
 
 Detail goes into the scene and into how things move. It never goes into more copy, more labels or more controls. **Rich picture, calm interface:** the scene may be full, what lies on top of it may not.
 
@@ -15,7 +15,7 @@ Detail goes into the scene and into how things move. It never goes into more cop
 A correct, tidy, expected result is a failure of this skill. In every project, for the part people will remember:
 
 - Write three signatures from the source you drew in "Draw the direction", drop the one that would come to mind for the whole field, and build the one that says most about **this product**. Its own logo, shapes and content are the first place to look ("Where the idea comes from" in [scene.md](scene.md)).
-- On a page it has a **body**: something built and lit that could stand in a room. See "A signature has a body" in [scene.md](scene.md). A line, a glow, an edge between two grounds, a ruler, a big number or a screenshot is not one.
+- On a page it has a **body**: something built and lit that could stand in a room. See "A signature has a body" in [scene.md](scene.md). A line, a glow, an edge between two grounds, a ruler, a big number or a flat screenshot is not one. The product's own screens, cut, stacked, opened or driven, are.
 - Let it return in new roles: it tells the story, frames a picture, becomes a chart, shapes the buttons, carries the last action.
 - Raise Presence and Motion of a page or scenic app by 1 over what step 0 finds. If they are already 3, the signature gets stranger, not the page fuller.
 - One rule of this skill may be broken on purpose where it makes the idea stronger: name it in the report.
@@ -74,7 +74,7 @@ These are examples of the method, not styles to copy. **Swap test:** if your sen
 
 Right after step 0 and before the sheet, for a new page, site, campaign, portfolio, story or game menu. Skip it for a tool, an audit, or a change to something that exists.
 
-Your first idea for a brief is the same one every time, and so is your second. Ten good designers would hand in ten different pages. So the starting point is drawn, and your work is to make that draw look inevitable.
+Your first idea for a brief is the same one every time, and so is your second. Ten good designers would hand in ten different pages. So the starting point is drawn, and your work is to make that draw look inevitable **for this product**. It decides form, never subject: "The product is the main actor" in [scene.md](scene.md) comes before every cell.
 
 1. Run `node <this skill's folder>/draw.mjs <product name>` once and write the six numbers down before you think about the look. It remembers what was drawn for this product on this computer, so other versions, also ones being built right now, get other cells. Without a shell, use the browser tool: `() => Array.from(crypto.getRandomValues(new Uint32Array(6)), (n) => n % 6 + 1)`. Numbers you make up yourself are not random.
 2. Read one cell per column, first number for the first column:
@@ -84,8 +84,8 @@ Your first idea for a brief is the same one every time, and so is your second. T
 | 1 | The product's own gesture: how it opens, moves, answers | The picture fills the window, the headline sits in its quiet part | One session from start to end | The product's own ground | Tight, heavy sans | Machined: small radius, bright top edge |
 | 2 | The shape of the logo | The headline is the picture: full width, the product seen through or between the letters | From the whole down to the smallest part | The opposite of the app's theme | Large, regular weight, neutral | Soft: larger radius, wide shadow |
 | 3 | Its smallest part (a line, a row, a tick), many times | Headline along the top edge, the product rises from the bottom, cut off | The old way, then this one | The accent's own family, deep or pale, as a full field | Wide | Flat: ink outlines, no gradients |
-| 4 | The thing it removes or replaces | One detail so close it is almost abstract; the scroll pulls back | The claim, then proof after proof, strongest first | Dark at one end of the page, light at the other | Condensed and tall | Glowing edges on dark bodies, or crisp shadow lines on light |
-| 5 | A true number made physical: its size, time or count | The object in the true middle, short texts at the edges of the window | One item followed through the whole product | The signature's material: paper, metal, glass, cloth, stone | Serif or slab | Cut or notched corners taken from the product |
+| 4 | The thing it removes or replaces, shown on the product itself | One detail so close it is almost abstract; the scroll pulls back | The claim, then proof after proof, strongest first | Dark at one end of the page, light at the other | Condensed and tall | Glowing edges on dark bodies, or crisp shadow lines on light |
+| 5 | A true number (size, time, count) built from the product's own screens, shapes or parts | The object in the true middle, short texts at the edges of the window | One item followed through the whole product | A material that belongs to the product's own look | Serif or slab | Cut or notched corners taken from the product |
 | 6 | What the user's hand does: a key, a drag, a command | A band of pictures runs off both sides, the headline stands in a gap | The reader operates each part in turn | Two grounds meeting at an edge that moves with the scroll | Two very different weights of one family | No boxes: type, space and lines; only the main button is solid |
 
 3. Every other rule still holds, and so does the identity: logo, accent and what the product has written down about its **website or brand**. Decisions about the inside of the app (its fonts, its theme, its layout) do not decide the page: the app's typeface stays in the app and its pictures, and the effect the app is known for may appear on the page beside the drawn signature. If a cell breaks a written decision, draw that column again (`draw.mjs <product name> <column>`) and say so. A cell that is difficult or not what you pictured is kept.
@@ -118,7 +118,8 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | Slot | Answer |
 |---|---|
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
-| **Thread** | The one physical thing that is on screen from first pixel to footer, and what it becomes in each scene |
+| **Showcase** | In 8 words, what the product is and what people do with it. What the hero shows of it. Then per section: the one thing it does there, the real screen, content or part that shows it, and the effect that happens **to that** and explains it |
+| **Thread** | The one thing that is on screen from first pixel to footer, the product, a part of it or something made from it, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
 | **Body** | What the signature is made of, its parts, its edge, its surface, the sections where it has something to do, where 3D is used and what it shows there that a picture could not, and what people can do with it, by pointer and by click |
 | **Hero** | Sparse or rich, with the reason, the two or more tones of its ground, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
@@ -134,12 +135,12 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Type** | Three candidates from the Type part of [details.md](details.md), rendered side by side with the real headline, then the pick, its weight and tracking |
 | **Composition** | Where the headline sits in each scene. Headline left with object right may appear once at most |
 
-If a line would also fit a different product, rewrite it. If the product comes with an obvious setting (a kitchen counter, a desk, a plain studio), write two less obvious places first and choose among the three.
+If a line would also fit a different product, rewrite it. If the product comes with an obvious setting (a kitchen counter, a desk, a plain studio), write two less obvious ones first and choose among the three. All three come from the product's look or use; far-fetched is not the same as inventive.
 
 **Long jobs.** New captures, demo data and research can use up the memory that the page itself needs.
 
 - Fill in the sheet first, then list the pictures it needs, eight at most, and take only those. Give the capturing to a subagent if there is one.
-- Build the signature before taking or cutting pictures. It must work with none.
+- Take the pictures the signature is made of first, then build the signature, then take the rest.
 - Save the filled-in sheet in a file outside the project. If the conversation was summarized, read that file, steps 2, 7 and 8 here and scene.md again before the next change.
 
 ## 2. Build the place
@@ -195,7 +196,7 @@ Before building a control, hero effect, chart or view change by hand, see the li
 
 Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway through every transition, with every pop-up open, and at 390 px wide. For each one answer:
 
-1. Cover the text. Can you still tell what this product is? Then cover every screenshot and recording too. **If nothing is left that people would describe to a friend, the page has no signature: go back to step 2, do not polish.**
+1. Look at the hero for five seconds. Do you know what this is and what you would do with it? Then cover the text of the whole page: can you still tell what the product does? Then name what people would describe to a friend. **If there is nothing, or if it happens to something other than the product, the page has no signature: go back to step 2, do not polish.** Last, the swap test from scene.md.
 2. In every **scene** ask two things. Has it depth, or is it one object on an empty ground? And is one thing seen first, or does it feel full? Between the ends more may happen; the first and last screen pass "Calm at both ends" in opening.md. Where 3D is used, name what it shows that a picture could not. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
 3. Zoom into any 300 px square of the thread. Is there texture, an edge, a mark? Smooth plastic is unfinished.
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.

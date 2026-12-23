@@ -56,6 +56,7 @@ Restart Claude Code afterwards. The checks need a browser tool, such as the
 
 | Part | What happens |
 |------|--------------|
+| Product first | The strongest effects happen to your product itself, and every section shows one thing it does. |
 | Direction | Draws one of six options for each of six choices: signature, opening, story, ground, type and interface. Builds of the same product get different draws. |
 | Scene and motion | One idea taken from the product runs through the page and answers a click, and every big movement shows something the text claims. |
 | Small motions | Nothing snaps: the page coasts after you let go of the wheel, links travel, folds open, buttons turn into their answer. |

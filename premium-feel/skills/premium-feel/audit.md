@@ -34,6 +34,7 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | Area | Look for |
 |---|---|
 | **Opening and hero** | Time to rest, white flash, hard cut, skip, second visit (open.js); does the opening become the hero; does the hero do one thing that shows its headline, also on touch; two or more tones in its ground, by the 40 px test ([opening.md](opening.md)) |
+| **Product first, pages only** | Is the product in the first screen; after five seconds, what is it and what would you do with it? For each big effect: does it happen to the product or to something else? Does each section show one thing it does, and does the effect help to understand it? Do material and place fit its look? The swap test ("The product is the main actor" in [scene.md](scene.md)) |
 | **Main idea, pages only** | Comes from the product itself, or is it an object of the whole field? Says something true about this one? ("Where the idea comes from" in [scene.md](scene.md)) |
 | **3D, pages only** | For each section: what does 3D show there that a picture could not, and where would it help but is missing? No count. Objects shown from a folder and from a server, none black ([scene.md](scene.md)) |
 | **Something to touch, pages only** | Each section with a scene or object: what does the pointer do beyond tilting the camera, what does a click do, is it worth doing twice? "Nothing fits here" is a valid result. No object scrolls the page or repeats a button ("Something to touch in every part" in [scene.md](scene.md)) |
@@ -55,7 +56,7 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **Small motions** | Links travel, folds open and close, buttons turn into their answer, pictures settle after a slider, pop-ups close the way they opened (Small motions in motion.md) |
 | **Icons** | One set, one line thickness, one size per context |
 | **Typing** | Caret and typed text have room on all sides: empty, full, focused, too long; placeholder and text in one place; nothing lies over the text; no cut tails or accents (Forms in details.md) |
-| **Images** | Sharp at 2x at its largest zoom; not stretched; one crop and treatment; no view used twice; shows what the text beside it says; recordings run smoothly; words beside a picture point at the place they mean ("Point at what you mean" in interface.md) |
+| **Images** | Sharp at 2x at its largest zoom; not stretched; one crop and treatment; no view used twice; shows what the text beside it says; recordings run smoothly; words beside a picture point at the place they mean ("Point at what you mean" in interface.md); try every highlight: is the control or result that the words name lit, exactly, and does the picture show that moment |
 | **Words** | Button labels say what happens; same thing has the same name everywhere; errors say what to do; no filler |
 | **Dividers and sliders** | Dragged past both ends: nothing of the other side left over; hover, press and focus differ (interface.md) |
 | **Pointer effects** | At 2x zoom with the pointer held on, beside and moving across: lines stay smooth, nothing jumps, bunches or changes thickness |

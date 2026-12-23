@@ -83,7 +83,7 @@ Both are premium. Choose one for the page, name the reason in the sheet.
 
 | | **Sparse** | **Rich** |
 |---|---|---|
-| Choose it when | One picture says it all: a photogenic product, a place, a person, food, clothes, a strong name. **Not for software:** a window full of text is not a photogenic picture, however sharp | What it does cannot be photographed: an app, a tool, a process, a system, something invisible or invented. Or the subject has a world of its own |
+| Choose it when | One picture says it all: a photogenic product, a place, a person, food, clothes, a strong name. **For software** a plain window is not enough, however sharp: its screens carry a hero when something is done with them ("The product is the main actor" in [scene.md](scene.md)) | What it does cannot be photographed: an app, a tool, a process, a system, something invisible or invented. Or the subject has a world of its own |
 | It is | One photo, video, object or giant word, and **one** effect | A place with six layers ([scene.md](scene.md)) |
 | Where the detail is | Inside the picture: light, texture, grain, a sharp edge. In the type: size, crop, spacing | In things at many depths |
 | Check | One idea, seen in a second, still good as a still | Depth everywhere, and still one thing seen first |
@@ -101,6 +101,7 @@ A sparse hero is not an empty one:
 The first and the last screen are read in a second, on both routes. **This is about the picture at rest, not about how it gets there.** A calm frame with a weak entrance is only plain: the opening, and the way into the ending, are two of the strongest moments of the page.
 
 - **One object, one line, the button.** Nothing else asks to be read: no second picture beside or on the object, no text in the scene that competes with the headline.
+- **The product is in the first screen,** not only its logo or a stand-in for it. Within five seconds a stranger knows what it is and what they would do with it, from picture and headline together. For software that means some of its real interface is seen and recognised, even if only through a shape or in part.
 - **People can say what the object is.** Cover the text and ask what is in the picture. "Some glass", "something blue" is a fail: step back until the outline, the edges and the ground it stands on are in view. A close-up of a surface is for the middle of the page, when people have seen the whole.
 - **About half of the window is calm:** ground, light, air, nothing with an edge or a letter in it. A picture that fills the window is calm where it is soft.
 - A crowd is right only when the crowd is the message, such as thousands of orders in one evening. Even then the middle, or the place of the headline, stays clear.

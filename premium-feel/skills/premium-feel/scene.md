@@ -1,5 +1,15 @@
 # Building the place
 
+## The product is the main actor
+
+A page exists to show a product. The most beautiful page about a metaphor sells the metaphor. So before any place, object or material:
+
+- **The strongest effects happen to the product itself:** its real screens, its content, its parts, what it makes, what people do with it. It is what opens, comes apart, turns, changes color, grows out of the last section. An effect that happens to something else while the product waits as a picture in between is in the wrong place.
+- **A metaphor may help, never replace.** A number, a comparison or a promise can become an object. That object is made of the product (its shape, its screens, its content), or the product comes out of it at once, and it does not lead more than one section.
+- **The world fits the product.** Material, light, color and place come from how the product looks and what it is like to use. A landscape or a material that has to be explained is the wrong one, however good it looks. The draw decides how things are shown, not what world they are in.
+- **Software** has no body, but it has screens, and they are material: cut into the product's shapes, seen through letters, stacked in depth, taken apart into panels, enlarged until one line fills the window, turned over from one state to another, driven by the reader. A flat window with a shadow is the beginning of an idea, not the idea.
+- **Swap test:** put another product's name and pictures into the page. If the big moments still work, they are not about this product. Start again from what it does.
+
 ## A signature has a body
 
 People remember a thing, not a layout. So the signature is built like one:
@@ -11,7 +21,7 @@ People remember a thing, not a layout. So the signature is built like one:
 - **It answers a click, not only the pointer.** A click on an object is an invitation to play: it cracks, spins, scatters, rings, opens. Something follows from it: the next click goes on from there, a part can be thrown or stacked, a trace stays for a while. A big effect that only runs backwards looks like an undo.
 - **A click on an object does not scroll the page, jump to a section or start a download.** Links and buttons do that, and nobody expects it from a thing. The exception is an object that plainly is a way in: a door, a map, a picker with names on it.
 - It starts within 100 ms from the point that was hit, can be interrupted, and never gets in the way of the button. It is a real button with a name for the keyboard, and the pointer shows that it can be pressed. Hover, ambient movement and small effects may be there simply because they are beautiful.
-- **It survives two tests.** With every text and screenshot hidden, the hero is still a picture worth keeping. Described in one sentence, it names an object and what happens to it: "crates that pack themselves into a van", not "a line that separates before and after".
+- **It survives two tests.** With every text hidden, the hero is a picture worth keeping, and it shows this product or what it does. Described in one sentence, it names the product or a part of it and what happens to it: "crates that pack themselves into a van", not "a line that separates before and after", and not "a rock that breaks" for something that has nothing to do with rocks.
 
 ### Something to touch in every part
 

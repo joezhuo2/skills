@@ -20,7 +20,8 @@ If an illustration would fit a site about anything, redraw it. The product's own
 ## Sections
 
 - 4 to 6 sections, each making **one** point with **one** picture: full width, content left, content right, a row running off the edge, one huge close-up. The same composition never comes twice in a row.
-- Rank the features. The best 3 or 4 get a section. All others go together in one plain list near the end, names only or with 6 words each, 8 visible at most and the rest behind one control or a link to the docs. A page that explains everything sells nothing.
+- **Each section shows one thing the product does, while it does it,** and the effect of the section makes that easier to understand: it leads the eye, compares, enlarges, turns before into after. Cover the effect: if the feature is as clear without it, the effect is on the wrong thing.
+- Rank the features. The best 3 or 4 get a section. All others go together in one plain list near the end, names only or with 6 words each, 8 visible at most and the rest behind one control or a link to the docs, unless the amount is the point ("Calm" in details.md). A page that explains everything sells nothing.
 - The hero and how the page opens follow [opening.md](opening.md).
 - The hero holds a headline, one button with one quiet link, and one picture. A sentence is added only if the headline and picture together do not say what the product is, 12 words at most. Measurements, stamps, switches, legends and footnotes are never in it.
 - The ground changes with the subject (night, paper, ice, brand dark), and the nav bar changes with it. Edges between grounds are clean cuts at section borders.

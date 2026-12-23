@@ -86,6 +86,8 @@ A button that only gets a little lighter feels dead. A good hover answers three 
 
 **Point at what you mean.** Where a list, a step or a recording stands beside a picture, people have to find by themselves what the words are about. Connect them: when a line is hovered, chosen or played, the place in the picture answers, and where it makes sense the other way round too. A box drawn around it is the first idea and the dullest. Look for one from this page: a lens in the signature's shape travels there and enlarges it, light falls on it and the rest goes dark, the part lifts out of the picture, everything else loses its color, the camera leans in. It travels from place to place, it does not blink on and off, and what it shows stays readable.
 
+It lands **exactly** on the control or the result that the words name. For an action that is the button people press or what it just changed, not the panel it happens to be in. The picture is taken at that moment: before the click if the button is shown, after it if the result is. Step through every line at each window size and look at what is lit. One that points beside the thing is worse than none.
+
 **Fills need room.** Anything that gets a background on hover, focus, press or selection already needs the padding for it at rest: 12 to 16 px at the sides, 8 px or more above and below. To keep its text on the page's edge, let the box stick out by the same amount (negative margin), and end the hairlines at the text. Text that starts exactly at the edge of its fill is the most common mistake in lists.
 
 ## Nav
