@@ -109,15 +109,31 @@ Loose words spread over the top of the page are a list of links. A nav is one ob
 
 **Crop test for both:** next to the same part of the best site you know in this field, does it look like it cost as much?
 
-## React libraries
+## Libraries
 
-Only when the project already uses React and Tailwind. They save time on behaviour (keyboard, focus, gestures, springs), not on looks: take the mechanics, then restyle body, mark, fill and action from the material sheet. Left as shipped, they look like everybody else's site. Use at most two, and read the site's `/llms.txt` first.
+They save time on behaviour (keyboard, focus, gestures, springs) and on shaders, not on looks: take the mechanics, then restyle body, mark, fill and action from the material sheet. Left as shipped, they look like everybody else's site.
+
+- Use at most two, and read the site's `/llms.txt` first if it has one.
+- Copy the source of the one part you need. Prefer a part that needs no package the project lacks.
+- Most need React and Tailwind. In any other project, use the rows marked **any stack** or rebuild the effect by hand.
+- An effect from here is never the signature. It carries one that comes from the subject.
+- Pick by what the part does for this product. Leave the dithered, glitching and gradient-text parts alone: they are on every generated page.
 
 | Need | Library |
 |---|---|
+| Hero ground or picture effect: water over a photo, light rays, fluted glass, paper, lens | Paper Shaders, shaders.paper.design (Apache 2.0; React, or its GLSL in **any stack**) |
+| Hero picture the pointer changes | Space UI, spaceui.one (MIT): Fluid Distortion Image, Liquid Mask Crossfade |
+| Hero headline: masked, unfolding, blurred in, pushed by the pointer | React Bits, reactbits.dev (MIT with Commons Clause): Masked Heading, Fold Text. Componentry, componentry.dev (MIT): Kinetic Text Reveal, Text Repel |
+| One big moment: type made of particles, image ripples, 3D stacks | Componentry |
+| One view carried into another | Libraries.dev, libraries.dev (MIT): Distortion Waves |
+| Menus, cards, tabs, digits and pages that open, resize and swap | Transitions.dev, transitions.dev (own license, CSS for **any stack**) |
 | Glass controls | Liquid Glass UI, liquidglass.onemorethink.dev (MIT) |
-| Dashboards, settings, sign-in, loading states | Arc UI, uiarc.dev (free part is MIT; Pro items are paid) |
-| Switches, sliders and controls that change shape | Space UI, spaceui.one (MIT) |
-| One big moment: type made of particles, image ripples, 3D stacks | Componentry, componentry.dev (MIT) |
+| Switches, sliders and controls that change shape | Space UI, or Bencho, bencho.dev (MIT) |
+| Dashboards, settings, sign-in, loading states | Arc UI, uiarc.dev (free part is MIT; Pro items are paid), or BoardUI, boardui.com (MIT) |
+| Charts | Evil Charts, evilcharts.com (MIT) |
+| Chat, agent steps, streamed answers | affectUI, affectui.com (MIT) |
+| Animated parts for general use | beUI, beui.dev (MIT; Pro items are paid) |
+
+**Two licenses with limits.** React Bits and Transitions.dev are free inside a product or website, also a paid one, but their parts may not be sold or passed on as a library. Transitions.dev also wants a paid plan before its parts go into a template or UI kit you give away or sell. For a component library or template, use the MIT rows.
 
 Check the license before copying from any other library. Some have no license at all, and some lock most components behind a payment.
