@@ -15,8 +15,9 @@ Run these on the running page. For a native app use its own screenshot harness, 
 1. **[audit.js](audit.js)**, for every view, with the view open. It lists every type style, spacing off the scale, corner radius, control height, text color and left edge in use, and flags uneven padding, almost equal gaps, small hit areas, long lines, single last words and missing focus. Then it hovers every kind of control and row and measures again. It covers the visible DOM of the current view only, not what is drawn in a canvas.
 2. **[feel.js](feel.js)**: clicks links, folds, sliders, buttons and pop-ups and lists what changes in one step.
 3. **[check.js](check.js)** with `STATES` filled in: overlaps, cut-off text, contrast.
-4. **[speed.js](speed.js)**: frame times.
-5. **Screenshots** at 1440x900, 1280x640, 768x1024 and 390x844, at rest at every scroll position, with every menu and pop-up open, and at 2x zoom of each kind of component.
+4. **[open.js](open.js)**: the opening and the first screen.
+5. **[speed.js](speed.js)**: frame times.
+6. **Screenshots** at 1440x900, 1280x640, 768x1024 and 390x844, at rest at every scroll position, with every menu and pop-up open, and at 2x zoom of each kind of component.
 
 The scripts give candidates. Open each one in a screenshot or in the code before it becomes a finding.
 
@@ -26,11 +27,13 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 
 | Area | Look for |
 |---|---|
+| **Opening and hero** | Time to rest, white flash, hard cut, skip, second visit (open.js); does the opening become the hero; does the hero do one thing that shows its headline, also on touch ([opening.md](opening.md)) |
+| **Page head** | Own title, description and preview picture on every page (Finish in details.md) |
 | **Spacing** | One scale; same gap for the same relation everywhere; space between groups at least twice the space inside |
 | **Padding** | Also in hover, focus, pressed and selected states: text never touches the edge of its fill.  Equal on both sides; same in all cards, rows and buttons of one kind; text centered in its button, highlight and badge, both ways |
 | **Calm** | Blocks per window, what is seen first, repeated facts, controls nobody needs (Calm in details.md) |
-| **Alignment** | One page margin; no edges 1 to 5 px apart; icons centered on their text; what is meant to be centered really is, in the window and in its area; numbers right-aligned; baselines shared across a row |
-| **Type** | Number of styles (over 8 is too many); weights; line height; tracking per size; line length; last lines; display cut used at large sizes; real quotes and minus signs |
+| **Alignment** | One page margin; no edges 1 to 5 px apart; at most 3 left edges in one block of text; icons centered on their text; what is meant to be centered really is, in the window and in its area; numbers right-aligned; baselines shared across a row |
+| **Type** | Number of styles (over 8 is too many); weights; line height; tracking per size; line length; last lines; display cut used at large sizes; real quotes and minus signs; quote marks hang outside the edge |
 | **Fonts** | Fits the product; loads without a jump; no faked bold or italic; tabular numbers where values change |
 | **Color** | Neutrals from one hue; accent reserved for action and live state; contrast; nothing told by color alone; both themes |
 | **Surfaces** | Corner family; inner corner follows outer; border strength; shadow direction; panels inside panels |

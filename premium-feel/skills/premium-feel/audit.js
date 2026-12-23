@@ -189,6 +189,30 @@ async (page) => {
       }
     }
 
+    for (const el of visible) {
+      if (el.closest('nav,button,a,table,pre,[aria-hidden=true]') || el.matches('body,main')) continue;
+      const kids = [...el.children].filter((k) => visible.includes(k) && getComputedStyle(k).position !== 'absolute' && k.innerText?.trim()).map((k) => [k, k.getBoundingClientRect()]);
+      if (kids.length < 3 || kids.length > 12 || kids.some(([, r], i) => i && r.top < kids[i - 1][1].bottom - 2) || kids[kids.length - 1][1].bottom - kids[0][1].top > innerHeight) continue;
+      const starts = [], add = (v) => { if (!starts.some((s) => Math.abs(s - v) <= 2)) starts.push(Math.round(v)); };
+      for (const [k] of kids) {
+        const parts = [k, ...k.querySelectorAll('*')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 4 && r.height > 4 && (e.matches('svg,img') ? r.width < 80 && !e.closest('button,a') : e.matches(CONTROL) ? window.__filled(e) : !e.closest(CONTROL) && [...e.childNodes].some((n) => n.nodeType === 3 && n.data.trim())); });
+        const at = parts.map((e) => { const r = e.matches('svg,img') || e.matches(CONTROL) ? e.getBoundingClientRect() : (() => { const g = document.createRange(); g.selectNodeContents(e); return g.getBoundingClientRect(); })(); return { icon: e.matches('svg,img'), l: r.left, t: r.top, b: r.bottom }; }).sort((a, b) => a.l - b.l);
+        for (const p of at) if (!at.some((o) => o !== p && o.l < p.l - 2 && o.t < p.b && o.b > p.t && !o.icon)) add(p.l);
+      }
+      const centered = kids.filter(([k]) => getComputedStyle(k).textAlign === 'center').length;
+      if (starts.length > 3 && centered < kids.length) flag('more than 3 left edges in one block', el, starts.sort((a, b) => a - b).join(', '));
+    }
+    for (const el of visible) {
+      const c = getComputedStyle(el), node = [...el.childNodes].find((n) => n.nodeType === 3 && n.data.trim());
+      if (!node || px(c.fontSize) < 20 || /center|right|end/.test(c.textAlign) || !/^\s*["\u201c\u201e\u00ab\u2018]/.test(node.data) || el.innerText.trim() !== [...el.childNodes].map((n) => n.textContent).join('').trim().replace(/\s+/g, ' ')) continue;
+      const range = document.createRange(); range.selectNodeContents(el);
+      const lines = []; for (const q of range.getClientRects()) if (q.width > 2 && (!lines.length || q.top > lines[lines.length - 1].top + 4)) lines.push(q);
+      if (lines.length > 1 && lines[0].left > lines[1].left - 2) flag('quote mark does not hang outside the text edge', el, `${c.fontSize}`);
+    }
+    if (/^(|document|untitled|home|react app|vite.*|create next app|my app)$/i.test(document.title.trim())) issues.push({ kind: 'page title is missing or a default', el: 'head', detail: `"${document.title}"` });
+    if (!document.querySelector('meta[name=description]')?.content.trim()) issues.push({ kind: 'no description for search results', el: 'head', detail: 'meta name=description' });
+    if (!document.querySelector('meta[property="og:image"]')?.content.trim()) issues.push({ kind: 'no preview picture for links', el: 'head', detail: 'og:image' });
+
     const edges = [...new Set(visible.filter((el) => !el.closest('button,a,kbd,[role=button],[aria-hidden=true]') && px(getComputedStyle(el).fontSize) > 0 && px(getComputedStyle(el).fontSize) < 32 && [...el.childNodes].some((n) => n.nodeType === 3 && n.data.trim()) && !/center|right/.test(getComputedStyle(el).textAlign)).map((el) => Math.round(el.getBoundingClientRect().left)))].sort((a, b) => a - b);
     const nearly = edges.slice(1).map((v, i) => [edges[i], v]).filter(([a, b]) => b - a >= 2 && b - a <= 5).map((p) => p.join(' and '));
     const grouped = {};

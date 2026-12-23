@@ -18,6 +18,7 @@ Clutter comes from many small things of equal strength, not from a rich picture.
 
 - Scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192. Nothing else.
 - One page margin for everything pinned to the edges: 32 to 48 px on desktop, 20 px on phones. Logo, nav, headline and instruments all line up on it.
+- **At most 3 left edges in one block of text:** the text itself, one step in for a list, one for its icons. An icon, title, line and button that each start somewhere else is what people mean by "off". Draw the lines over a screenshot and count.
 - Space between groups is at least twice the space inside them.
 - One gap between all panels on a screen (12 or 16), one padding inside all panels (20 or 24; 16 for cards narrower than 360 px).
 - Inside a card the gaps grow with the step in meaning: 8 between things that are one thought (name and price, neighbouring swatches), 12 before a new kind of thing (the options), 16 between the picture and the text, equal to the card's padding, and 24 before the button. The gap above the button is always the largest.
@@ -76,6 +77,7 @@ A title of a list entry is the text size in weight 600, not a size of its own.
 - A jump on load: `font-display: swap` with a fallback matched by `size-adjust`, or preload the display font.
 - `font-variant-numeric: tabular-nums` on anything that changes. Units are smaller and dimmer than their number. Decimals are dimmer than the whole part.
 - `text-wrap: balance` on headlines. No single word on the last line.
+- **Quote marks hang outside** the text edge, so that every line starts on the same one: `text-indent: -.42em` on the quote, adjusted to the font, or the mark in its own absolutely placed element. Bullets of large lists hang the same way.
 - Real characters: ’ “ ” × − … and a thin space before units.
 
 ## Color
@@ -121,6 +123,7 @@ One set, one line thickness (1.5 px at 20 px), sized to the text's capital heigh
 
 - Nav: one object, as in Nav in interface.md. It gets out of the way going down and returns going up.
 - Footer: the last scene, with the thread at rest. Large, calm, few links.
+- Opening: see [opening.md](opening.md).
 - Loading: the first frame has the ground color, the headline and a shape of the thread before 3D is ready. Never an empty half.
 
 ## Swap these
@@ -138,6 +141,7 @@ One set, one line thickness (1.5 px at 20 px), sized to the text's capital heigh
 | Spec table on a plain block | Callout lines on the object |
 | 1 px line with dots as a timeline | A bed, a fill and a head made from the subject (interface.md) |
 | Centered card with a question and two pills | The control grows and the outcome is drawn (interface.md) |
+| Loader with a percent, then a page that fades in | An opening whose parts become the hero (opening.md) |
 | Dotted texture as decoration | Dots only as a transition or a real halftone |
 | "Quiet", "real", "crafted", pairs of two-word sentences | One specific fact |
 | Sparkle icons, purple gradients | Nothing |
@@ -180,4 +184,10 @@ If WebGL fails, a still version made in CSS or SVG takes its place.
 
 ## Finish
 
-Text selection color, scrollbar, favicon drawn from the thread, page title, share image, `theme-color`, focus order, a 404 that uses the scene. Sound only behind a visible switch, off by default.
+**What others see before the page:** search results and chats show its title, description and picture. All three are written for this page, on every page:
+
+- `<title>`: the name and what it is, under 60 characters. Never the framework's default.
+- `<meta name="description">`: one true sentence a person would say, under 155 characters.
+- `og:title`, `og:description` and `og:image` with a full address, 1200x630, made from the hero with the name readable at 300 px wide. `twitter:card` is `summary_large_image`.
+
+Then: text selection color, scrollbar, favicon drawn from the thread, `theme-color`, focus order, a 404 that uses the scene. Sound only behind a visible switch, off by default.
