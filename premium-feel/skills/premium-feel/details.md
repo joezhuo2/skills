@@ -121,6 +121,7 @@ One set, one line thickness (1.5 px at 20 px), sized to the text's capital heigh
 ## Forms, tables, charts
 
 - Label above the field, always visible. Field height 48, border at 20% ink, text 16 px. Error under the field, in words. Long forms are split into steps.
+- **Typed text and the caret have padding like any other text:** 12 to 16 px at the sides of a 48 px field, never under 8, in every state. The placeholder stands where the typed text will stand, and long text never runs under an icon or button inside the field. Try it with the caret at the start, at the end, and with text longer than the field.
 - Toggles, sliders and selects are built from the material sheet in [interface.md](interface.md); a native control in a finished page breaks it. Keep keyboard use working.
 - Tables: no vertical lines, row height 48 to 56, numbers right-aligned, header in label style, whole row lights up and opens.
 - Charts follow the seven parts in interface.md. Label directly on the mark, at most 4 grid lines. Every marker is labelled.

@@ -10,7 +10,7 @@ Do step 0 of SKILL.md for this product: the sentence and the five dials. Judge a
 
 ## 2. Measure
 
-Run these on the running page. For a native app use its own screenshot harness, and read the same values from the theme and layout code.
+Run these on the running page. For a native app follow "Checking an app outside the browser" in [app-use.md](app-use.md), and read the same values from the theme and layout code.
 
 1. **[audit.js](audit.js)**, for every view, with the view open. It lists every type style, spacing off the scale, corner radius, control height, text color and left edge in use, and flags uneven padding, almost equal gaps, small hit areas, long lines, single last words and missing focus. Then it hovers every kind of control and row and measures again. It covers the visible DOM of the current view only, not what is drawn in a canvas.
 2. **[feel.js](feel.js)**: clicks links, folds, sliders, buttons and pop-ups and lists what changes in one step.
@@ -42,6 +42,7 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **States** | Rest, hover, pressed, focus, disabled, loading, empty, error, done, and selected. Try each, do not read the CSS and assume |
 | **Small motions** | Links travel, folds open and close, buttons turn into their answer, pictures settle after a slider, pop-ups close the way they opened (Small motions in motion.md) |
 | **Icons** | One set, one line thickness, one size per context |
+| **Typing** | Caret and typed text have room on all sides: empty, full, focused, too long; placeholder and text in one place; nothing lies over the text; no cut tails or accents (Forms in details.md) |
 | **Images** | Sharp at 2x; not stretched; one crop and treatment |
 | **Words** | Button labels say what happens; same thing has the same name everywhere; errors say what to do; no filler |
 | **Pointer effects** | At 2x zoom with the pointer held on, beside and moving across: lines stay smooth, nothing jumps, bunches or changes thickness |
@@ -50,6 +51,17 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **Keyboard and screen reader** | Tab order, visible focus, Esc closes, names on icon buttons, heading order |
 | **Speed** | Frame time, layout shift, weight of the page |
 | **Character** | The swap test: which parts could belong to any product? |
+
+**For apps only,** these rows as well, from [app-use.md](app-use.md). Leave them out for pages, also from the list of rows not checked.
+
+| Area | Look for |
+|---|---|
+| **Response** | Key press to letter, click to reaction, start, biggest file, after hours of use, idle use |
+| **Live content** | Follows only at the end, reading position and selection kept, bursts, stop |
+| **Work safety** | Close, crash and restart, undo, unsaved marks, a lost server or helper, changes from elsewhere |
+| **System** | 100 to 200% scaling, second screen, snapping, never takes focus, notifications, clipboard and drag and drop |
+| **Editors and terminals** | Room around the caret at every edge, scroll margin, selection and marks, layouts and input methods, shortcut clashes |
+| **Whole tasks** | The three most common jobs by mouse and by keyboard: steps, waits, lost focus |
 
 ## 4. Report
 

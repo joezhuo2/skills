@@ -126,6 +126,22 @@ async (page) => {
         else if (!inline && innerWidth < 600 && r.height < 44) flag('hit area under 44 px on a phone', el, `${Math.round(r.width)}x${Math.round(r.height)}`);
         if (!(el.innerText || '').trim() && !el.getAttribute('aria-label') && !el.getAttribute('aria-labelledby') && !el.title && !el.labels?.length && !el.querySelector('img[alt]:not([alt=""]),svg title')) flag('control without a name', el, el.outerHTML.slice(0, 70));
       }
+      if (el.matches('textarea,input:not([type=range],[type=checkbox],[type=radio],[type=color],[type=file],[type=button],[type=submit],[type=reset],[type=image])') || el.contentEditable === 'true') {
+        let frame = el; for (let i = 0; i < 3 && frame && !window.__filled(frame); i++) frame = frame.parentElement;
+        const box = { l: r.left + px(c.borderLeftWidth) + px(c.paddingLeft), r: r.right - px(c.borderRightWidth) - px(c.paddingRight), t: r.top + px(c.borderTopWidth) + px(c.paddingTop), b: r.bottom - px(c.borderBottomWidth) - px(c.paddingBottom) };
+        const line = c.lineHeight === 'normal' ? px(c.fontSize) * 1.2 : px(c.lineHeight), single = el.tagName === 'INPUT';
+        if (frame && window.__filled(frame) && frame !== document.body) {
+          const f = frame.getBoundingClientRect(), side = f.height < 30 ? 4 : 8, gaps = [box.l - f.left, f.right - box.r];
+          if (Math.min(...gaps) < side) flag('typed text touches the edge of its field', el, `${gaps[0].toFixed(1)} px left, ${gaps[1].toFixed(1)} px right`);
+          if (!single && Math.min(box.t - f.top, f.bottom - box.b) < 4) flag('typed text touches the edge of its field', el, `${(box.t - f.top).toFixed(1)} px above, ${(f.bottom - box.b).toFixed(1)} px below`);
+        }
+        if (single && box.b - box.t < line - 1) flag('typed text is cut off at the top or bottom', el, `${Math.round(box.b - box.t)} px of room for a ${Math.round(line)} px line`);
+        const over = [...(frame && frame !== el ? frame : el.parentElement).querySelectorAll('svg,img,button,kbd,span,i')].find((e) => {
+          if (e.contains(el) || el.contains(e) || e.closest('label') || !e.checkVisibility({ visibilityProperty: true, opacityProperty: true })) return false;
+          const q = e.getBoundingClientRect(); return q.width > 2 && Math.min(q.right, box.r) - Math.max(q.left, box.l) > 2 && Math.min(q.bottom, box.b) - Math.max(q.top, box.t) > 2;
+        });
+        if (over) flag('something lies over the typed text', el, name(over));
+      }
       if (textNodes.length === 1 && !el.children.length && c.display !== 'inline' && c.textAlign !== 'left' && (el.matches(CONTROL) && boxed)) {
         const range = document.createRange(); range.selectNodeContents(textNodes[0]);
         const q = range.getBoundingClientRect(), dx = (q.left + q.right - r.left - r.right) / 2, dy = (q.top + q.bottom - r.top - r.bottom) / 2;

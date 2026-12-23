@@ -98,6 +98,7 @@ Everything the skill reads is in `skills/premium-feel/`.
 | `opening.md` | How a page opens, and what its hero does. |
 | `site.md`, `scene.md`, `motion.md` | Sites, 3D scenes and movement. |
 | `interface.md`, `details.md`, `app.md` | Controls, type, color, speed and app screens. |
+| `app-use.md` | Apps only: response, live content, lost work, typing, and how to check a native app. |
 | `audit.md` | How to review an existing design. |
 | `controls.css`, `controls.js`, `glass.js` | Code to start from: buttons, nav, small motions, 3D glass. |
 | `draw.mjs` | Draws the six directions. |

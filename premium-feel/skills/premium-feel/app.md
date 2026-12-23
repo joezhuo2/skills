@@ -2,7 +2,7 @@
 
 Only for tools that stay open for hours and hold many items: issues, messages, files, mail, customers, settings, admin. **Never for a landing page, story, portfolio or campaign page.** Those have a stage; an app has a frame.
 
-Premium in most of these means calm, exact, instant: the interface disappears and the work stays. The dials from step 0 of SKILL.md come first. This file is written for Presence 0 or 1; where it bans a stage, display type or slow motion, an app with Presence 3 keeps them in its stage and follows this file in its panels. Where sizes here differ from details.md, use the ones here. The studied references are the Linear, Slack, Discord, Stripe, Vercel and Mercury apps: take their structure, not their colors, icons or names.
+Premium in most of these means calm, exact, instant: the interface disappears and the work stays. The dials from step 0 of SKILL.md come first. This file is written for Presence 0 or 1; where it bans a stage, display type or slow motion, an app with Presence 3 keeps them in its stage and follows this file in its panels. Where sizes here differ from details.md, use the ones here. How the app behaves in use (response, live content, lost work, typing) is in [app-use.md](app-use.md); read it too. The studied references are the Linear, Slack, Discord, Stripe, Vercel and Mercury apps: take their structure, not their colors, icons or names.
 
 ## What changes from the rest of this skill
 

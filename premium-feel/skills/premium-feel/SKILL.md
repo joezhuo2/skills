@@ -68,7 +68,7 @@ These are examples of the method, not styles to copy. **Swap test:** if your sen
 - **React, Vue, Svelte, plain HTML:** the css and js files can be used directly or moved into components.
 - **iOS, Android, Flutter, React Native:** rebuild the recipes of controls.css with the platform's own layers, gradients and shadows. Keep the platform's navigation, back gesture, safe areas, text scaling and haptics; hit areas are 44 pt on iOS and 48 dp on Android. Pointer effects become press and drag effects.
 - **Desktop toolkits and game engines** (egui, Qt, WPF, SwiftUI, Unity, Godot): the same recipes in the engine's own drawing. Keep window controls, shortcuts and focus as the system has them; a game also needs every menu to work with a controller.
-- **Outside the browser** glass.js, check.js, audit.js, feel.js, open.js and speed.js do not run. Use the project's screenshot and performance tools, or take screenshots by hand, and fill in the table of step 8 from those.
+- **Outside the browser** glass.js, check.js, audit.js, feel.js, open.js and speed.js do not run. Follow "Checking an app outside the browser" in [app-use.md](app-use.md), and fill in the table of step 8 from that.
 
 ## Draw the direction
 
@@ -108,6 +108,8 @@ Your first idea for a brief is the same one every time, and so is your second. T
 | One part of an existing product | Its own system first. Match the neighbours, improve only what was asked for, and name what else you saw |
 | Something not listed | Step 0, then the row whose user behaves most like yours |
 | A product site with an app behind it | Two separate designs that share only materials, type and accent |
+
+**Every row that is an app** (all that name app.md, and a dashboard or HUD people operate) also follows [app-use.md](app-use.md): response, live content, lost work, the system around it, typing, whole tasks. Pages of any kind never open it.
 
 ## 1. Fill in this sheet before writing code
 
