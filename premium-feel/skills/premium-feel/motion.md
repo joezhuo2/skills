@@ -41,7 +41,7 @@ Basic motion: things fade or slide in once when they appear, each alone, and the
 
 Plan as many **moments** as the Motion dial says, 1 to 3, that follow all six, and leave everything else nearly still. Answers to a click or drag (Small motions, below) are not moments and are not counted: all of them ship. Ten small effects that play by themselves are clutter; three big ones are a page people describe to a friend.
 
-**Storyboard each moment first:** five frames, at 0, 25, 50, 75 and 100%, one line each, saying where every part is. If two neighbouring frames read the same, something is missing between them.
+**Storyboard each moment first:** five frames, at 0, 25, 50, 75 and 100%, one line each, saying where every part is and which single line of text is on screen, if any. If two neighbouring frames read the same, something is missing between them.
 
 **A pinned moment**, driven by one damped value:
 

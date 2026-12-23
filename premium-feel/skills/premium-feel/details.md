@@ -17,9 +17,11 @@ Clutter comes from many small things of equal strength, not from a rich picture.
 
 For every landing page, site, portfolio, campaign and story, whatever it is about. Not for tools, docs, forms and checkouts, where people need the explanation.
 
-- **The big line stands alone.** A section is a headline and a picture. No caption, note or explanation under either, least of all in a pinned moment or a transition, where nobody can read it. Delete each small text and look again: it comes back only if people would now misunderstand the claim or not know how to use a control. Labels on controls, prices, opening hours, addresses and legal text stay.
-- A small text that does stay is one line, 10 words at most, and there is one per section at most.
-- **Proof is a link.** How something was measured, tested, sourced or certified is one quiet link to the public page that says it. No note and no fold on this page. If a claim compares with a competitor and there is no such page, one short line stays.
+- **The big line stands alone.** A section is a headline and a picture. No caption, note or explanation under either, least of all in a moving one. Labels on controls, prices, opening hours, addresses and legal text stay.
+- **While something moves, there is one line to read:** 8 words at most, beside one visual, and nothing else. A long moment may have several steps, each with its own line, but only one line is on screen at a time, and it stands still while it is read. A step whose picture says it alone has no line.
+- **The visual proves the line.** The claim happens in the picture: "half the weight" is a scale that tips, not a number beside a photo. If the line needs a caption to be understood, change the line or the visual.
+- **Exceptions are decided once, for the whole page,** not section by section: write every small text that is left into one list, with what people would get wrong without it. Two at most on the page, one line of 10 words each, never in a moving moment. "It is a useful fact" is not a reason. If one text of a kind goes, all of that kind go.
+- **Proof is a link.** How something was measured, tested, sourced or certified is one quiet link to the public page that says it. No note and no fold on this page. The basis of a comparison (which product, which setup) belongs there too, and the link stands near the claim once the movement has ended. If there is no such page, the basis is one of the two exceptions.
 - **The last section is the signature, one line and the button.** It does not repeat what the page behind the button says: versions, options, steps, conditions, delivery. Open that page and check that it does say it. If something people must know before they decide is missing there, report it to the user, and keep it here as one quiet link until it is fixed.
 
 ## Spacing

@@ -40,7 +40,7 @@ If an illustration could be moved to a competitor's site unnoticed, redraw it.
 
 A site without a stage still moves. Sections that sit still and fade up are the reason a page feels basic. Read [motion.md](motion.md) and plan these before writing code:
 
-- **Pinned moments**, as many as the Motion dial says: the section stays while the scroll drives a sequence of 3 to 5 beats over 200 to 400% of the window height. The product picture is the actor: it is zoomed into, taken apart into layers, or rearranged from one view to the next.
+- **Pinned moments**, as many as the Motion dial says, each step with one line of 8 words at most or none ("Few words on a page" in details.md): the section stays while the scroll drives a sequence of 3 to 5 beats over 200 to 400% of the window height. The product picture is the actor: it is zoomed into, taken apart into layers, or rearranged from one view to the next.
 - **One traveller** at Motion 3, or instead of a second moment: the product window, the logo shape or the living form leaves the hero and arrives as the picture of a later section, at a new size and crop. It never fades out and in again.
 - **Section borders are events** at Motion 2 and 3, plain clean cuts at Motion 1: the next ground is uncovered by a shape from the signature, or the picture of one section becomes the ground of the next. No two alike.
 - The sections in between stay still, so the moments count.

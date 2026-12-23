@@ -125,7 +125,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
 | **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one hardest to imagine elsewhere: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
-| **Scenes** | 4 to 7. For each: camera position, color world, its one line of copy, and the transform that turns it into the next |
+| **Scenes** | 4 to 7. For each: camera position, color world, its one line of copy (8 words at most while it moves, or none), and the transform that turns it into the next |
 | **Instruments** | One main live readout or control taken from the subject, and at most two small ones. Never more than two on screen at once |
 | **Pictures** | Every real screenshot, recording and still there is, and the section it goes to. See Pictures in [site.md](site.md) |
 | **Moments** | The big movements of the page, as many as the Motion dial says, from [motion.md](motion.md): what moves, what it turns into, what the scroll does to it |
@@ -188,7 +188,7 @@ Before building a control, hero effect, chart or view change by hand, see the li
 
 - **Landing:** the thread is the product or what it does. One solid button per screen, always the same action.
 - **Dashboard:** the answer is readable in 3 seconds. One showpiece scene shows the live state and *is* data. Everything else is calm, dense and exact. Switching views moves the same showpiece to a new place and size; it does not swap pages. The main controls sit in one glass bar. The main instrument is as rich as the showpiece.
-- **Story:** the thread changes state in every scene and the reader's scroll causes it. One idea per scene, 25 words at most.
+- **Story:** the thread changes state in every scene and the reader's scroll causes it. One idea per scene: one line while it moves, 25 words at most where it rests.
 
 ## 7. Look at it: add to the scene, take from the interface
 
@@ -202,7 +202,7 @@ Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway throug
 6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other?
 7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
-9. On a page, hide every text smaller than the headlines, except on controls. Is anything now misunderstood? What is not missed is deleted.
+9. On a page, list every text smaller than the headlines that is not on a control. More than two, or one in a moving moment, is unfinished ("Few words on a page" in details.md). In every step of a moment, cover the line: does the visual still show the claim?
 10. Click the signature, and drag every slider and divider to both ends. Does the first answer, and do the others arrive with nothing left over?
 
 Fix and look again. The first pass usually has too little happening in the picture and too much lying on top of it, so plan for five rounds or more. The first two are about the signature and the scenes, the later ones about the interface. The scripts of step 8 find faults; they never say that a page is good.

@@ -8,6 +8,8 @@ An audit measures first and judges second. "Spacing feels off" is not a finding.
 
 Do step 0 of SKILL.md for this product: the sentence and the five dials. Judge against those and against the product's own design doc and tokens. A dense tool is not faulted for lacking a scene, and a deliberate choice written down in the project is not a finding.
 
+**Collect what the user has already said** about this design: in this conversation, in notes, issues and earlier audits. Every point is checked first and gets its own line in the report, also when it is fixed. If a subagent does the audit, give it that list word for word. "Keep its character" protects the idea, not the faults.
+
 ## 2. Measure
 
 Run these on the running page. For a native app follow "Checking an app outside the browser" in [app-use.md](app-use.md), and read the same values from the theme and layout code.
@@ -17,7 +19,11 @@ Run these on the running page. For a native app follow "Checking an app outside 
 3. **[check.js](check.js)** with `STATES` filled in: overlaps, cut-off text, contrast.
 4. **[open.js](open.js)**: the opening and the first screen.
 5. **[speed.js](speed.js)**: frame times.
-6. **Screenshots** at 1440x900, 1280x640, 768x1024 and 390x844, at rest at every scroll position, with every menu and pop-up open, and at 2x zoom of each kind of component.
+6. **Screenshots** at 1440x900, 1280x640, 768x1024 and 390x844, at rest at every scroll position, in the middle of every movement, with every menu and pop-up open, and at 2x zoom of each kind of component.
+
+The scripts cannot see inside a canvas. Look yourself, on a phone size too, for 3D parts that pass in front of text while it is read, and for buttons that answer only in the scene.
+
+Compare every picture and recording with its shown size: pixels per CSS pixel (2 or more), and frames per second that really differ (24 or more).
 
 The scripts give candidates. Open each one in a screenshot or in the code before it becomes a finding.
 
@@ -27,7 +33,9 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 
 | Area | Look for |
 |---|---|
-| **Opening and hero** | Time to rest, white flash, hard cut, skip, second visit (open.js); does the opening become the hero; does the hero do one thing that shows its headline, also on touch ([opening.md](opening.md)) |
+| **Opening and hero** | Time to rest, white flash, hard cut, skip, second visit (open.js); does the opening become the hero; does the hero do one thing that shows its headline, also on touch; two or more tones in its ground, by the 40 px test ([opening.md](opening.md)) |
+| **3D, pages only** | Solid parts in the hero, sections with 3D, answer to a click ("How much there is" in [scene.md](scene.md)) |
+| **Few words, pages only** | List every small text that is not on a control, with its section and word count; more than two, or any in a moving moment, is a finding ([details.md](details.md)) |
 | **Page head** | Own title, description and preview picture on every page (Finish in details.md) |
 | **Spacing** | One scale; same gap for the same relation everywhere; space between groups at least twice the space inside |
 | **Padding** | Also in hover, focus, pressed and selected states: text never touches the edge of its fill.  Equal on both sides; same in all cards, rows and buttons of one kind; text centered in its button, highlight and badge, both ways |
@@ -35,7 +43,7 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **Alignment** | One page margin; no edges 1 to 5 px apart; at most 3 left edges in one block of text; icons centered on their text; what is meant to be centered really is, in the window and in its area; numbers right-aligned; baselines shared across a row |
 | **Type** | Number of styles (over 8 is too many); weights; line height; tracking per size; line length; last lines; display cut used at large sizes; real quotes and minus signs; quote marks hang outside the edge |
 | **Fonts** | Fits the product; loads without a jump; no faked bold or italic; tabular numbers where values change |
-| **Color** | Neutrals from one hue; accent reserved for action and live state; contrast; nothing told by color alone; both themes |
+| **Color** | Greys from one hue, which does not mean a page in one color; accent reserved for action and live state; contrast; nothing told by color alone; both themes |
 | **Surfaces** | Corner family; inner corner follows outer; border strength; shadow direction; panels inside panels |
 | **Controls** | Depth, label setting and a second action that is not a bare link (Buttons in interface.md); nav is one object with a current mark; one height per row; hit area; one main action per screen |
 | **Hover** | Every control, row, card and bar: does it answer to the pointer, show what it does, keep its padding, leave the layout still (Hover in interface.md) |
@@ -43,8 +51,9 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **Small motions** | Links travel, folds open and close, buttons turn into their answer, pictures settle after a slider, pop-ups close the way they opened (Small motions in motion.md) |
 | **Icons** | One set, one line thickness, one size per context |
 | **Typing** | Caret and typed text have room on all sides: empty, full, focused, too long; placeholder and text in one place; nothing lies over the text; no cut tails or accents (Forms in details.md) |
-| **Images** | Sharp at 2x; not stretched; one crop and treatment |
+| **Images** | Sharp at 2x at its largest zoom; not stretched; one crop and treatment; no view used twice; shows what the text beside it says; recordings run smoothly |
 | **Words** | Button labels say what happens; same thing has the same name everywhere; errors say what to do; no filler |
+| **Dividers and sliders** | Dragged past both ends: nothing of the other side left over; hover, press and focus differ (interface.md) |
 | **Pointer effects** | At 2x zoom with the pointer held on, beside and moving across: lines stay smooth, nothing jumps, bunches or changes thickness |
 | **Motion** | Does it explain something or only decorate; are there 2 or 3 real moments; duration and curve per kind; can be interrupted; reduced motion respected; nothing that waits for an animation |
 | **Fit** | Short windows, 390 px, 200% zoom, longest name, zero items, a thousand items |

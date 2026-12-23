@@ -93,7 +93,7 @@ Small, true and useful. Pin them to the page margin on the edges and corners.
 - A chapter list with the current one bright and the rest dim
 - A custom cursor or hint that names what a click will do here
 
-Every moment of the scroll has something to read or watch: no stretch longer than half a screen of scroll shows one flat color or a scene with no words and no event.
+Every moment of the scroll has something to watch, and at most one line to read: no stretch longer than half a screen of scroll shows one flat color or a scene with no words and no event.
 
 Four instruments with true values beat ten decorative ones. Never invent a statistic to fill a slot.
 
