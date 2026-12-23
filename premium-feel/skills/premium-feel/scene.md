@@ -8,8 +8,19 @@ People remember a thing, not a layout. So the signature is built like one:
 - **It can move as a real thing does:** turn, come apart, answer the hand. Usually that means drawn live in WebGL; a blurred edge or a row of CSS boxes is not enough.
 - **It is the claim.** For a moving company that needs one van: forty wooden crates stand in the hero, fold into each other, and the last one closes as the van's door. The number, the promise and the product are one object.
 - **It comes back where it has something to do,** each time in a new role: telling, comparing, opening, closing. Not in every section, and never only to be seen again.
-- **It answers a click, not only the pointer,** and a click on the main object leads somewhere: the crates pack themselves and the page drives on, a part opens and shows what is in it, the scene changes and stays changed. A big effect that only undoes itself leaves people waiting for something that never comes. Hover, ambient movement and small effects may be there simply because they are beautiful. It starts within 100 ms from the point that was hit, can be interrupted, and never gets in the way of the button. It is a real button with a name for the keyboard, and the pointer shows that it can be pressed.
+- **It answers a click, not only the pointer.** A click on an object is an invitation to play: it cracks, spins, scatters, rings, opens. Something follows from it: the next click goes on from there, a part can be thrown or stacked, a trace stays for a while. A big effect that only runs backwards looks like an undo.
+- **A click on an object does not scroll the page, jump to a section or start a download.** Links and buttons do that, and nobody expects it from a thing. The exception is an object that plainly is a way in: a door, a map, a picker with names on it.
+- It starts within 100 ms from the point that was hit, can be interrupted, and never gets in the way of the button. It is a real button with a name for the keyboard, and the pointer shows that it can be pressed. Hover, ambient movement and small effects may be there simply because they are beautiful.
 - **It survives two tests.** With every text and screenshot hidden, the hero is still a picture worth keeping. Described in one sentence, it names an object and what happens to it: "crates that pack themselves into a van", not "a line that separates before and after".
+
+### Something to touch in every part
+
+The sections between the ends are where people have time to play, and where pages usually go still. A camera that tilts with the pointer is the base, not an answer.
+
+- **Every section with a scene or an object has one answer to the pointer and one to a click** that belong to what is there: the ground ripples, parts make way and lean back, a surface is wiped clear, ink or air swirls behind the pointer, a piece is picked up and thrown.
+- They come from one family, so the page feels like one material, and differ in what they do.
+- One strong pointer effect per section. It runs in the scene or behind the text; text and screenshots stay sharp, and it rests when the hand does.
+- Fluid, ripple and distortion effects are in Libraries at the end of [interface.md](interface.md), in the colors and with the weight of this page.
 
 ### Where the idea comes from
 

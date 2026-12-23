@@ -25,16 +25,6 @@ function slideMark(list, mark, { hover = false } = {}) {
   place(true);
 }
 
-function pointerLight(selector = '.btn') {
-  addEventListener('pointermove', (e) => {
-    const el = e.pointerType !== 'touch' && e.target.closest?.(selector);
-    if (!el) return;
-    const r = el.getBoundingClientRect();
-    el.style.setProperty('--mx', e.clientX - r.left + 'px');
-    el.style.setProperty('--my', e.clientY - r.top + 'px');
-  }, { passive: true });
-}
-
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 

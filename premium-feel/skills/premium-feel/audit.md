@@ -35,9 +35,10 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 |---|---|
 | **Opening and hero** | Time to rest, white flash, hard cut, skip, second visit (open.js); does the opening become the hero; does the hero do one thing that shows its headline, also on touch; two or more tones in its ground, by the 40 px test ([opening.md](opening.md)) |
 | **Main idea, pages only** | Comes from the product itself, or is it an object of the whole field? Says something true about this one? ("Where the idea comes from" in [scene.md](scene.md)) |
-| **3D, pages only** | For each section: what does 3D show there that a picture could not, and where would it help but is missing? No count. A click on the main object leads somewhere ([scene.md](scene.md)) |
-| **Calm at both ends, pages only** | First and last screen: one object, one line, the button; about half of the window calm; the one second test, also at 390 px ([opening.md](opening.md)) |
-| **Twice on one screen** | Main button, product name, picture; more than two glass elements; a floating bar over a picture that is not glass; a part that stands out for no visible reason |
+| **3D, pages only** | For each section: what does 3D show there that a picture could not, and where would it help but is missing? No count. Objects shown from a folder and from a server, none black ([scene.md](scene.md)) |
+| **Something to touch, pages only** | Each section with a scene or object: what does the pointer do beyond tilting the camera, what does a click do, is it worth doing twice? No object scrolls the page or repeats a button ("Something to touch in every part" in [scene.md](scene.md)) |
+| **Calm at both ends, pages only** | First and last screen: one object, one line, the button; people can say what the object is with the text covered; about half of the window calm; the one second test, also at 390 px; a strong way in for object **and** words, and a strong arrival at the ending ([opening.md](opening.md)) |
+| **Twice on one screen** | Main button, product name, picture; more than two glass elements; a floating bar over a picture that is not glass, or "glass" that does not bend what is behind it (Glass in SKILL.md); an object that does what the button beside it does; a part that stands out for no visible reason |
 | **Few words, pages only** | List every headline and every small text that is not on a control, with its section. Read the list as a whole: is each line clear on its own, would anyone miss it, is one section explained and the next not, is any small text in a moving moment ([details.md](details.md)) |
 | **Page head** | Own title, description and preview picture on every page (Finish in details.md) |
 | **Spacing** | One scale; same gap for the same relation everywhere; space between groups at least twice the space inside |
@@ -49,7 +50,7 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **Color** | Greys from one hue, which does not mean a page in one color; accent reserved for action and live state; contrast; nothing told by color alone; both themes |
 | **Surfaces** | No stripes, bands or shimmer in textures, at 1x and 2x and while moving; light and shadow agree with each other; corner family; inner corner follows outer; border strength; shadow direction; panels inside panels |
 | **Controls** | Depth, label setting and a second action that is not a bare link (Buttons in interface.md); nav is one object with a current mark; one height per row; hit area; one main action per screen |
-| **Hover** | Every control, row, card and bar: does it answer to the pointer, show what it does, keep its padding, leave the layout still (Hover in interface.md) |
+| **Hover** | Every control, row, card and bar: does it answer to the pointer, show what it does, keep its padding, leave the layout still (Hover in interface.md); no light spot that follows the pointer |
 | **States** | Rest, hover, pressed, focus, disabled, loading, empty, error, done, and selected. Try each, do not read the CSS and assume |
 | **Small motions** | Links travel, folds open and close, buttons turn into their answer, pictures settle after a slider, pop-ups close the way they opened (Small motions in motion.md) |
 | **Icons** | One set, one line thickness, one size per context |

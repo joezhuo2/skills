@@ -10,7 +10,8 @@ Clutter comes from many small things of equal strength, not from a rich picture.
 - One accent-colored thing in view. One floating bar in view: if a nav is pinned at the top, nothing is pinned at the bottom. A floating bar or button leaves while a headline, a moment or a picture's content is in its place; bare buttons floating over a screenshot are the usual mistake. The brightest part of a scene does not cross the headline.
 - Each fact is said once. A number in the headline does not come back as a label, a stamp and a footnote.
 - A control earns its place if most visitors would use it. Replay, slower, mode switches and legends usually do not. Where the reader operates the product as the way the page is told, those controls are the content.
-- Lists show 6 to 8 entries. Descriptions under every entry only when people choose between them.
+- Lists show 6 to 8 entries, **unless the amount is the point:** "all of this is included" is shown by showing all of it, grouped or as one object, not by six and a link. Descriptions under every entry only when people choose between them.
+- **Calm never costs a true selling point.** Before a feature or fact is cut from a finished page, name what the page loses by it. Change its form first; cut it only if nobody would miss it.
 - Then the removal pass: hide each block in turn and look. If nothing is lost, it stays out. Do this at least once on every screen, and name what was removed in the report.
 
 ## Few words on a page

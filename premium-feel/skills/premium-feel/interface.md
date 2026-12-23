@@ -74,7 +74,7 @@ A flat colored rectangle next to an underlined link is what a page looks like be
 
 A button that only gets a little lighter feels dead. A good hover answers three questions: this is the thing, this is what it does, I noticed where you are.
 
-- **Light follows the pointer:** a soft spot on the fill and a brighter edge close to the pointer (`pointerLight()` in controls.js, `::before` and `::after` in controls.css). It is the base, not the whole effect.
+- **The body answers:** the button rises a pixel or two and its shadow grows, its edge or key travel gets ready to be pressed, the fill shifts as a whole. **No spot of light, glow or gradient that follows the pointer** over buttons, cards or borders: it is on every generated page and says nothing about this one.
 - **One movement that shows the action:** the arrow of a download drops and comes back, a play triangle moves forward, a copy icon separates into two, a theme icon turns. It plays once.
 - **The material answers:** from the sheet. Metal catches a line of light, paper lifts at a corner, glass bends what is behind it, a rope tightens, a light gets brighter and lights its neighbours.
 - **In a group one mark travels.** In navs, tabs, menus and lists the same highlight slides from item to item with the pointer and goes back to the current one after (`slideMark(list, mark, { hover: true })`). Separate boxes that fade in and out look cheap beside it.
@@ -121,21 +121,23 @@ Loose words spread over the top of the page are a list of links. A nav is one ob
 
 They save time on behaviour (keyboard, focus, gestures, springs) and on shaders, not on looks: take the mechanics, then restyle body, mark, fill and action from the material sheet. Left as shipped, they look like everybody else's site.
 
+- **Use them for the show pieces.** The headline's entrance, the pointer effect of a scene and the glass bar are where a tested part beats a quick one of your own. A page that uses none of them says why.
 - Use at most two, and read the site's `/llms.txt` first if it has one.
 - Copy the source of the one part you need. Prefer a part that needs no package the project lacks.
 - Most need React and Tailwind. In any other project, use the rows marked **any stack** or rebuild the effect by hand.
 - An effect from here is never the signature. It carries one that comes from the subject.
-- Pick by what the part does for this product. Leave the dithered, glitching and gradient-text parts alone: they are on every generated page.
+- Pick by what the part does for this product. Leave the dithered, glitching, spotlight and gradient-text parts alone: they are on every generated page.
 
 | Need | Library |
 |---|---|
 | Hero ground or picture effect: water over a photo, light rays, fluted glass, paper, lens | Paper Shaders, shaders.paper.design (Apache 2.0; React, or its GLSL in **any stack**) |
 | Hero picture the pointer changes | Space UI, spaceui.one (MIT): Fluid Distortion Image, Liquid Mask Crossfade |
 | Hero headline: masked, unfolding, blurred in, pushed by the pointer | React Bits, reactbits.dev (MIT with Commons Clause): Masked Heading, Fold Text. Componentry, componentry.dev (MIT): Kinetic Text Reveal, Text Repel |
+| A scene the pointer stirs: fluid, ink, swirls, a splash on click | React Bits: Splash Cursor (`contained`, `theme="light"` on light pages, own `colors` with `rainbow` off, low `intensity`) |
 | One big moment: type made of particles, image ripples, 3D stacks | Componentry |
 | One view carried into another | Libraries.dev, libraries.dev (MIT): Distortion Waves |
 | Menus, cards, tabs, digits and pages that open, resize and swap | Transitions.dev, transitions.dev (own license, CSS for **any stack**) |
-| Glass controls | Liquid Glass UI, liquidglass.onemorethink.dev (MIT) |
+| Glass controls | Liquid Glass UI, liquidglass.onemorethink.dev (MIT). For **any stack**: github.com/archisvaze/liquid-glass (MIT), an SVG filter that bends real HTML in Chromium only, and a WebGL version for all browsers |
 | Switches, sliders and controls that change shape | Space UI, or Bencho, bencho.dev (MIT) |
 | Dashboards, settings, sign-in, loading states | Arc UI, uiarc.dev (free part is MIT; Pro items are paid), or BoardUI, boardui.com (MIT) |
 | Charts | Evil Charts, evilcharts.com (MIT) |

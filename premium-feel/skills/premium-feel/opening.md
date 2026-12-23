@@ -33,6 +33,8 @@ Write down which one fits and why before building it. The first that comes to mi
 | **A line opens** | A thin line draws itself, stands for the horizon, a seam or a slot, then parts into the full picture | Architecture, furniture, screens, precise and calm brands | The line reads as a loading bar and nothing follows from it |
 | **The picture arrives in parts** | It unrolls along a curve, turns in as slats, or lands in strips 40 to 60 ms apart | Paper, cloth, print, travel, anything folded, rolled or stacked | The strips are even, straight and have no reason |
 
+**The words arrive too.** An opening in which only the object moves, while headline, text and buttons are simply there, is half an opening. They come in with the object and because of it: pushed up as it lands, uncovered as it passes, wiped in by its light. The headline comes by line or word with a treatment that suits the material (masked, unfolding, focusing), then the small text, then the buttons, 60 to 100 ms apart. Libraries at the end of [interface.md](interface.md) has headline effects.
+
 Beats of a 2 s opening: 0 to 0.3 s ground and first mark, 0.3 to 0.9 s the one thing people watch, 0.9 to 1.6 s it turns into the hero while the headline comes in, 1.6 to 2 s nav and buttons settle. The beats overlap; at no point does everything stand still.
 
 ## Build it from the end
@@ -96,13 +98,14 @@ A sparse hero is not an empty one:
 
 ## Calm at both ends
 
-The first and the last screen are read in a second, on both routes.
+The first and the last screen are read in a second, on both routes. **This is about the picture at rest, not about how it gets there.** A calm frame with a weak entrance is only plain: the opening, and the way into the ending, are two of the strongest moments of the page.
 
 - **One object, one line, the button.** Nothing else asks to be read: no second picture beside or on the object, no text in the scene that competes with the headline.
+- **People can say what the object is.** Cover the text and ask what is in the picture. "Some glass", "something blue" is a fail: step back until the outline, the edges and the ground it stands on are in view. A close-up of a surface is for the middle of the page, when people have seen the whole.
 - **About half of the window is calm:** ground, light, air, nothing with an edge or a letter in it. A picture that fills the window is calm where it is soft.
 - A crowd is right only when the crowd is the message, such as thousands of orders in one evening. Even then the middle, or the place of the headline, stays clear.
 - **Test:** look for one second, look away. If you remember two things or a pattern, take things out. Then look at it at 390 px wide: buttons and text stand on calm ground there too.
-- The ending is not a second hero with more in it. It has the same object at rest, or what became of it.
+- The ending is not a second hero with more in it. It has the same object at rest, or what became of it, and it arrives there with weight: parts come together, the light changes, the camera sets down. The object is there to look at and play with; the button under it is the only thing that downloads or buys.
 
 ## The ground is never one color
 

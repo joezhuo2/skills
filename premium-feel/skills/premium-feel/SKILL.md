@@ -120,7 +120,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
 | **Thread** | The one physical thing that is on screen from first pixel to footer, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
-| **Body** | What the signature is made of, its parts, its edge, its surface, the sections where it has something to do, where 3D is used and what it shows there that a picture could not, and what a click on it leads to |
+| **Body** | What the signature is made of, its parts, its edge, its surface, the sections where it has something to do, where 3D is used and what it shows there that a picture could not, and what people can do with it, by pointer and by click |
 | **Hero** | Sparse or rich, with the reason, the two or more tones of its ground, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
@@ -156,7 +156,7 @@ Read [motion.md](motion.md). One stage is fixed behind the whole page and lasts 
 
 Read [interface.md](interface.md) before drawing any timeline, chart, slider, button, menu or pop-up. Instruments get as much care as the thread.
 
-Buttons and nav start from [controls.css](controls.css): a tested base with depth, all states and a nav that is one object, with [controls.js](controls.js) for the sliding mark, the light that follows the pointer, and everything that must not snap: `coastScroll()` on every site and landing page, `travelLinks()`, `foldDetails()`, `glideSlider()`, `act()`. Set its variables from the material sheet, then change it as "Buttons" and "Nav" in interface.md say.
+Buttons and nav start from [controls.css](controls.css): a tested base with depth, all states and a nav that is one object, with [controls.js](controls.js) for the sliding mark, and everything that must not snap: `coastScroll()` on every site and landing page, `travelLinks()`, `foldDetails()`, `glideSlider()`, `act()`. Set its variables from the material sheet, then change it as "Buttons" and "Nav" in interface.md say.
 
 ## 5. Set the small things
 
@@ -180,7 +180,8 @@ glass.render(scene, camera, seconds);
 - Glass goes on **controls**: the nav pill, tab bar, main control bar, slider thumb. Panels stay plain. A bar that floats over a picture or a scene is the first candidate; if text on it is hard to read, blur more and tint it, do not fill it. A bar that stands on calm ground needs no body at all.
 - Keep something moving or bright passing behind it. Glass over a flat color is a grey pill.
 - Keep the brightest thing in the scene out from behind its text.
-- Without WebGL: `backdrop-filter: blur(14px) saturate(1.3)` and a 1px border.
+- **Glass bends.** Blur and a white tint alone are frosted plastic, and on a pale page simply a white box. What passes behind it is bent at the rim, and the rim catches light. Without three.js use a part from "Glass controls" in Libraries ([interface.md](interface.md)); `backdrop-filter: blur(14px) saturate(1.3)` with a 1px border is only the fallback for browsers that cannot do more.
+- **Test:** take a 2x crop of the bar over an edge or text and one over the calmest ground. In the first the edge is visibly bent; in both, someone says "glass" without being told. If the page never puts anything behind the bar, use no glass.
 
 Before building a control, hero effect, chart or view change by hand, see the libraries at the end of [interface.md](interface.md).
 
@@ -203,8 +204,8 @@ Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway throug
 7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. Calm is not empty: calm ground still has light, tone or texture on it, only nothing that asks to be read. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
 9. On a page, list every text smaller than the headlines that is not on a control, and read the list as a whole ("Few words on a page" in details.md). One in a moving moment is unfinished. Then read each headline alone: does it make sense, and would anyone miss it? In every step of a moment, cover the line: does the visual still show the claim?
-10. Click the signature, and drag every slider and divider to both ends. Does the first lead somewhere, and do the others arrive with nothing left over?
-11. Look for things that are there twice on one screen: main button, product name, the same picture, a second glass element.
+10. Click every object three times, in every section, and move the pointer through it. Is there something to play with, and does the page stay where it is? Drag every slider and divider to both ends: nothing is left over.
+11. Look for things that are there twice on one screen: main button, product name, the same number, the same picture, a second glass element, an object that does what the button beside it does.
 
 Fix and look again. The first pass usually has too little happening in the picture and too much lying on top of it, so plan for five rounds or more. The first two are about the signature and the scenes, the later ones about the interface. The scripts of step 8 find faults; they never say that a page is good.
 
@@ -216,9 +217,10 @@ The user should never be the one to find overlapping text or a stuttering page. 
 2. **[feel.js](feel.js)** clicks every kind of link, fold, slider, button and pop-up and lists what changes in a single step: a page that stops dead with the wheel, links that teleport, folds that snap, pictures that jump to the slider, buttons that show nothing after the click. It takes about 40 seconds. It cannot see inside a canvas: try those by hand and take 5 screenshots, 60 ms apart.
 3. **[check.js](check.js)** scrolls through the page at nine window sizes, resizing without a reload, and lists overlapping text, text on controls, cut-off text, sideways scrolling and weak contrast. Copy it next to the page and fill `STATES` with the clicks that open **every** view, tab, menu and pop-up, for example `[], ['text=History'], ['text=Settings', 'text=Delete']`.
 4. **[open.js](open.js)** loads the page four times and lists a white flash, a flat empty stretch, a hard cut, a late headline, and an opening that is too long, cannot be skipped, or plays in full again. It takes about 25 seconds, needs Chromium, and saves `opening-sheet.png`, nine frames from 0.1 to 3 s: look at it. For an app, run it too: it should be at rest at once.
-5. Fix the causes, then run all four again. Repeat until every remaining row is one you have looked at in a screenshot and can explain. Mark a deliberate overlap with `data-overlap-ok`.
-6. They cannot see objects inside the 3D scene. Take screenshots at 1440x900, 1280x640, 768x1024 and 390x844 at five scroll positions each, and look for text crossing busy objects.
-7. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
+5. **Open the page both ways:** from a server and by double-clicking the file. From a folder, browsers refuse pictures as textures and as canvas content, and the object shows up black. Put pictures that go into WebGL or a canvas into the page as data URLs, and if a texture does not load, show the plain picture instead. Look at every textured object in both.
+6. Fix the causes, then run all of it again. Repeat until every remaining row is one you have looked at in a screenshot and can explain. Mark a deliberate overlap with `data-overlap-ok`.
+7. The scripts cannot see objects inside the 3D scene. Take screenshots at 1440x900, 1280x640, 768x1024 and 390x844 at five scroll positions each, and look for text crossing busy objects.
+8. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
 
 Delete the copies and test screenshots afterwards. The final message names the six numbers drawn and contains this table, filled in from the last run:
 
