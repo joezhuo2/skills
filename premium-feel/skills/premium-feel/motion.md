@@ -145,6 +145,8 @@ The big moments make people look, the small motions make them believe it. **What
 
 ## Scene transforms
 
+**The same thing from another side is not a new scene.** Put the stills of all scenes next to each other. If they show one object in one room and only the camera has moved, something still has to happen to the thing or its world: it breaks, melts, unfolds, grows, or becomes the tool that explains the next claim. Whether the color of the page turns with it, or a section gets a form of its own (a comparison to scale, a time line, a lens, something to drag), follows from what that section has to show. None of these is a duty: a page that is strongest in one room stays there and can say why. The same goes for the shapes of the logo: good where they do something, decoration where they are only repeated.
+
 Give every scene change a different one, chosen because the subject would do it. **This is where a page is most often remembered:** people describe how one part turned into the next. So the border between two sections, above all where the ground goes from dark to light, is designed and not left to a straight edge. The shape, the material or an object of the first part becomes something in the second. All of them belong to one family of shapes. A plain cut is fine where the subject stays the same.
 
 - **Open from a strip:** the first image grows from a thin line to full screen

@@ -65,6 +65,7 @@ A flat colored rectangle next to an underlined link is what a page looks like be
 - **The label is set, not dropped in:** 15 px, weight 600, in a 48 px button; 14 px in a 40 px one. An icon of 16 px with 1.75 px lines sits before it. Text at 17 px weight 400 inside a button looks like body text with a box around it.
 - **The main button says one useful thing more** in small dimmed type after a hairline, if there is a true one: the platform, the size, the version, the price.
 - **The second action is a button too,** same height and radius, in ink at 7% with an inner line. Underlined links belong inside paragraphs and in the footer.
+- **Its color belongs to the page:** the accent of the product or a strong tone of the scene. A color that appears nowhere else looks like a part of another site.
 - **One detail from the material sheet** on the main button only: the edge catches light from the scene's side, the fill moves like the subject, the pressed state behaves like the material. This is what makes it the button of this product.
 - **Change the character with the product.** Machined (radius 6 to 8, strong top edge, dark ring), soft (radius 12 to 16, wide colored shadow), paper or flat (no gradient, 1.5 px ink border, moves 2 px when pressed), light (dark body, glowing rim). Do not ship the base unchanged.
 - Hover, press, focus and disabled all look different, and press is quicker than hover.
@@ -80,9 +81,11 @@ A button that only gets a little lighter feels dead. A good hover answers three 
 - **In a group one mark travels.** In navs, tabs, menus and lists the same highlight slides from item to item with the pointer and goes back to the current one after (`slideMark(list, mark, { hover: true })`). Separate boxes that fade in and out look cheap beside it.
 - **Rows:** the fill sits behind the row with room around the text, the hairlines above and below it fade, and the action of the row (arrow, size, copy) comes in at the right end. Use `.rows` in controls.css.
 - **Charts and bars:** the pointed one keeps its color, the others go to 45%, its exact value appears at its end and the scale line runs to it. Neighbours do not change size.
-- **Cards with a picture:** the picture moves inside its frame (scale 1.03, or the camera shifts by the pointer), the frame does not.
+- **Cards with a picture:** the picture answers inside its frame, the frame stays. It plays, opens, bends or shows its other state; a zoom to 1.03 is the least it can do.
 - In within 120 to 180 ms, out within 250 to 350 ms. Nothing changes the layout, nothing jumps by more than 2 px, text does not get blurry.
 - Keyboard focus gets the same picture plus the ring. Under `(hover: none)` the press state carries all of it.
+
+**Nobody has to search for the result of a click.** A press that exchanges a picture for one that looks almost the same feels broken, however correct it is. The changed place is large enough to read when the button is pressed (come closer or enlarge it), the change visibly goes from the button to the place where it lands, and what is new stands out for a moment. Compare the screenshots before and after for one second each: what changed?
 
 **Point at what you mean.** Where a list, a step or a recording stands beside a picture, people have to find by themselves what the words are about. Connect them: when a line is hovered, chosen or played, the place in the picture answers, and where it makes sense the other way round too. A box drawn around it is the first idea and the dullest. Look for one from this page: a lens in the signature's shape travels there and enlarges it, light falls on it and the rest goes dark, the part lifts out of the picture, everything else loses its color, the camera leans in. It travels from place to place, it does not blink on and off, and what it shows stays readable.
 
@@ -105,7 +108,7 @@ Loose words spread over the top of the page are a list of links. A nav is one ob
 - Links 14 to 15 px, weight 500, ink at 70%, full ink when current or hovered. 3 to 5 of them.
 - Outer radius = inner radius + the space between. The action inside a 52 px bar is 40 px high with 6 px around it.
 - On a light page the bar is lighter than the ground, on a dark one a little brighter: set `--bar`, for example the ground mixed with 45% white. The colors can be set again on any section or on the bar itself.
-- It has its own ground so that text never shows through, and takes the tone of the section behind it.
+- It has its own ground so that text never shows through, and takes the tone of the section behind it. **Its words can be read at a glance over everything that passes under it,** at 4.5:1 or more at the worst moment, not only over the calm sections. If glass lets too much of a picture through, it gets more ground. Scroll through the whole page once and look at nothing but the bar.
 - **One main button and one product name on screen at a time.** While the hero, a section or the ending shows the main button, the one in the nav is gone or a quiet link. The footer does not repeat the name while the nav shows it. Which of the two stays is a choice: a hero with a strong picture may leave the button to the bar and keep its corner free.
 - **Links beside the main button** (source, releases, community) can be icon buttons in the bar when the icon is widely known, each with a name for screen readers and its own small answer to hover and click. They need not stand as words in the hero or the ending.
 - **What is selected says so.** If one part of a group is raised, colored or larger, people can tell at once why, and what it changed. A group that has no selection has no part that stands out.
@@ -127,7 +130,7 @@ Loose words spread over the top of the page are a list of links. A nav is one ob
 They save time on behaviour (keyboard, focus, gestures, springs) and on shaders, not on looks: take the mechanics, then restyle body, mark, fill and action from the material sheet. Left as shipped, they look like everybody else's site.
 
 - **Use them for the show pieces.** The headline's entrance, the pointer effect of a scene and the glass bar are where a tested part beats a quick one of your own. A page that uses none of them says why.
-- Use at most two, and read the site's `/llms.txt` first if it has one.
+- Use at most two for controls, and read the site's `/llms.txt` first if it has one. Pointer effects come from wherever the right one is, also from a library that is not listed, if its license allows it.
 - Copy the source of the one part you need. Prefer a part that needs no package the project lacks.
 - Most need React and Tailwind. In any other project, use the rows marked **any stack** or rebuild the effect by hand.
 - An effect from here is never the signature. It carries one that comes from the subject.
