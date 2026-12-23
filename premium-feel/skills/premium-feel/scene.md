@@ -99,4 +99,4 @@ Four instruments with true values beat ten decorative ones. Never invent a stati
 
 ## Without 3D
 
-The same six layers work with SVG, canvas 2D, photos or CSS. Use at least 4 parallax depths, masks between scenes, one real texture and one shader or canvas for the air.
+Only when the user or the project rules 3D out, or as the still that stands in when WebGL fails; never because it is quicker. The same six layers work with SVG, canvas 2D, photos or CSS. Use at least 4 parallax depths, masks between scenes, one real texture and one shader or canvas for the air.
