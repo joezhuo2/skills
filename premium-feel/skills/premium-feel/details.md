@@ -7,6 +7,7 @@ Clutter comes from many small things of equal strength, not from a rich picture.
 - At most 5 blocks in one window, nav included, for pages. Tools follow the Density dial instead: many rows are fine, many kinds of thing are not.
 - One of them is clearly first, at least 3 times the size of the next. The others step back in size and ink.
 - At least 40% of the window is free of interface at rest.
+- **Text never lies on other text,** also not on words inside a picture, a screen or a scene, and not for a moment while things move. The headline has its own calm place; what comes under it moves away, starts lower or goes dark and soft first. An effect behind words people should read stays weaker than the words.
 - One accent-colored thing in view. One floating bar in view: if a nav is pinned at the top, nothing is pinned at the bottom. A floating bar or button leaves while a headline, a moment or a picture's content is in its place; bare buttons floating over a screenshot are the usual mistake. The brightest part of a scene does not cross the headline.
 - Each fact is said once. A number in the headline does not come back as a label, a stamp and a footnote.
 - A control earns its place if most visitors would use it. Replay, slower, mode switches and legends usually do not. Where the reader operates the product as the way the page is told, those controls are the content.

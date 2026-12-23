@@ -68,7 +68,7 @@ These are examples of the method, not styles to copy. **Swap test:** if your sen
 - **React, Vue, Svelte, plain HTML:** the css and js files can be used directly or moved into components.
 - **iOS, Android, Flutter, React Native:** rebuild the recipes of controls.css with the platform's own layers, gradients and shadows. Keep the platform's navigation, back gesture, safe areas, text scaling and haptics; hit areas are 44 pt on iOS and 48 dp on Android. Pointer effects become press and drag effects.
 - **Desktop toolkits and game engines** (egui, Qt, WPF, SwiftUI, Unity, Godot): the same recipes in the engine's own drawing. Keep window controls, shortcuts and focus as the system has them; a game also needs every menu to work with a controller.
-- **Outside the browser** glass.js, check.js, audit.js, feel.js, open.js and speed.js do not run. Follow "Checking an app outside the browser" in [app-use.md](app-use.md), and fill in the table of step 8 from that.
+- **Outside the browser** glass.js, check.js, audit.js, feel.js, open.js, empty.js and speed.js do not run. Follow "Checking an app outside the browser" in [app-use.md](app-use.md), and fill in the table of step 8 from that.
 
 ## Draw the direction
 
@@ -76,7 +76,7 @@ Right after step 0 and before the sheet, for a new page, site, campaign, portfol
 
 Your first idea for a brief is the same one every time, and so is your second. Ten good designers would hand in ten different pages. So the starting point is drawn, and your work is to make that draw look inevitable **for this product**. It decides form, never subject: "The product is the main actor" in [scene.md](scene.md) comes before every cell.
 
-1. Run `node <this skill's folder>/draw.mjs <product name>` once and write the six numbers down before you think about the look. It remembers what was drawn for this product on this computer, so other versions, also ones being built right now, get other cells. Without a shell, use the browser tool: `() => Array.from(crypto.getRandomValues(new Uint32Array(6)), (n) => n % 6 + 1)`. Numbers you make up yourself are not random.
+1. Run `node <this skill's folder>/draw.mjs <product name>` once and write the six numbers down before you think about the look. It remembers what was drawn for this product on this computer, so other versions, also ones being built right now, get other cells. Below the numbers it lists how other versions showed their sections. When your sheet is done, add yours, one call per big section: `node draw.mjs <product name> used "<what it says>: <how it is shown>"`. Without a shell, use the browser tool: `() => Array.from(crypto.getRandomValues(new Uint32Array(6)), (n) => n % 6 + 1)`. Numbers you make up yourself are not random.
 2. Read one cell per column, first number for the first column:
 
 | | Signature comes from | Opening picture | How it is told | Ground | Display type | Interface character |
@@ -219,10 +219,11 @@ The user should never be the one to find overlapping text or a stuttering page. 
 2. **[feel.js](feel.js)** clicks every kind of link, fold, slider, button and pop-up and lists what changes in a single step: a page that stops dead with the wheel, links that teleport, folds that snap, pictures that jump to the slider, buttons that show nothing after the click. It takes about 40 seconds. It cannot see inside a canvas: try those by hand and take 5 screenshots, 60 ms apart.
 3. **[check.js](check.js)** scrolls through the page at nine window sizes, resizing without a reload, and lists overlapping text, text on controls, cut-off text, sideways scrolling and weak contrast. Copy it next to the page and fill `STATES` with the clicks that open **every** view, tab, menu and pop-up, for example `[], ['text=History'], ['text=Settings', 'text=Delete']`.
 4. **[open.js](open.js)** loads the page four times and lists a white flash, a flat empty stretch, a hard cut, a late headline, and an opening that is too long, cannot be skipped, or plays in full again. It takes about 25 seconds, needs Chromium, and saves `opening-sheet.png`, nine frames from 0.1 to 3 s: look at it. For an app, run it too: it should be at rest at once.
-5. **Open the page both ways:** from a server and by double-clicking the file. From a folder, browsers refuse pictures as textures and as canvas content, and the object shows up black. Put pictures that go into WebGL or a canvas into the page as data URLs, and if a texture does not load, show the plain picture instead. Look at every textured object in both.
-6. Fix the causes, then run all of it again. Repeat until every remaining row is one you have looked at in a screenshot and can explain. Mark a deliberate overlap with `data-overlap-ok`.
-7. The scripts cannot see objects inside the 3D scene. Take screenshots at 1440x900, 1280x640, 768x1024 and 390x844 at five scroll positions each, and look for text crossing busy objects.
-8. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
+5. **[empty.js](empty.js)** scrolls through a page in steps of half a window and lists every window with nothing to look at. Wherever it lists one, the next thing arrives too late: shorten the way or let the two overlap ("No empty window" in motion.md). It takes under a minute.
+6. **Open the page both ways:** from a server and by double-clicking the file. From a folder, browsers refuse pictures as textures and as canvas content, and the object shows up black. Put pictures that go into WebGL or a canvas into the page as data URLs, and if a texture does not load, show the plain picture instead. Look at every textured object in both.
+7. Fix the causes, then run all of it again. Repeat until every remaining row is one you have looked at in a screenshot and can explain. Mark a deliberate overlap with `data-overlap-ok`.
+8. The scripts cannot see objects or words inside the 3D scene. Take screenshots at 1440x900, 1280x640, 768x1024 and 390x844 at five scroll positions each, and look for text crossing busy objects or other words.
+9. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
 
 Delete the copies and test screenshots afterwards. The final message names the six numbers drawn and contains this table, filled in from the last run:
 
@@ -233,5 +234,6 @@ Delete the copies and test screenshots afterwards. The final message names the s
 | Problems found, fixed, left (and why) | |
 | Hover, focus and padding check (audit.js): found, fixed, left | |
 | Small motions (feel.js): found, fixed, left | |
+| Empty windows while scrolling (empty.js): found, fixed | |
 | Opening (open.js): time to rest, headline readable, second visit, skip | |
 | Frame time at rest and scrolling, before and after tuning | |

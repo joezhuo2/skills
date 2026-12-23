@@ -24,7 +24,14 @@ const files = fs.readdirSync(dir);
 for (const f of files.filter((f) => f.endsWith('.md'))) {
   for (const [, link] of fs.readFileSync(path.join(dir, f), 'utf8').matchAll(/\]\(([\w.-]+\.(?:md|js|mjs|css))\)/g)) assert.ok(files.includes(link), `${f} links to ${link}`);
 }
-for (const f of ['feel.js', 'audit.js', 'check.js', 'open.js', 'speed.js']) new Function(`return (${fs.readFileSync(path.join(dir, f), 'utf8').trim().replace(/;$/, '')})`);
+for (const f of ['feel.js', 'audit.js', 'check.js', 'open.js', 'empty.js', 'speed.js']) new Function(`return (${fs.readFileSync(path.join(dir, f), 'utf8').trim().replace(/;$/, '')})`);
 new Function(fs.readFileSync(path.join(dir, 'controls.js'), 'utf8').replace(/^export /gm, ''));
+
+const draws = fs.mkdtempSync(path.join(require('os').tmpdir(), 'premium-feel-test-'));
+const draw = (...args) => require('child_process').execFileSync(process.execPath, [path.join(dir, 'draw.mjs'), 'test', ...args], { env: { ...process.env, TEMP: draws, TMP: draws, TMPDIR: draws }, encoding: 'utf8' });
+assert.match(draw(), /^[1-6]( [1-6]){5}\n$/, 'draw prints six numbers');
+draw('used', 'price: a stack of coins');
+assert.match(draw(), /^[1-6]( [1-6]){5}\nAlready used[^\n]*\nprice: a stack of coins\n$/, 'draw lists what other versions used');
+fs.rmSync(draws, { recursive: true });
 
 console.log('ok');
