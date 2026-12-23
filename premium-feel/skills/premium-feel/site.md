@@ -19,6 +19,7 @@ If an illustration could be moved to a competitor's site unnoticed, redraw it.
 
 - 4 to 6 sections, each making **one** point with **one** picture: full width, content left, content right, a row running off the edge, one huge close-up. The same composition never comes twice in a row.
 - Rank the features. The best 3 or 4 get a section. All others go together in one plain list near the end, names only or with 6 words each, 8 visible at most and the rest behind one control or a link to the docs. A page that explains everything sells nothing.
+- The hero and how the page opens follow [opening.md](opening.md).
 - The hero holds a headline, one sentence, one button with one quiet link, and one picture. Measurements, stamps, switches, legends and footnotes start in the next section.
 - How something was measured is one short line, or a "How we measured" that opens.
 - The ground changes with the subject (night, paper, ice, brand dark), and the nav bar changes with it. Edges between grounds are clean cuts at section borders.

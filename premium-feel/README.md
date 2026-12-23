@@ -89,12 +89,13 @@ Everything the skill reads is in `skills/premium-feel/`.
 | Path | Purpose |
 |------|---------|
 | `SKILL.md` | The procedure Claude follows. |
+| `opening.md` | How a page opens, and what its hero does. |
 | `site.md`, `scene.md`, `motion.md` | Sites, 3D scenes and movement. |
 | `interface.md`, `details.md`, `app.md` | Controls, type, color, speed and app screens. |
 | `audit.md` | How to review an existing design. |
 | `controls.css`, `controls.js`, `glass.js` | Code to start from: buttons, nav, small motions, 3D glass. |
 | `draw.mjs` | Draws the six directions. |
-| `check.js`, `audit.js`, `feel.js`, `speed.js` | The browser checks. |
+| `check.js`, `audit.js`, `feel.js`, `open.js`, `speed.js` | The browser checks. |
 
 ## Development
 

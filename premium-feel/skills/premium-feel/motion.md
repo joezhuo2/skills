@@ -9,6 +9,7 @@
 | The same, out | 150 ms | same |
 | Text and object entrances | 600 to 1100 ms | `cubic-bezier(.22,1,.36,1)` |
 | Scene to scene, page to page | 900 to 1400 ms | `cubic-bezier(.77,0,.175,1)` |
+| Opening of a page, first frame to rest | about 2000 ms, see [opening.md](opening.md) | several, overlapping |
 | Letter stagger | 12 to 30 ms, total under 500 ms | |
 | List stagger | 40 to 60 ms, first 8 items only | |
 

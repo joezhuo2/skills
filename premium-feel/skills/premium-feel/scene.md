@@ -2,6 +2,8 @@
 
 ## The six layers
 
+For the rich route and for later scenes. A sparse hero ([opening.md](opening.md)) does without them.
+
 | Layer | What goes in it | Cheap way to make it |
 |---|---|---|
 | **Back** | A wall, horizon, room, sky or structure. Never only a gradient | Large mesh with a noise texture lit by the key light, wireframe room, distant repeated shapes in fog |

@@ -66,7 +66,7 @@ These are examples of the method, not styles to copy. **Swap test:** if your sen
 - **React, Vue, Svelte, plain HTML:** the css and js files can be used directly or moved into components.
 - **iOS, Android, Flutter, React Native:** rebuild the recipes of controls.css with the platform's own layers, gradients and shadows. Keep the platform's navigation, back gesture, safe areas, text scaling and haptics; hit areas are 44 pt on iOS and 48 dp on Android. Pointer effects become press and drag effects.
 - **Desktop toolkits and game engines** (egui, Qt, WPF, SwiftUI, Unity, Godot): the same recipes in the engine's own drawing. Keep window controls, shortcuts and focus as the system has them; a game also needs every menu to work with a controller.
-- **Outside the browser** glass.js, check.js, audit.js, feel.js and speed.js do not run. Use the project's screenshot and performance tools, or take screenshots by hand, and fill in the table of step 8 from those.
+- **Outside the browser** glass.js, check.js, audit.js, feel.js, open.js and speed.js do not run. Use the project's screenshot and performance tools, or take screenshots by hand, and fill in the table of step 8 from those.
 
 ## Draw the direction
 
@@ -109,12 +109,14 @@ Your first idea for a brief is the same one every time, and so is your second. T
 
 ## 1. Fill in this sheet before writing code
 
-Read the files that steps 2 to 5 name for your kind of project first. Then write the sentence and dials from step 0 and the answers, before any code; only the type pick may wait until its candidates are rendered. With site.md, **Thread** is the traveller or the signature wherever it returns, **Place** is the grounds, and **Scenes** are the sections. Every line is required, with two exceptions: a tool at Presence 0 to 2 fills in only Materials and Type, and a change to part of an existing app takes its lines from the app and fills in only what is new.
+Read the files that steps 2 to 5 name for your kind of project first. Then write the sentence and dials from step 0 and the answers, before any code; only the type pick may wait until its candidates are rendered. With site.md, **Opening** and **Hero** stay as they are, **Thread** is the traveller or the signature wherever it returns, **Place** is the grounds, and **Scenes** are the sections. Every line is required, with two exceptions: a tool at Presence 0 to 2 fills in only Materials and Type, and a change to part of an existing app takes its lines from the app and fills in only what is new.
 
 | Slot | Answer |
 |---|---|
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
 | **Thread** | The one physical thing that is on screen from first pixel to footer, and what it becomes in each scene |
+| **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
+| **Hero** | Sparse or rich, with the reason, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
 | **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one hardest to imagine elsewhere: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
@@ -131,11 +133,13 @@ If a line would also fit a different product, rewrite it. If the product comes w
 
 ## 2. Build the place
 
-Read [scene.md](scene.md). Every scene ships with all six layers: back, ground, thread, companions, foreground, air. The thread fills 60 to 120% of the viewport height in at least two scenes, cropped by the screen edge in one.
+Read [opening.md](opening.md) and settle the opening, the route and what the hero does. On the **sparse** route the hero is one picture, object or word with one effect, and the six layers are not needed there.
+
+On the **rich** route, and for every later scene that is a place, read [scene.md](scene.md). Every such scene ships with all six layers: back, ground, thread, companions, foreground, air. The thread fills 60 to 120% of the viewport height in at least two scenes, cropped by the screen edge in one.
 
 ## 3. Make scenes transform
 
-Read [motion.md](motion.md). One stage is fixed behind the whole page and lasts to the footer. Specs, pricing and sign-up happen inside it as the last scenes. Scroll drives the camera and is never locked. The intro takes about 1.5 seconds with no enter screen.
+Read [motion.md](motion.md). One stage is fixed behind the whole page and lasts to the footer. Specs, pricing and sign-up happen inside it as the last scenes. Scroll drives the camera and is never locked. The page opens as [opening.md](opening.md) says: about 2 seconds, and the last frame is the hero.
 
 ## 4. Build the interface from the same materials
 
@@ -167,7 +171,7 @@ glass.render(scene, camera, seconds);
 - Keep the brightest thing in the scene out from behind its text.
 - Without WebGL: `backdrop-filter: blur(14px) saturate(1.3)` and a 1px border.
 
-In a React project, see the libraries at the end of [interface.md](interface.md) before building controls by hand.
+Before building a control, hero effect, chart or view change by hand, see the libraries at the end of [interface.md](interface.md).
 
 ## By page type
 
@@ -180,12 +184,12 @@ In a React project, see the libraries at the end of [interface.md](interface.md)
 Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway through every transition, with every pop-up open, and at 390 px wide. For each one answer:
 
 1. Cover the text. Can you still tell what this product is?
-2. In the **scene**, count things at different depths. Under 8 is unfinished: go back to scene.md. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
+2. In the **scene**, count things at different depths. Under 8 is unfinished: go back to scene.md. A sparse hero is not counted: ask instead whether it is one idea, seen in a second, and excellent as a still. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
 3. Zoom into any 300 px square of the thread. Is there texture, an edge, a mark? Smooth plastic is unfinished.
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
 5. Move the pointer slowly and fast over everything that reacts to it, and look at 2x zoom while it is held there. Does it stay as smooth as at rest?
 6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other?
-7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air.
+7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
 
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
 
@@ -198,9 +202,10 @@ The user should never be the one to find overlapping text or a stuttering page. 
 1. **[audit.js](audit.js)** hovers and focuses every kind of control, row and card, and lists text that touches the edge of its fill, uneven padding, reactions that move the layout, things without a reaction, and labels off center. Run it on every view; everything it lists is fixed or explained.
 2. **[feel.js](feel.js)** clicks every kind of link, fold, slider, button and pop-up and lists what changes in a single step: a page that stops dead with the wheel, links that teleport, folds that snap, pictures that jump to the slider, buttons that show nothing after the click. It takes about 40 seconds. It cannot see inside a canvas: try those by hand and take 5 screenshots, 60 ms apart.
 3. **[check.js](check.js)** scrolls through the page at nine window sizes, resizing without a reload, and lists overlapping text, text on controls, cut-off text, sideways scrolling and weak contrast. Copy it next to the page and fill `STATES` with the clicks that open **every** view, tab, menu and pop-up, for example `[], ['text=History'], ['text=Settings', 'text=Delete']`.
-4. Fix the causes, then run all three again. Repeat until every remaining row is one you have looked at in a screenshot and can explain. Mark a deliberate overlap with `data-overlap-ok`.
-5. They cannot see objects inside the 3D scene. Take screenshots at 1440x900, 1280x640, 768x1024 and 390x844 at five scroll positions each, and look for text crossing busy objects.
-6. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
+4. **[open.js](open.js)** loads the page four times and lists a white flash, a flat empty stretch, a hard cut, a late headline, and an opening that is too long, cannot be skipped, or plays in full again. It takes about 25 seconds, needs Chromium, and saves `opening-sheet.png`, nine frames from 0.1 to 3 s: look at it. For an app, run it too: it should be at rest at once.
+5. Fix the causes, then run all four again. Repeat until every remaining row is one you have looked at in a screenshot and can explain. Mark a deliberate overlap with `data-overlap-ok`.
+6. They cannot see objects inside the 3D scene. Take screenshots at 1440x900, 1280x640, 768x1024 and 390x844 at five scroll positions each, and look for text crossing busy objects.
+7. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
 
 Delete the copies and test screenshots afterwards. The final message names the six numbers drawn and contains this table, filled in from the last run:
 
@@ -211,4 +216,5 @@ Delete the copies and test screenshots afterwards. The final message names the s
 | Problems found, fixed, left (and why) | |
 | Hover, focus and padding check (audit.js): found, fixed, left | |
 | Small motions (feel.js): found, fixed, left | |
+| Opening (open.js): time to rest, headline readable, second visit, skip | |
 | Frame time at rest and scrolling, before and after tuning | |

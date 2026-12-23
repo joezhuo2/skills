@@ -24,7 +24,7 @@ const files = fs.readdirSync(dir);
 for (const f of files.filter((f) => f.endsWith('.md'))) {
   for (const [, link] of fs.readFileSync(path.join(dir, f), 'utf8').matchAll(/\]\(([\w.-]+\.(?:md|js|mjs|css))\)/g)) assert.ok(files.includes(link), `${f} links to ${link}`);
 }
-for (const f of ['feel.js', 'audit.js', 'check.js', 'speed.js']) new Function(`return (${fs.readFileSync(path.join(dir, f), 'utf8').trim().replace(/;$/, '')})`);
+for (const f of ['feel.js', 'audit.js', 'check.js', 'open.js', 'speed.js']) new Function(`return (${fs.readFileSync(path.join(dir, f), 'utf8').trim().replace(/;$/, '')})`);
 new Function(fs.readFileSync(path.join(dir, 'controls.js'), 'utf8').replace(/^export /gm, ''));
 
 console.log('ok');

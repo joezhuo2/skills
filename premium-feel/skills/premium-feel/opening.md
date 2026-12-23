@@ -1,0 +1,119 @@
+# Opening and hero
+
+The first three seconds decide whether a page feels expensive. Most pages waste them twice: a loader that has nothing to do with the page, then a hero that only fades in.
+
+**One rule above the others: the opening ends as the hero.** What moved in the opening is still there when it stops, in its final place. Nothing is shown, thrown away and replaced by a page.
+
+## How long
+
+| Page | Opening |
+|---|---|
+| Landing page, company or product site | About 2 s from the first frame to rest |
+| Portfolio, campaign, story, launch | Up to 3 s, when the opening itself tells something |
+| Page people come back to daily, docs, shop pages behind the home page | None. Parts of the hero move in, 600 ms at most |
+| App, dashboard, tool, checkout, settings | None. The last screen is there at once |
+
+- The headline can be read by 1.6 s, in a 3 s opening by 2 s. The nav and main button work as soon as they can be seen.
+- **Any wheel, touch, click or key ends it** within a quarter of a second, and that first scroll already moves the page.
+- **Once per visit.** Coming back in the same session plays the same opening five times faster, or not at all.
+- Slow loading never makes it longer. If the picture or 3D is late, the opening runs on a still of it, and the live version fades in over the same frame.
+- With reduced motion the finished hero is there at once.
+- No enter button, no percent counter, no sound.
+- **The ground color is in the first line of the page:** `<html style="background:#…">`, and in `theme-color`. A white frame before a dark page is the cheapest looking fault there is.
+
+## Choose an opening
+
+Write down which one fits and why before building it. The first that comes to mind is usually the logo; take it only if the name is what people should remember. It has to suit the drawn signature and opening picture, and its shape, edge or material comes from the subject.
+
+| Opening | What happens | Fits | Falls flat when |
+|---|---|---|---|
+| **The mark becomes the header** | The logo or name stands large, its letters slide or fill in, then it travels to its place in the nav while the page appears under it | Studios, brands, products with a strong name or letterform | The logo is a plain word in a common font |
+| **The frame grows** | A small window of the hero picture sits in the middle or where the product is, holds for a beat, then grows to full screen. The picture inside moves slower than the frame | Photos, video, places, products in use | The picture has nothing to see at small size |
+| **A shape uncovers it** | A shape from the product (a door, a lens, blocks, a leaf, a blade) opens over the next picture | Products with a clear outline or mechanism | It is a plain circle for no reason |
+| **A line opens** | A thin line draws itself, stands for the horizon, a seam or a slot, then parts into the full picture | Architecture, furniture, screens, precise and calm brands | The line reads as a loading bar and nothing follows from it |
+| **The picture arrives in parts** | It unrolls along a curve, turns in as slats, or lands in strips 40 to 60 ms apart | Paper, cloth, print, travel, anything folded, rolled or stacked | The strips are even, straight and have no reason |
+
+Beats of a 2 s opening: 0 to 0.3 s ground and first mark, 0.3 to 0.9 s the one thing people watch, 0.9 to 1.6 s it turns into the hero while the headline comes in, 1.6 to 2 s nav, lead and button settle. The beats overlap; at no point does everything stand still.
+
+## Build it from the end
+
+Lay out the finished hero first, with no opening at all. Then animate **from** the opening pose **to** that layout, with keyframes that have only a `from`. So the last frame cannot differ from the page, and without script the hero is simply there.
+
+```html
+<html lang="en" style="background:#14130f">
+<head>
+<script>
+  try { document.documentElement.dataset.opening = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'none' : sessionStorage.opened ? 'again' : 'first'; } catch { document.documentElement.dataset.opening = 'first'; }
+</script>
+<style>
+  @keyframes open-frame { from { clip-path: inset(36% 40% round 14px) } }
+  @keyframes open-inside { from { scale: 1.35 } }
+  @keyframes open-line { from { translate: 0 110% } }
+  :is([data-opening=first], [data-opening=again]) {
+    & .hero-frame { animation: open-frame 1.1s .4s cubic-bezier(.77,0,.175,1) backwards }
+    & .hero-frame img { animation: open-inside 1.7s cubic-bezier(.45,0,.2,1) backwards }
+    & h1 .line > span { animation: open-line .8s calc(.95s + var(--i) * 80ms) cubic-bezier(.22,1,.36,1) backwards }
+  }
+</style>
+```
+
+```js
+const root = document.documentElement;
+const opening = () => document.getAnimations().filter((a) => a.animationName?.startsWith('open-'));
+const faster = (n) => opening().forEach((a) => a.updatePlaybackRate(n));
+if (root.dataset.opening === 'again') faster(5);
+for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown']) addEventListener(type, () => faster(10), { once: true, passive: true });
+Promise.allSettled(opening().map((a) => a.finished)).then(() => {
+  root.dataset.opening = 'done';
+  try { sessionStorage.opened = 1; } catch {}
+});
+```
+
+- The names of all opening keyframes start with `open-`, so skipping finds them and leaves the rest of the page alone. In GSAP the same is `timeline.timeScale(10)`.
+- For the mark that travels, measure the logo in the nav and in the large pose once, and start from that offset and scale. It is one element, never two that swap.
+- Large type is scaled down from its big size, not up from the small one, or it is soft while it is big.
+- Load the hero picture and the display font first: `fetchpriority="high"` and a `preload`. Everything below waits.
+- In a 3D scene the opening is the camera's own move into its first position, driven by the same damped value as the scroll.
+
+## Sparse or rich
+
+Both are premium. Choose one for the page, name the reason in the sheet.
+
+| | **Sparse** | **Rich** |
+|---|---|---|
+| Choose it when | One picture says it all: a photogenic product, a place, a person, food, clothes, a strong name. Or the page has no material for a scene | What it does cannot be photographed: a process, a system, something invisible or invented. Or the subject has a world of its own |
+| It is | One photo, video, object or giant word, and **one** effect | A place with six layers ([scene.md](scene.md)) |
+| Where the detail is | Inside the picture: light, texture, grain, a sharp edge. In the type: size, crop, spacing | In things at many depths |
+| Check | One idea, seen in a second, still good as a still | At least 8 things at different depths |
+
+A sparse hero is not an empty one:
+
+- The picture fills the window, or the word fills its width, or an object stands so well in its space that the empty part looks placed. A small object in the middle of a gradient is none of these.
+- The picture is excellent and sharp at 2x. If the only one there is is weak, build the rich route or lead with type.
+- At most four pieces of text: name, headline, one sentence, one button.
+- The six layers and the count of 8 do not apply to it. Everything about type, spacing, states and speed applies twice, because there is nothing to hide behind.
+- Later sections of a sparse page may be richer. It never turns into rows of cards.
+
+## The hero does one thing
+
+It has one behaviour that **shows what the headline says**. Without it the hero is a poster; with two it is a demo of effects.
+
+| What it does | Shows |
+|---|---|
+| A word in the headline is hovered or tapped and the picture changes to it | Range: rooms, places, uses, styles |
+| The pointer moves the light, and the shadows follow | Material, time of day, warmth, form |
+| The type or picture gives way like water, cloth or sand under the pointer | Softness, flow, touch |
+| The picture grows from a small frame to the whole window as the scroll starts, or shrinks into the first section | Closeness, from the whole to a part, a way in |
+| The product does its job once, by itself, and can be done again by hand | Speed, precision, ease |
+| Particles or parts gather into the product | Many into one, assembly, data |
+
+- **Test:** cover the headline. Does the behaviour still suggest it? Then swap in a competitor's name. If it fits just as well, choose another one.
+- It can be seen without being found: it moves once by itself after the opening, then waits for the hand.
+- **On touch** it follows a drag or tap, or drifts slowly by itself. It is planned, not left out by accident.
+- It follows "Things that react to the pointer" in [motion.md](motion.md), and rests when nobody touches it.
+- Words that react are real buttons or links with a visible focus, and all pictures behind them are loaded before the first hover.
+- Parts for several of these are in Libraries at the end of [interface.md](interface.md).
+
+## Check it
+
+Run [open.js](open.js) and look at the sheet of frames it saves. For each frame: is it a picture worth keeping, and can you tell which product it belongs to? Then once by hand: reload, and scroll at once. The page must obey.
