@@ -15,7 +15,7 @@ Detail goes into the scene and into how things move. It never goes into more cop
 A correct, tidy, expected result is a failure of this skill. In every project, for the part people will remember:
 
 - Write three signatures from the source you drew in "Draw the direction", drop the one that would come to mind for the whole field, and build the one that says most about **this product**. Its own logo, shapes and content are the first place to look ("Where the idea comes from" in [scene.md](scene.md)).
-- On a page it has a **body**: something built and lit that could stand in a room. See "A signature has a body" in [scene.md](scene.md). A line, a glow, an edge between two grounds, a ruler, a big number or a flat screenshot is not one. The product's own screens, cut, stacked, opened or driven, are.
+- On a page it has a **body**: something built and lit that could stand in a room. See "A signature has a body" in [scene.md](scene.md). A line, a glow, an edge between two grounds, a ruler, a big number or a flat screenshot is not one. The product itself is, at work, opened, taken apart or in someone's hands; for software its screens can be, when something is done with them.
 - Let it return in new roles: it tells the story, frames a picture, becomes a chart, shapes the buttons, carries the last action.
 - Raise Presence and Motion of a page or scenic app by 1 over what step 0 finds. If they are already 3, the signature gets stranger, not the page fuller.
 - One rule of this skill may be broken on purpose where it makes the idea stronger: name it in the report.
@@ -82,10 +82,10 @@ Your first idea for a brief is the same one every time, and so is your second. T
 | | Signature comes from | Opening picture | How it is told | Ground | Display type | Interface character |
 |---|---|---|---|---|---|---|
 | 1 | The product's own gesture: how it opens, moves, answers | The picture fills the window, the headline sits in its quiet part | One session from start to end | The product's own ground | Tight, heavy sans | Machined: small radius, bright top edge |
-| 2 | The shape of the logo | The headline is the picture: full width, the product seen through or between the letters | From the whole down to the smallest part | The opposite of the app's theme | Large, regular weight, neutral | Soft: larger radius, wide shadow |
+| 2 | The shape of the logo | The headline is the picture: full width, the product seen through or between the letters | From the whole down to the smallest part | The opposite of the product's usual look: light for a dark one, dark for a light one | Large, regular weight, neutral | Soft: larger radius, wide shadow |
 | 3 | Its smallest part (a line, a row, a tick), many times | Headline along the top edge, the product rises from the bottom, cut off | The old way, then this one | The accent's own family, deep or pale, as a full field | Wide | Flat: ink outlines, no gradients |
 | 4 | The thing it removes or replaces, shown on the product itself | One detail so close it is almost abstract; the scroll pulls back | The claim, then proof after proof, strongest first | Dark at one end of the page, light at the other | Condensed and tall | Glowing edges on dark bodies, or crisp shadow lines on light |
-| 5 | A true number (size, time, count) built from the product's own screens, shapes or parts | The object in the true middle, short texts at the edges of the window | One item followed through the whole product | A material that belongs to the product's own look | Serif or slab | Cut or notched corners taken from the product |
+| 5 | A true number (size, time, count) made visible in a form that only this product would give it | The object in the true middle, short texts at the edges of the window | One item followed through the whole product | A material that belongs to the product's own look | Serif or slab | Cut or notched corners taken from the product |
 | 6 | What the user's hand does: a key, a drag, a command | A band of pictures runs off both sides, the headline stands in a gap | The reader operates each part in turn | Two grounds meeting at an edge that moves with the scroll | Two very different weights of one family | No boxes: type, space and lines; only the main button is solid |
 
 3. Every other rule still holds, and so does the identity: logo, accent and what the product has written down about its **website or brand**. Decisions about the inside of the app (its fonts, its theme, its layout) do not decide the page: the app's typeface stays in the app and its pictures, and the effect the app is known for may appear on the page beside the drawn signature. If a cell breaks a written decision, draw that column again (`draw.mjs <product name> <column>`) and say so. A cell that is difficult or not what you pictured is kept.
@@ -118,7 +118,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | Slot | Answer |
 |---|---|
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
-| **Showcase** | In 8 words, what the product is and what people do with it. What the hero shows of it. Then per section: the one thing it does there, the real screen, content or part that shows it, and the effect that happens **to that** and explains it |
+| **Showcase** | In 8 words, what the product is and what people do with it. What the hero shows of it. Then per section: the one thing it does there, what shows it (the product, a part, its content, its result, a drawing, a real screen), and the effect that happens **to that** and explains it |
 | **Thread** | The one thing that is on screen from first pixel to footer, the product, a part of it or something made from it, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
 | **Body** | What the signature is made of, its parts, its edge, its surface, the sections where it has something to do, where 3D is used and what it shows there that a picture could not, and what people can do with it, by pointer and by click |

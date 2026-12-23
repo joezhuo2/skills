@@ -22,6 +22,7 @@ for (const f of [...pkg.files, pkg.bin[pkg.name]]) assert.ok(fs.existsSync(path.
 const dir = path.join(__dirname, 'skills/premium-feel');
 const files = fs.readdirSync(dir);
 for (const f of files.filter((f) => f.endsWith('.md'))) {
+  assert.doesNotMatch(fs.readFileSync(path.join(dir, f), 'utf8'), /\b(halo|tickr|nova|llmie|tarnholt|vs code)\b/i, `${f} stays about any product`);
   for (const [, link] of fs.readFileSync(path.join(dir, f), 'utf8').matchAll(/\]\(([\w.-]+\.(?:md|js|mjs|css))\)/g)) assert.ok(files.includes(link), `${f} links to ${link}`);
 }
 for (const f of ['feel.js', 'audit.js', 'check.js', 'open.js', 'empty.js', 'speed.js']) new Function(`return (${fs.readFileSync(path.join(dir, f), 'utf8').trim().replace(/;$/, '')})`);

@@ -6,7 +6,7 @@ Studied: Stripe, Vercel, Mercury and Apple product pages. Take the methods, not 
 
 ## One signature, used everywhere
 
-Pick one thing made for this brand and let it do all the decorating. It has a body, as in [scene.md](scene.md), fills the hero or stands in it as its largest thing, and returns large wherever it has something to do, something else each time: it opens into the product, comes apart into the features, closes into the download.
+Pick one thing made for this brand and let it do all the decorating. It has a body, as in [scene.md](scene.md), fills the hero or stands in it as its largest thing, and returns large wherever it has something to do, something else each time: it opens into the product, comes apart into the features, closes into the order or the download.
 
 **Screenshots are what it delivers, never the signature.** A page of sharp captures, large headlines and a clever edge between them is a tidy page nobody remembers. These are ways to look, not replacements for the body:
 
@@ -21,7 +21,7 @@ If an illustration would fit a site about anything, redraw it. The product's own
 
 - 4 to 6 sections, each making **one** point with **one** picture: full width, content left, content right, a row running off the edge, one huge close-up. The same composition never comes twice in a row.
 - **Each section shows one thing the product does, while it does it,** and the effect of the section makes that easier to understand: it leads the eye, compares, enlarges, turns before into after. Cover the effect: if the feature is as clear without it, the effect is on the wrong thing.
-- Rank the features. The best 3 or 4 get a section. All others are a link to the full list, or one thing to explore: something made from this page in which every part is a feature and opens to show it. **Names in rows are not a section:** nobody reads them and they impress nobody, also as large type, bars or cards, with or without a line of description. If the amount is the point, see "Calm" in details.md. A page that explains everything sells nothing.
+- Rank the features, or whatever speaks for the product: a taste, a material, a service. The best 3 or 4 get a section, and if there are no more, the page ends there. All others are a link to the full list, or one thing to explore: something made from this page in which every part is a feature and opens to show it. **Names in rows are not a section:** nobody reads them and they impress nobody, also as large type, bars or cards, with or without a line of description. If the amount is the point, see "Calm" in details.md. A page that explains everything sells nothing.
 - The hero and how the page opens follow [opening.md](opening.md).
 - The hero holds a headline, one button with one quiet link, and one picture. A sentence is added only if the headline and picture together do not say what the product is, 12 words at most. Measurements, stamps, switches, legends and footnotes are never in it.
 - The ground changes with the subject (night, paper, ice, brand dark), and the nav bar changes with it. Edges between grounds are clean cuts at section borders.
