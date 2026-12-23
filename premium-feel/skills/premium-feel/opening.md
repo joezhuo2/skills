@@ -84,15 +84,25 @@ Both are premium. Choose one for the page, name the reason in the sheet.
 | Choose it when | One picture says it all: a photogenic product, a place, a person, food, clothes, a strong name. **Not for software:** a window full of text is not a photogenic picture, however sharp | What it does cannot be photographed: an app, a tool, a process, a system, something invisible or invented. Or the subject has a world of its own |
 | It is | One photo, video, object or giant word, and **one** effect | A place with six layers ([scene.md](scene.md)) |
 | Where the detail is | Inside the picture: light, texture, grain, a sharp edge. In the type: size, crop, spacing | In things at many depths |
-| Check | One idea, seen in a second, still good as a still | At least 8 things at different depths |
+| Check | One idea, seen in a second, still good as a still | Depth everywhere, and still one thing seen first |
 
 A sparse hero is not an empty one:
 
 - The picture fills the window, or the word fills its width, or an object stands so well in its space that the empty part looks placed. A small object in the middle of a gradient is none of these.
 - The picture is excellent and sharp at 2x. If the only one there is is weak, build the rich route or lead with type.
 - At most four pieces of text: name, headline, one button, one quiet link.
-- The six layers and the count of 8 do not apply to it. Everything about type, spacing, states and speed applies twice, because there is nothing to hide behind.
+- The six layers do not apply to it. Everything about type, spacing, states and speed applies twice, because there is nothing to hide behind.
 - Later sections of a sparse page may be richer. It never turns into rows of cards.
+
+## Calm at both ends
+
+The first and the last screen are read in a second, on both routes.
+
+- **One object, one line, the button.** Nothing else asks to be read: no second picture beside or on the object, no text in the scene that competes with the headline.
+- **About half of the window is calm:** ground, light, air, nothing with an edge or a letter in it. A picture that fills the window is calm where it is soft.
+- A crowd is right only when the crowd is the message, such as thousands of orders in one evening. Even then the middle, or the place of the headline, stays clear.
+- **Test:** look for one second, look away. If you remember two things or a pattern, take things out. Then look at it at 390 px wide: buttons and text stand on calm ground there too.
+- The ending is not a second hero with more in it. It has the same object at rest, or what became of it.
 
 ## The ground is never one color
 
@@ -116,7 +126,7 @@ It has one behaviour that **shows what the headline says**. Without it the hero 
 | The product does its job once, by itself, and can be done again by hand | Speed, precision, ease |
 | Particles or parts gather into the product | Many into one, assembly, data |
 
-- **Test:** cover the headline. Does the behaviour still suggest it? Then swap in a competitor's name. If it fits just as well, choose another one.
+- **Test:** cover the headline. Does the behaviour still suggest it? Then ask whether it says something true about this product. If it would fit any page at all, choose another one.
 - It can be seen without being found: it moves once by itself after the opening, then waits for the hand.
 - **On touch** it follows a drag or tap, or drifts slowly by itself. It is planned, not left out by accident.
 - It follows "Things that react to the pointer" in [motion.md](motion.md), and rests when nobody touches it.

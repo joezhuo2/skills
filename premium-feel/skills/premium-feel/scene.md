@@ -5,30 +5,34 @@
 People remember a thing, not a layout. So the signature is built like one:
 
 - **It has mass.** Thickness, an edge that catches the light, a surface, a shadow on its ground. Or it is hundreds of thin parts that move as one body.
-- **It is drawn live,** in WebGL, so it can turn, come apart and answer the hand. CSS boxes and a blurred edge are not enough.
+- **It can move as a real thing does:** turn, come apart, answer the hand. Usually that means drawn live in WebGL; a blurred edge or a row of CSS boxes is not enough.
 - **It is the claim.** For a moving company that needs one van: forty wooden crates stand in the hero, fold into each other, and the last one closes as the van's door. The number, the promise and the product are one object.
-- **It carries the page.** At least three sections use it, each in a new role, and the last one is the button or the thing next to it.
-- **It answers a click, not only the pointer.** In the hero and where it stands last, a click, tap or Enter makes it do its own thing, bigger than the hover: the crates burst open and pack themselves again. It starts within 100 ms from the point that was hit, can be clicked again midway, ends where it began, and never gets in the way of the button. It is a real button with a name for the keyboard, and the pointer shows that it can be pressed.
+- **It comes back where it has something to do,** each time in a new role: telling, comparing, opening, closing. Not in every section, and never only to be seen again.
+- **It answers a click, not only the pointer,** and a click on the main object leads somewhere: the crates pack themselves and the page drives on, a part opens and shows what is in it, the scene changes and stays changed. A big effect that only undoes itself leaves people waiting for something that never comes. Hover, ambient movement and small effects may be there simply because they are beautiful. It starts within 100 ms from the point that was hit, can be interrupted, and never gets in the way of the button. It is a real button with a name for the keyboard, and the pointer shows that it can be pressed.
 - **It survives two tests.** With every text and screenshot hidden, the hero is still a picture worth keeping. Described in one sentence, it names an object and what happens to it: "crates that pack themselves into a van", not "a line that separates before and after".
 
-### How much there is
+### Where the idea comes from
 
-One nice object on an otherwise flat page is half of it. On a page, unless the exception below holds:
+Look at the product itself first: its logo or name, its own shapes, its real content, what it makes, what happens inside it. A signature made from these is hard to mistake and cheap to explain. An everyday object that merely belongs to the field (a tool, a desk, a machine) needs a strong reason: it is the first thing everybody finds, and people see the object and not the product.
 
-- **It is real 3D:** geometry with thickness, lit by the scene's light, seen by a camera that moves. A flat drawing on a canvas does not count.
-- **The hero shows 12 or more separate solid parts:** the body in its pieces, or the body with things that belong to it, at three depths or more. On the sparse route the one object has them as its own parts; if a photo or a word is the hero, they stand in it or pass in front of it.
-- **They have different jobs.** Some carry the product's pictures or marks, some move when the pointer or the scroll reaches them, some only give depth.
-- **3D is on screen in at least half of the sections,** never gone for more than two windows of scrolling, and each time in another arrangement: gathered, taken apart, in a row, close up, seen from above.
-- Screenshots and photos stand in the same space: on a face of the object, held by it or lit by it. Not in a separate block under it.
-- More parts, not more words or controls. Repeated parts are instanced, so 200 cost about as much as one.
+It need not be something no competitor could show. Real content of the product is always allowed, also when others have the same kind. The question is whether it says something true about **this** one.
 
-**The exception is what the user says.** If the request, or a written decision of the project, asks for no 3D, no WebGL or a flat look, there is none, and no imitation of it either: no tilted cards, no fake perspective, no rendered pictures of 3D objects. The signature is then built from flat shapes, line, type, photos or paper-like layers, with the same number of parts, the same roles in at least three sections and the same answer to a click. "Clean", "simple" or "minimal" alone means fewer things around the object, not that there is none. Do not ask; say in the report which way you took it.
+### Where 3D goes
+
+There is no required place and no required amount. Go through the sections one by one and ask what 3D would show there that a sharp picture, a recording or type could not: how parts relate, scale, inside and outside, one thing becoming another. Where it has an answer, use it, in every section if every section has one. Where it has none, the sharp picture is better.
+
+- Where it is used, it is real: geometry with thickness, lit by the scene's light, seen by a camera that moves.
+- If the page has none at all, name the thing that makes it memorable instead. Pages of captures with a clever line between them are where this goes wrong.
+- Pictures that belong to the object stand in its space: on a face of it, held by it or lit by it.
+- Repeated parts are instanced, so 200 cost about as much as one. That is no reason to have 200.
+
+**The user decides.** If the request, or a written decision of the project, asks for no 3D, no WebGL or a flat look, there is none, and no imitation of it either: no tilted cards, no fake perspective, no rendered pictures of 3D objects. The signature is then built from flat shapes, line, type, photos or paper-like layers, and still answers a click. "Clean", "simple" or "minimal" alone means fewer things around the object, not that there is none. Do not ask; say in the report which way you took it.
 
 If the drawn cells point to something flat (a line, a tick, an edge, a number), ask what it would be if somebody had to manufacture it, and build that.
 
 ## The six layers
 
-For every scene that is a place. Only a sparse hero ([opening.md](opening.md)) does without them, and it still has a body.
+For every scene that is a place. A sparse hero ([opening.md](opening.md)) does without them, and it still has a body. In a hero and an ending the layers stay quiet: dim, soft or far, so that one thing is seen first ("Calm at both ends" in opening.md).
 
 | Layer | What goes in it | Cheap way to make it |
 |---|---|---|

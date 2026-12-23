@@ -6,7 +6,7 @@ Studied: Stripe, Vercel, Mercury and Apple product pages. Take the methods, not 
 
 ## One signature, used everywhere
 
-Pick one thing made for this brand and let it do all the decorating. It has a body, as in [scene.md](scene.md), fills the hero or stands in it as its largest thing, and returns at 60% of the window height or more in at least two later sections, doing something else each time: it opens into the product, comes apart into the features, closes into the download.
+Pick one thing made for this brand and let it do all the decorating. It has a body, as in [scene.md](scene.md), fills the hero or stands in it as its largest thing, and returns large wherever it has something to do, something else each time: it opens into the product, comes apart into the features, closes into the download.
 
 **Screenshots are what it delivers, never the signature.** A page of sharp captures, large headlines and a clever edge between them is a tidy page nobody remembers. These are ways to look, not replacements for the body:
 
@@ -15,7 +15,7 @@ Pick one thing made for this brand and let it do all the decorating. It has a bo
 - **One mark and no color**, with type and spacing doing the rest and a single accent used once (Vercel).
 - **Light on the object:** darkness, one beam, then edges, then a part so close that it fills the screen (Apple).
 
-If an illustration could be moved to a competitor's site unnoticed, redraw it.
+If an illustration would fit a site about anything, redraw it. The product's own real content may resemble a competitor's.
 
 ## Sections
 
@@ -29,7 +29,7 @@ If an illustration could be moved to a competitor's site unnoticed, redraw it.
 
 ## Words
 
-"Few words on a page" in [details.md](details.md) comes first. What follows is for the words that are left.
+"Few words on a page" in [details.md](details.md) comes first.
 
 - **Two-tone headline:** the claim in full ink, the explanation continuing in the same size and line at 55 to 60% ink. It replaces a headline plus a grey paragraph. Two per page at most; on every section it becomes a tic and half the page's big type is grey.
 - **Key words in a muted paragraph** are lifted to full ink, two at most, so it can be read in 2 seconds.
@@ -65,7 +65,7 @@ A page with one screenshot and a lot of text does not show a product.
 
 ## Buying
 
-- After the hero, a small bar keeps the product name and the one main button, always in the same place. It hides during a moment and at the footer.
+- After the hero, a small bar keeps the product name and the one main button, always in the same place. It hides during a moment. **Nothing is on screen twice:** where a section or the ending has the main button, the one in the bar is gone, and the product name stands once, in the bar or in the footer.
 - An email field and its button are one control.
 - Price is said in the hero or right after it.
 

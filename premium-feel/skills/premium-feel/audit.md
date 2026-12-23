@@ -34,8 +34,11 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | Area | Look for |
 |---|---|
 | **Opening and hero** | Time to rest, white flash, hard cut, skip, second visit (open.js); does the opening become the hero; does the hero do one thing that shows its headline, also on touch; two or more tones in its ground, by the 40 px test ([opening.md](opening.md)) |
-| **3D, pages only** | Solid parts in the hero, sections with 3D, answer to a click ("How much there is" in [scene.md](scene.md)) |
-| **Few words, pages only** | List every small text that is not on a control, with its section and word count; more than two, or any in a moving moment, is a finding ([details.md](details.md)) |
+| **Main idea, pages only** | Comes from the product itself, or is it an object of the whole field? Says something true about this one? ("Where the idea comes from" in [scene.md](scene.md)) |
+| **3D, pages only** | For each section: what does 3D show there that a picture could not, and where would it help but is missing? No count. A click on the main object leads somewhere ([scene.md](scene.md)) |
+| **Calm at both ends, pages only** | First and last screen: one object, one line, the button; about half of the window calm; the one second test, also at 390 px ([opening.md](opening.md)) |
+| **Twice on one screen** | Main button, product name, picture; more than two glass elements; a floating bar over a picture that is not glass; a part that stands out for no visible reason |
+| **Few words, pages only** | List every headline and every small text that is not on a control, with its section. Read the list as a whole: is each line clear on its own, would anyone miss it, is one section explained and the next not, is any small text in a moving moment ([details.md](details.md)) |
 | **Page head** | Own title, description and preview picture on every page (Finish in details.md) |
 | **Spacing** | One scale; same gap for the same relation everywhere; space between groups at least twice the space inside |
 | **Padding** | Also in hover, focus, pressed and selected states: text never touches the edge of its fill.  Equal on both sides; same in all cards, rows and buttons of one kind; text centered in its button, highlight and badge, both ways |
@@ -44,7 +47,7 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **Type** | Number of styles (over 8 is too many); weights; line height; tracking per size; line length; last lines; display cut used at large sizes; real quotes and minus signs; quote marks hang outside the edge |
 | **Fonts** | Fits the product; loads without a jump; no faked bold or italic; tabular numbers where values change |
 | **Color** | Greys from one hue, which does not mean a page in one color; accent reserved for action and live state; contrast; nothing told by color alone; both themes |
-| **Surfaces** | Corner family; inner corner follows outer; border strength; shadow direction; panels inside panels |
+| **Surfaces** | No stripes, bands or shimmer in textures, at 1x and 2x and while moving; light and shadow agree with each other; corner family; inner corner follows outer; border strength; shadow direction; panels inside panels |
 | **Controls** | Depth, label setting and a second action that is not a bare link (Buttons in interface.md); nav is one object with a current mark; one height per row; hit area; one main action per screen |
 | **Hover** | Every control, row, card and bar: does it answer to the pointer, show what it does, keep its padding, leave the layout still (Hover in interface.md) |
 | **States** | Rest, hover, pressed, focus, disabled, loading, empty, error, done, and selected. Try each, do not read the CSS and assume |
@@ -55,11 +58,11 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **Words** | Button labels say what happens; same thing has the same name everywhere; errors say what to do; no filler |
 | **Dividers and sliders** | Dragged past both ends: nothing of the other side left over; hover, press and focus differ (interface.md) |
 | **Pointer effects** | At 2x zoom with the pointer held on, beside and moving across: lines stay smooth, nothing jumps, bunches or changes thickness |
-| **Motion** | Does it explain something or only decorate; are there 2 or 3 real moments; duration and curve per kind; can be interrupted; reduced motion respected; nothing that waits for an animation |
+| **Motion** | Are there 2 or 3 real moments, and do they show something; is there effect for its own sake where people expect a result; duration and curve per kind; can be interrupted; reduced motion respected; nothing that waits for an animation |
 | **Fit** | Short windows, 390 px, 200% zoom, longest name, zero items, a thousand items |
 | **Keyboard and screen reader** | Tab order, visible focus, Esc closes, names on icon buttons, heading order |
 | **Speed** | Frame time, layout shift, weight of the page |
-| **Character** | The swap test: which parts could belong to any product? |
+| **Character** | The swap test: which parts could stand on a page about anything? |
 
 **For apps only,** these rows as well, from [app-use.md](app-use.md). Leave them out for pages, also from the list of rows not checked.
 

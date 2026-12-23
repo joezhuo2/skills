@@ -14,7 +14,7 @@ Detail goes into the scene and into how things move. It never goes into more cop
 
 A correct, tidy, expected result is a failure of this skill. In every project, for the part people will remember:
 
-- Write three signatures from the source you drew in "Draw the direction", drop the one everybody would think of first, and build the one that is **hardest to imagine on another product**.
+- Write three signatures from the source you drew in "Draw the direction", drop the one that would come to mind for the whole field, and build the one that says most about **this product**. Its own logo, shapes and content are the first place to look ("Where the idea comes from" in [scene.md](scene.md)).
 - On a page it has a **body**: something built and lit that could stand in a room. See "A signature has a body" in [scene.md](scene.md). A line, a glow, an edge between two grounds, a ruler, a big number or a screenshot is not one.
 - Let it return in new roles: it tells the story, frames a picture, becomes a chart, shapes the buttons, carries the last action.
 - Raise Presence and Motion of a page or scenic app by 1 over what step 0 finds. If they are already 3, the signature gets stranger, not the page fuller.
@@ -120,11 +120,11 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
 | **Thread** | The one physical thing that is on screen from first pixel to footer, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
-| **Body** | What the signature is made of, its parts, its edge, its surface, how many solid parts the hero shows, the three or more sections it fills, and what a click on it does |
+| **Body** | What the signature is made of, its parts, its edge, its surface, the sections where it has something to do, where 3D is used and what it shows there that a picture could not, and what a click on it leads to |
 | **Hero** | Sparse or rich, with the reason, the two or more tones of its ground, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
 | **Place** | Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
-| **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one hardest to imagine elsewhere: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
+| **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one that says most about this product: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
 | **Scenes** | 4 to 7. For each: camera position, color world, its one line of copy (8 words at most while it moves, or none), and the transform that turns it into the next |
 | **Instruments** | One main live readout or control taken from the subject, and at most two small ones. Never more than two on screen at once |
 | **Pictures** | Every real screenshot, recording and still there is, and the section it goes to. See Pictures in [site.md](site.md) |
@@ -174,10 +174,10 @@ glass.render(scene, camera, seconds);
 ```
 
 - It owns the pixel ratio and lowers it only when frames are slow. Leave `aperture` out if you never use depth blur.
-- Put `data-glass` on an element with a `border-radius` and no background. Call `glass.refresh()` after adding or removing one. Six at most.
+- Put `data-glass` on an element with a `border-radius` and no background. Call `glass.refresh()` after adding or removing one. **One glass element on screen, two at most.**
 - `lens.z` from 0 to about 0.4 during fast camera moves, eased back to 0.
 - Light pages: `{ mid: .94, clear: 1, lift: .03, bloom: 0 }`.
-- Glass goes on **controls**: the nav pill, tab bar, main control bar, slider thumb. Panels stay plain.
+- Glass goes on **controls**: the nav pill, tab bar, main control bar, slider thumb. Panels stay plain. A bar that floats over a picture or a scene is the first candidate; if text on it is hard to read, blur more and tint it, do not fill it. A bar that stands on calm ground needs no body at all.
 - Keep something moving or bright passing behind it. Glass over a flat color is a grey pill.
 - Keep the brightest thing in the scene out from behind its text.
 - Without WebGL: `backdrop-filter: blur(14px) saturate(1.3)` and a 1px border.
@@ -195,15 +195,16 @@ Before building a control, hero effect, chart or view change by hand, see the li
 Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway through every transition, with every pop-up open, and at 390 px wide. For each one answer:
 
 1. Cover the text. Can you still tell what this product is? Then cover every screenshot and recording too. **If nothing is left that people would describe to a friend, the page has no signature: go back to step 2, do not polish.**
-2. On a page, count the solid 3D parts in the hero and the sections that have 3D in them. Under 12, or under half of the sections, is unfinished, unless the user asked for no 3D ("How much there is" in scene.md). In the **scene**, count things at different depths. Under 8 is unfinished: go back to scene.md. A sparse hero is not counted: ask instead whether it is one idea, seen in a second, and excellent as a still. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
+2. In every **scene** ask two things. Has it depth, or is it one object on an empty ground? And is one thing seen first, or does it feel full? Between the ends more may happen; the first and last screen pass "Calm at both ends" in opening.md. Where 3D is used, name what it shows that a picture could not. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
 3. Zoom into any 300 px square of the thread. Is there texture, an edge, a mark? Smooth plastic is unfinished.
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
 5. Move the pointer slowly and fast over everything that reacts to it, and look at 2x zoom while it is held there. Does it stay as smooth as at rest?
 6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other?
-7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
+7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. Calm is not empty: calm ground still has light, tone or texture on it, only nothing that asks to be read. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
-9. On a page, list every text smaller than the headlines that is not on a control. More than two, or one in a moving moment, is unfinished ("Few words on a page" in details.md). In every step of a moment, cover the line: does the visual still show the claim?
-10. Click the signature, and drag every slider and divider to both ends. Does the first answer, and do the others arrive with nothing left over?
+9. On a page, list every text smaller than the headlines that is not on a control, and read the list as a whole ("Few words on a page" in details.md). One in a moving moment is unfinished. Then read each headline alone: does it make sense, and would anyone miss it? In every step of a moment, cover the line: does the visual still show the claim?
+10. Click the signature, and drag every slider and divider to both ends. Does the first lead somewhere, and do the others arrive with nothing left over?
+11. Look for things that are there twice on one screen: main button, product name, the same picture, a second glass element.
 
 Fix and look again. The first pass usually has too little happening in the picture and too much lying on top of it, so plan for five rounds or more. The first two are about the signature and the scenes, the later ones about the interface. The scripts of step 8 find faults; they never say that a page is good.
 

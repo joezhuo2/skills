@@ -102,7 +102,8 @@ Loose words spread over the top of the page are a list of links. A nav is one ob
 - Outer radius = inner radius + the space between. The action inside a 52 px bar is 40 px high with 6 px around it.
 - On a light page the bar is lighter than the ground, on a dark one a little brighter: set `--bar`, for example the ground mixed with 45% white. The colors can be set again on any section or on the bar itself.
 - It has its own ground so that text never shows through, and takes the tone of the section behind it.
-- On the first screen either the nav or the hero shows the solid main button, not both; the one in the nav is quiet until the hero's has left.
+- **One main button and one product name on screen at a time.** While the hero, a section or the ending shows the main button, the one in the nav is gone or a quiet link. The footer does not repeat the name while the nav shows it.
+- **What is selected says so.** If one part of a group is raised, colored or larger, people can tell at once why, and what it changed. A group that has no selection has no part that stands out.
 - A click on a link travels to its section, and the mark goes with it. It never teleports.
 - On a phone: brand and action, and one menu button if there are more than 3 sections.
 
