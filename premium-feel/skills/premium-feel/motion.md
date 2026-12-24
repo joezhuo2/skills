@@ -159,6 +159,8 @@ The big moments make people look, the small motions make them believe it. **What
 - **Flatten:** a 3D thing lands and becomes the flat panel, chart or form you use next
 - **Flip the light:** the source goes out or on and the whole palette inverts with it
 
+**A transform arrives somewhere people stay.** Do not open, build or fill something only to close it again on the next bit of scroll. If the state in the middle shows nothing new and nobody stops there, leave it out and go straight from the first thing to the last.
+
 During a transform, text leaves first (about 200 ms), the scene moves, then new text arrives. Raise `glass.lens.z` with camera speed.
 
 ## Text
