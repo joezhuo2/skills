@@ -125,7 +125,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Body** | Solid or flat, with the reason. What the signature is made of, its parts, its edge, its surface, the sections where it has something to do, where 3D is used and what it shows there that a picture could not, and what people can do with it, by pointer and by click |
 | **Hero** | Sparse or rich, with the reason, its ground (plain, photo, video, the product's own screen, a drawn place) and why that one, its few pieces of text and the one place they stand, and the one thing it does that shows what the headline says, with its touch version. From [opening.md](opening.md) |
 | **Pointer** | How much this product asks for, and which sections get an effect. For those: what it explains, why it is this one for this product, what the pointer and a click change in the picture, the candidates you looked at, and the library part you take or why your own is better. The same kind may return, but it is not the only one on the page, and a moving camera or shifting parts do not count. "Something to touch, where it belongs" in [scene.md](scene.md) |
-| **Place** | Where the thread is: ground, back, air, what is in front of the camera |
+| **Place** | The one world of the page in one line ("One world to the end" in [scene.md](scene.md)), and per section what changes in it and what stays. Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
 | **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one that says most about this product: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
 | **Scenes** | 4 to 7, more if the product has more that is worth seeing. For each: camera position, color world, its one line of copy (8 words at most while it moves, or none), and the transform that turns it into the next |
@@ -142,7 +142,7 @@ If a line would also fit a different product, rewrite it. If the product comes w
 **Long jobs.** New captures, demo data and research can use up the memory that the page itself needs.
 
 - Fill in the sheet first, then list the pictures it needs, eight at most, and take only those. Give the capturing to a subagent if there is one.
-- Take the pictures the signature is made of first, then build the signature, then take the rest.
+- Take the pictures the signature is made of first, then build the signature, then the ending, then take the rest and build the sections between.
 - Save the filled-in sheet in a file outside the project. If the conversation was summarized, read that file, steps 2, 7 and 8 here and scene.md again before the next change.
 
 ## 2. Build the place
@@ -203,7 +203,7 @@ Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway throug
 3. Zoom into any 300 px square of the thread. On the solid way: is there texture, an edge, a mark? Smooth plastic is unfinished. On the flat way: are lines, curves, spacing and color exact?
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
 5. Move the pointer slowly and fast over everything that reacts to it, and look at 2x zoom while it is held there. Does it stay as smooth as at rest?
-6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other? Then put the stills of all scenes side by side: is it one thing in one room from several sides ("Scene transforms" in motion.md)?
+6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other? Then put the stills of all scenes side by side: is it one thing in one world from several sides ("One world to the end" in scene.md), and does the last one look as good as the first?
 7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. Calm is not empty: something stands on the calm ground and touches it with a shadow, a reflection or an edge. A plain black or white one is fine then. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
 9. On a page, list every text smaller than the headlines that is not on a control, and read the list as a whole ("Few words on a page" in details.md). One in a moving moment is unfinished. Then read each headline alone: does it make sense, and would anyone miss it? In every step of a moment, cover the line: does the visual still show the claim?

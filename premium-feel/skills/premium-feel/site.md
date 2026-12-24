@@ -24,9 +24,9 @@ If an illustration would fit a site about anything, redraw it. The product's own
 - Rank the features, or whatever speaks for the product: a taste, a material, a service. Every one that is worth seeing gets a section, also when there are more than a handful; one that is only useful to know does not. If there are few, the page is short. Order and rhythm keep a long page awake: strongest first, a big one after two quick ones, no two alike in a row. All others are a link to the full list, or one thing to explore: something made from this page in which every part is a feature and opens to show it. **Names in rows are not a section:** nobody reads them and they impress nobody, also as large type, bars or cards, with or without a line of description. If the amount is the point, see "Calm" in details.md. A page that explains everything sells nothing.
 - The hero and how the page opens follow [opening.md](opening.md).
 - The hero holds a headline, one button with one quiet link, and one picture. A sentence is added only if the headline and picture together do not say what the product is, 12 words at most. Measurements, stamps, switches, legends and footnotes are never in it.
-- The ground changes with the subject (night, paper, ice, brand dark), and the nav bar changes with it. Edges between grounds are clean cuts at section borders.
+- The sections share one world ("One world to the end" in [scene.md](scene.md)). Inside it the ground may change with the subject (night, paper, ice, brand dark), and the nav bar changes with it. Edges between grounds are clean cuts at section borders.
 - One grid under all of it. Very faint vertical lines at the page margins can show it. Sections may start on different columns of that grid.
-- At least one section is a rest: a headline and nothing else for most of a screen.
+- **No screen with only text.** A headline on an empty ground is a gap in the page, and two in a row make people leave. A calm section is calm because its picture is quiet and large. A sentence without a picture joins the section it belongs to, or it goes. Type may be the picture itself when it fills the window and does what it says.
 
 ## Words
 

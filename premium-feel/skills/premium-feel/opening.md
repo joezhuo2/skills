@@ -127,7 +127,7 @@ It is chosen for this page like the hero is, and not filled into a form. **The l
 - The first picture comes back changed: solved, full, empty, quiet, seen from the other side.
 - The page turns into the first step of using the product: a field to type in, a key to press, a size to choose.
 - The last feature simply does not stop: it grows until it is the ending, and the button belongs to it.
-- Words alone, very large, if they are the strongest thing the page has to say.
+- Words as the picture: they fill the window, are made of the material of the page and do what they say. A plain line on a plain ground is not this.
 
 What it shows may be a scene, a photo, a video, a working piece of the product or type. The composition differs from the hero's and from a centered stack, unless the center is the point. Whatever it is:
 
