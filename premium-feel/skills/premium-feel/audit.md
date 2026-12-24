@@ -23,7 +23,7 @@ Run these on the running page. For a native app follow "Checking an app outside 
 
 The scripts cannot see inside a canvas. Look yourself, on a phone size too, for 3D parts that pass in front of text while it is read, and for buttons that answer only in the scene.
 
-Compare every picture and recording with its shown size: pixels per CSS pixel (2 or more), and frames per second that really differ (24 or more).
+Compare every picture and recording with its shown size: pixels per CSS pixel (2 or more), and frames per second that really differ (24 or more). Pictures on a canvas, in a 3D scene or stepped through by the scroll are compared at their closest zoom.
 
 The scripts give candidates. Open each one in a screenshot or in the code before it becomes a finding.
 
@@ -60,10 +60,11 @@ Every row gets a result, also when nothing is wrong. "Not checked" with the reas
 | **Small motions** | Links travel, folds open and close, buttons turn into their answer, pictures settle after a slider, pop-ups close the way they opened (Small motions in motion.md) |
 | **Icons** | One set, one line thickness, one size per context |
 | **Typing** | Caret and typed text have room on all sides: empty, full, focused, too long; placeholder and text in one place; nothing lies over the text; no cut tails or accents (Forms in details.md) |
-| **Images** | Sharp at 2x at its largest zoom; not stretched; one crop and treatment; no view used twice; shows what the text beside it says; recordings run smoothly; words beside a picture point at the place they mean ("Point at what you mean" in interface.md); try every highlight: is the control or result that the words name lit, exactly, and does the picture show that moment |
+| **Images** | Sharp at 2x at its largest zoom; not stretched; one crop and treatment; no view used twice; shows what the text beside it says; recordings run smoothly; is anything that happens over time shown only as stills; words beside a picture point at the place they mean ("Point at what you mean" in interface.md); try every highlight: is the control or result that the words name lit, exactly, and does the picture show that moment |
 | **Words** | Button labels say what happens; same thing has the same name everywhere; errors say what to do; no filler |
 | **Dividers and sliders** | Dragged past both ends: nothing of the other side left over; hover, press and focus differ (interface.md) |
 | **Pointer effects** | At 2x zoom with the pointer held on, beside and moving across: lines stay smooth, nothing jumps, bunches or changes thickness. On pages also, where a section has an effect: what changes in the picture? A camera that follows or parts that shift do not count, and one effect as the only answer of the whole page is a finding; the same behaviour on parts of the same kind is right ("Something to touch, where it belongs" in scene.md) |
+| **Looks clickable** | In every section, what would a stranger press first, second and third, inside pictures of the product too? Press them: does each one answer ("What looks clickable is clickable" in interface.md) |
 | **Has an end** | Make every choice and try everything the page offers or says people can do, to the end, typing and sending included ("What the page says people can do" in interface.md), wait until it stops: does it say large what came of it, truly for that choice, and offer the next step ("What people start gets an end" in interface.md) |
 | **Findable** | Everything that can be pressed or dragged in a scene shows it without a hint from you, and nothing important is hidden behind it ("It answers a click" in scene.md) |
 | **Results** | Press every button and compare before and after for one second each: is the change found without searching, is it fully in the window, and does each button of a group have a motion that shows its own action? ("Nobody has to search" and the part after it in interface.md) |
