@@ -34,8 +34,8 @@ A correct, tidy, expected result is a failure of this skill. In every project, f
 2. **Find the main promise before any idea for the page:** the one reason to choose this product over the others. The maker has usually said it already: in the first sentence of the README or home page, in what stands bold or large right under it, in what is repeated and measured. Write it in 8 words or fewer, with the fact that proves it.
    - The hero says it and shows it, the signature is made from it, the section after the hero proves it, and the ending comes back to it.
    - A single feature supports the promise and comes later, however well it could be animated. It leads only if the maker puts it first. An editor that calls itself light and fast is a page about light and fast, not about one of its commands.
-   - Which second and third features the page shows beside it is your choice: the ones that support the promise best and give this page its best scenes.
-   - Versions of the same page share the promise. They differ in how they show it and in the features they show beside it.
+   - **The promise leads, and the page still shows the whole product.** A visitor who scrolls through once can name its main features. Before any design, list them all from the feature list, the menu of the site, the store page or the app itself, and sort each one: a scene of its own, a part of a shared scene, or only the link to the full list, with the reason ("How long the page is" in [site.md](site.md)). This holds for 3d and scroll pages too.
+   - Versions of the same page share the promise and the main features. They differ in how they show them and in which ones get the largest scenes.
 3. **Write the brief** in six lines: what it is and its main promise, who comes to the page and what they should do there, the true facts that matter with their source, the links, the pictures there are and those still to take, and the kind of page.
 4. **Ask if you are unsure about a key point,** after reading the material and before the draw and the sheet. Key points are the ones that would make it a different page:
    - which product is meant
@@ -138,8 +138,8 @@ Your first idea for a brief is the same one every time, and so is your second. T
 | Building | Follow |
 |---|---|
 | A tool whose live picture is the information (Presence 3) | scene.md and motion.md for the stage, [app.md](app.md) for every panel, list and form on top of it. Inside a panel app.md wins; how a panel opens and closes belongs to the stage |
-| Landing page for one object or idea, story, portfolio, campaign | Everything below. Do not open app.md |
-| Site for a company or software with 4 or more features to explain | Step 2 for the signature, then [site.md](site.md) for the sections around it. It says how step 3 applies. The rest applies. Do not open app.md |
+| Landing page for one object or idea, story, portfolio, campaign, with fewer than 4 features to show | Everything below. Do not open app.md |
+| Site or landing page for a company, software or any product with 4 or more features | Step 2 for the signature, then [site.md](site.md). A static page is made of its sections. A 3d or scroll page keeps the one stage of step 3, and the sections of site.md are its scenes. The rest applies. Do not open app.md |
 | A screen that watches one thing: a machine, a trip, an order | Everything below, as **Dashboard** |
 | A tool people work in for hours with many items: messages, issues, files, payments, customers, settings, admin | [app.md](app.md) first. It replaces steps 2, 3 and 7. From the sheet, fill in only Materials and Type. Steps 4, 5 and 8 still apply |
 | A phone app | [app.md](app.md) for lists and work, with one screen at a time: one main action within thumb reach, the rest of the page rules only for its first-run and empty screens |
@@ -161,7 +161,8 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 |---|---|
 | **Kind** | 3d, scroll or static, and why. For static, **Moments** may be empty and **Thread** is the part that returns |
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
-| **Promise** | The main promise in 8 words, where the maker says it, the fact that proves it, and how the hero, the signature and the ending each show it. Then the features that support it, in order of weight |
+| **Promise** | The main promise in 8 words, where the maker says it, the fact that proves it, and how the hero, the signature and the ending each show it. |
+| **Features** | Every main feature of the product, in order of weight, each with its place: its own scene, a shared scene, or the link to the full list, and why. A missing screenshot is not a reason |
 | **Showcase** | In 8 words, what the product is and what people do with it. What the hero shows of it. Then per section: the one thing it does there, what shows it (the product, a part, its content, its result, a drawing, a real screen), and the effect that happens **to that** and explains it |
 | **Thread** | The one thing that is on screen from first pixel to footer, the product, a part of it or something made from it, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
@@ -171,7 +172,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Place** | The one world of the page in one line ("One world to the end" in [scene.md](scene.md)), and per section what changes in it and what stays. Where the thread is: ground, back, air, what is in front of the camera |
 | **Light** | The one source everything is lit by. Every glow, shadow and accent comes from it |
 | **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one that says most about this product: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
-| **Scenes** | 4 to 7, more if the product has more that is worth seeing. For each: camera position, color world, its one line of copy (8 words at most while it moves, or none), and the transform that turns it into the next |
+| **Scenes** | The hero, the proof of the promise, one for every feature that earned its own, the shared one if there is one, and the ending. The features decide how many that is. For each: camera position, color world, its one line of copy (8 words at most while it moves, or none), and the transform that turns it into the next |
 | **Instruments** | One main live readout or control taken from the subject, and at most two small ones. Never more than two on screen at once |
 | **Pictures** | Every real screenshot, recording and still there is, and the section it goes to. See Pictures in [site.md](site.md), and [pictures.md](pictures.md) for taking the missing ones |
 | **Moments** | On a 3d or scroll page first the one line on its own way of moving ("One object, one story" in [scene.md](scene.md)). Then the big movements of the page, as many as the Motion dial says, from [motion.md](motion.md): what moves, what it turns into, what the scroll does to it |
@@ -241,7 +242,7 @@ Before building a control, hero effect, chart or view change by hand, write the 
 
 Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway through every transition, with every pop-up open, and at 390 px wide. For each one answer:
 
-1. Look at the hero for five seconds. Do you know what this is, what you would do with it, and the main promise? If a stranger would name a single feature as the point of the page, the hero is wrong. Then cover the text of the whole page: can you still tell what the product does? Then name what people would describe to a friend. **If there is nothing, or if it happens to something other than the product, the page has no signature: go back to step 2, do not polish.** Last, the swap test from scene.md.
+1. Look at the hero for five seconds. Do you know what this is, what you would do with it, and the main promise? If a stranger would name a single feature as the point of the page, the hero is wrong. Then cover the text of the whole page: can you still tell what the product does? Then scroll through once at normal speed and write down the features you can name, and compare them with **Features** in the sheet: a main one that is missing gets its scene. Then name what people would describe to a friend. **If there is nothing, or if it happens to something other than the product, the page has no signature: go back to step 2, do not polish.** Last, the swap test from scene.md.
 2. In every **scene** ask two things. Is it finished, with depth on the solid way and with a clear composition on the flat one, or is it one object on an empty ground? And is one thing seen first, or does it feel full? Between the ends more may happen; the first and last screen pass "Calm at both ends" in opening.md. Where 3D is used, name what it shows that a picture could not. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
 3. Zoom into any 300 px square of the thread. On the solid way: is there texture, an edge, a mark? Smooth plastic is unfinished. On the flat way: are lines, curves, spacing and color exact?
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
