@@ -60,20 +60,34 @@ Restart Claude Code afterwards. The checks need a browser tool, such as the
 | Direction | Draws one of six options for each of six choices: signature, opening, story, ground, type and interface. Builds of the same product get different draws. |
 | Scene and motion | One idea taken from the product runs through the page and answers a click, and every big movement shows something the text claims. |
 | Small motions | Nothing snaps: the page coasts after you let go of the wheel, links travel, folds open, buttons turn into their answer. |
-| Pictures | Uses your real screenshots and recordings, and names the ones that are missing or too soft. |
+| Pictures | Uses your real screenshots and recordings, captures missing ones where it can, and names the ones that are too soft. |
 | Apps | Dashboards and tools follow their own, calmer rules. |
 | Checks | Scripts look for overlaps, weak contrast, uneven padding, missing hover, snapping and slow frames. |
 
 > [!TIP]
 > Give it sharp pictures. A window shown across a 1440 px page needs a 2880 px
-> screenshot, and a recording should be at least 1920 px wide.
+> screenshot, and so does a recording that fills the width.
 
 ## Usage
 
 Ask for what you want, and Claude picks the skill up by itself:
 
 ```
-make a landing page for the product in this repo
+build me a website for the product in this repo
+```
+
+One line is enough. Claude finds the facts, links and pictures itself, and makes
+the page work on phones, tablets and wide screens without being told. Add a word
+to choose the kind of page; without one, Claude picks what suits the product:
+
+| Word | You get |
+|------|---------|
+| `3d` | One live 3D world that follows the product from start to end. |
+| `scroll` | A page whose product moves through its sections as you scroll. |
+| `static` | A calm page that lives from type, pictures and layout. |
+
+```
+build me a 3d landing page for the product in this repo
 ```
 
 Or call it directly. Add `audit` to review an existing design instead of
@@ -97,12 +111,14 @@ Everything the skill reads is in `skills/premium-feel/`.
 |------|---------|
 | `SKILL.md` | The procedure Claude follows. |
 | `opening.md` | How a page opens, and what its hero does. |
+| `pictures.md` | Where pictures come from, how sharp they are, and what must not be in them. |
 | `site.md`, `scene.md`, `motion.md` | Sites, 3D scenes and movement. |
 | `interface.md`, `details.md`, `app.md` | Controls, type, color, speed and app screens. |
 | `app-use.md` | Apps only: response, live content, lost work, typing, and how to check a native app. |
 | `audit.md` | How to review an existing design. |
 | `controls.css`, `controls.js`, `glass.js` | Code to start from: buttons, nav, small motions, 3D glass. |
 | `draw.mjs` | Draws the six directions. |
+| `serve.mjs`, `browse.mjs`, `window.ps1` | Serve a page, open it in Chrome, Firefox or WebKit, and take sharp captures of websites and Windows apps. |
 | `check.js`, `audit.js`, `feel.js`, `open.js`, `speed.js` | The browser checks. |
 
 ## Development

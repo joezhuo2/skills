@@ -1,7 +1,7 @@
 ---
 name: premium-feel
-description: Use when designing, building or improving any user interface that should feel premium, expensive, polished or memorable, in any framework or platform. Covers landing pages, marketing sites, portfolios, scroll stories, web, desktop and mobile apps, dashboards, forms, checkout, onboarding, settings, chat, game menus, widgets and component libraries. Also when something looks simple, flat, generic, cluttered, empty or AI-made, and for spacing, type, color, buttons, navigation, motion, hover effects, transitions or liquid glass. Add the word audit to review instead of build: use it when asked to review, critique or find what is off in an existing design.
-argument-hint: "[audit] [what to build, improve or review]"
+description: Use when designing, building or improving any user interface that should feel premium, expensive, polished or memorable, in any framework or platform. Covers landing pages, marketing sites, portfolios, scroll stories, web, desktop and mobile apps, dashboards, forms, checkout, onboarding, settings, chat, game menus, widgets and component libraries. A one-line request is enough, such as "build me a website for <product>" or "build me a 3d landing page for <product>". Also when something looks simple, flat, generic, cluttered, empty or AI-made, and for spacing, type, color, buttons, navigation, motion, hover effects, transitions or liquid glass. Add 3d, scroll or static to choose the kind of page. Add the word audit to review instead of build: use it when asked to review, critique or find what is off in an existing design.
+argument-hint: "[audit | 3d | scroll | static] [what to build, improve or review]"
 ---
 
 # Premium feel
@@ -26,11 +26,39 @@ A correct, tidy, expected result is a failure of this skill. In every project, f
 
 **The word "audit"** in the request, or review, critique, "what is off": build nothing, follow [audit.md](audit.md) and stop there.
 
+## A one-line request is enough
+
+"Build me a website for X" gets the same page as a long brief. The request says what they want; everything else you find or decide yourself.
+
+1. **Find the product:** the open project, a folder, link or file that was named, its website and store page, the running app. For a known product, search the web and use its maker's own pages. Search with the product's name only, never with details about the user.
+2. **Write the brief** in six lines and go on without waiting for an answer: what it is, who comes to the page and what they should do there, the true facts that matter with their source, the links, the pictures there are and those still to take, and the kind of page.
+3. **Ask only** if you cannot tell which product is meant. If it does not exist yet, or nothing can be found, design from what the request says, make the pictures yourself, and list in the report what the user has to fill in.
+
+**The kind of page** (pages only, not apps). The words in the request choose it; without one, you choose what suits the product and say why in the report.
+
+| | Take it when | What it means here |
+|---|---|---|
+| **3d** | The product is a thing worth turning, opening or taking apart, or its idea can be a place people travel through | One live world fills the window from start to end, and there is no page around it. Solid signature: the product or its main part in real geometry, followed from its own opening to the ending as one story ("One object, one story" in [scene.md](scene.md)). Motion 3. All steps below |
+| **scroll** | Something happens in an order: a process, a story, a before and after | A page with sections and text, and a product that moves through them with the scroll: photos, video, type, drawing, or one 3D object where the product is a thing. Signature flat or solid, followed as one story in the same way, Motion 2 or 3, two or three pinned moments from motion.md, also on a site. Step 6 only with a live 3D object |
+| **static** | Photos, words, a range of things or trust do the work, or people come to look something up | The page stands still and is excellent at rest: composition, type, pictures, space. Motion 0 or 1, no pinned scenes, skip steps 3 and 6. The signature is one picture, word or part that answers the hand. Openings, small motions and hover effects stay |
+
+The kind, named or chosen, beats the draw, the dials and "Be inventive" where they disagree. If the request wants one 3D object on an otherwise calm page, it means exactly that.
+
+**Always true,** without being asked, unless the user says otherwise:
+
+- **Facts are real.** Everything the page claims comes from the product's own material. No invented customers, quotes, reviews, press, awards, prices, numbers, dates or health claims, and no promise of profit. A gap stays out of the page and goes into the report. For a product without pictures, the shape you build is your design: say so in the report, and let no text on the page describe it as fact.
+- **Pictures and videos are real, sharp and hold nothing private.** Follow [pictures.md](pictures.md) for every page that shows a product.
+- **It works on every device:** phone, tablet, laptop and wide screen, upright and sideways, with touch, mouse and keyboard, with reduced motion, on a weak graphics card, and in Chrome, Safari and Firefox. Nothing important depends on hover or on WebGL.
+- **Links go to the right place.** Find the real download, shop, source or sign-up address and open each one. If there is none, the main button leads to the place on the page that helps most, and the report names the address to fill in and the line it belongs in. No button leads nowhere.
+- **It fits where it lands.** In a project, its framework and folders. In an empty folder, one `index.html` with its files beside it that also opens with a double click: scripts stand inside the page, libraries come from a CDN with an import map, because browsers refuse local module files from a folder. Title, description, icon and a preview picture for shared links are part of it.
+- **The user's computer stays as it was.** Test files stay outside the page folder, you stop only what you started, and nothing is published, pushed or deployed unless asked.
+- **You have looked at it.** Steps 7 and 8 are done before you say it is finished.
+
 ## 0. What does premium mean for this product?
 
-It means something else in every product. Work it out before choosing anything, without asking the user:
+It means something else in every product. Work it out before choosing anything, without asking the user (the one exception is above):
 
-1. **Read what exists**, in this order: the design doc and decisions, project instructions, README, theme or token file, a screenshot of the running app. A new project has only the brief: use that.
+1. **Read what exists**, in this order: the design doc and decisions, project instructions, README, theme or token file, a screenshot of the running app. A new project has only the brief you wrote: use that.
 2. **Write one sentence:** "Premium here means ___, because people come to ___ and would be annoyed by ___."
 3. **Set five dials** from evidence, and name the evidence for each:
 
@@ -83,13 +111,13 @@ Your first idea for a brief is the same one every time, and so is your second. T
 | | Signature comes from | Opening picture | How it is told | Ground | Display type | Interface character |
 |---|---|---|---|---|---|---|
 | 1 | The product's own gesture: how it opens, moves, answers | The picture fills the window, the headline sits in its quiet part | One session from start to end | The product's own ground | Tight, heavy sans | Machined: small radius, bright top edge |
-| 2 | The shape of the logo | The headline is the picture: full width, the product seen through or between the letters | From the whole down to the smallest part | The opposite of the product's usual look: light for a dark one, dark for a light one | Large, regular weight, neutral | Soft: larger radius, wide shadow |
+| 2 | The shape of the logo | The headline is the picture: full width, the product seen through or between the letters | From the whole down to the smallest part | The opposite of the product's usual look: light for a dark one, dark for a light one. With no known look, the opposite of what its kind usually gets | Large, regular weight, neutral | Soft: larger radius, wide shadow |
 | 3 | Its smallest part (a line, a row, a tick), many times | Headline along the top edge, the product rises from the bottom, cut off | The old way, then this one | The accent's own family, deep or pale, as a full field | Wide | Flat: ink outlines, no gradients |
 | 4 | The thing it removes or replaces, shown on the product itself | One detail so close it is almost abstract; the scroll pulls back | The claim, then proof after proof, strongest first | Dark at one end of the page, light at the other | Condensed and tall | Thin bright edges on dark bodies, without a glow around them, or crisp shadow lines on light |
-| 5 | A true number (size, time, count) made visible in a form that only this product would give it | The object in the true middle, short texts at the edges of the window | One item followed through the whole product | A material that belongs to the product's own look | Serif or slab | Cut or notched corners taken from the product |
-| 6 | What the user's hand does: a key, a drag, a command | A band of pictures runs off both sides, the headline stands in a gap | The reader operates each part in turn | Two grounds meeting at an edge that moves with the scroll | Two very different weights of one family | No boxes: type, space and lines; only the main button is solid |
+| 5 | A true number (size, time, count) made visible in a form that only this product would give it | The object in the true middle, its few texts together at one edge of the window | One item followed through the whole product | A material that belongs to the product's own look | Serif or slab | Cut or notched corners taken from the product |
+| 6 | What the user's hand does: a key, a drag, a command | A band of pictures runs off both sides, the headline stands in a gap | The reader operates each part in turn | Two grounds meeting at an edge that moves with the scroll | Two very different weights of one family, neither under 400 | No boxes: type, space and lines; only the main button is solid |
 
-3. Every other rule still holds, and so does the identity: logo, accent and what the product has written down about its **website or brand**. Decisions about the inside of the app (its fonts, its theme, its layout) do not decide the page: the app's typeface stays in the app and its pictures, and the effect the app is known for may appear on the page beside the drawn signature. If a cell breaks a written decision, draw that column again (`draw.mjs <product name> <column>`) and say so. A cell that is difficult or not what you pictured is kept.
+3. Every other rule still holds, and so does the identity: logo, accent and what the product has written down about its **website or brand**. Decisions about the inside of the app (its fonts, its theme, its layout) do not decide the page: the app's typeface stays in the app and its pictures unless it is also the one of the logo or the website, and the effect the app is known for may appear on the page beside the drawn signature. If a cell breaks a written decision, draw that column again (`draw.mjs <product name> <column>`) and say so. A cell that is difficult or not what you pictured is kept.
 4. Do not open other versions of the same page that lie nearby, and do not repeat one you remember.
 
 ## Which kind is it?
@@ -118,6 +146,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 
 | Slot | Answer |
 |---|---|
+| **Kind** | 3d, scroll or static, and why. For static, **Moments** may be empty and **Thread** is the part that returns |
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
 | **Showcase** | In 8 words, what the product is and what people do with it. What the hero shows of it. Then per section: the one thing it does there, what shows it (the product, a part, its content, its result, a drawing, a real screen), and the effect that happens **to that** and explains it |
 | **Thread** | The one thing that is on screen from first pixel to footer, the product, a part of it or something made from it, and what it becomes in each scene |
@@ -130,7 +159,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Signature** | One effect people would describe to a friend, that only fits this subject. Of the three from "Be inventive", choose the one where **the product's own material says or does what the headline claims**, and if several do, the one that says most about this product: a knife brand's headline that is cut in two by the blade, a sleep app whose page gets dark at the hour the reader sets, a delivery map whose route draws the price curve |
 | **Scenes** | 4 to 7, more if the product has more that is worth seeing. For each: camera position, color world, its one line of copy (8 words at most while it moves, or none), and the transform that turns it into the next |
 | **Instruments** | One main live readout or control taken from the subject, and at most two small ones. Never more than two on screen at once |
-| **Pictures** | Every real screenshot, recording and still there is, and the section it goes to. See Pictures in [site.md](site.md) |
+| **Pictures** | Every real screenshot, recording and still there is, and the section it goes to. See Pictures in [site.md](site.md), and [pictures.md](pictures.md) for taking the missing ones |
 | **Moments** | The big movements of the page, as many as the Motion dial says, from [motion.md](motion.md): what moves, what it turns into, what the scroll does to it |
 | **Small motions** | One line for every link to a place, fold, button, slider, tab and pop-up on the page: what it does between before and after. From the table in [motion.md](motion.md) |
 | **Materials** | Body, mark, fill and action for the interface, from [interface.md](interface.md) |
@@ -141,7 +170,7 @@ If a line would also fit a different product, rewrite it. If the product comes w
 
 **Long jobs.** New captures, demo data and research can use up the memory that the page itself needs.
 
-- Fill in the sheet first, then list the pictures it needs, eight at most, and take only those. Give the capturing to a subagent if there is one.
+- Fill in the sheet first, then list and take the pictures as [pictures.md](pictures.md) says. Give the capturing to a subagent if there is one.
 - Take the pictures the signature is made of first, then build the signature, then the ending, then take the rest and build the sections between.
 - Save the filled-in sheet in a file outside the project. If the conversation was summarized, read that file, steps 2, 7 and 8 here and scene.md again before the next change.
 
@@ -203,7 +232,7 @@ Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway throug
 3. Zoom into any 300 px square of the thread. On the solid way: is there texture, an edge, a mark? Smooth plastic is unfinished. On the flat way: are lines, curves, spacing and color exact?
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
 5. Move the pointer slowly and fast over everything that reacts to it, and look at 2x zoom while it is held there. Does it stay as smooth as at rest?
-6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other? Then put the stills of all scenes side by side: is it one thing in one world from several sides ("One world to the end" in scene.md), and does the last one look as good as the first?
+6. Halfway through a transition, is it a picture worth keeping, or two blocks passing each other? Then put the stills of all scenes side by side: is it one thing in one world from several sides ("One world to the end" in scene.md), and does the last one look as good as the first? On a 3d or scroll page: is the main object in every still, and does every section move in a way of its own?
 7. Is any area bigger than a third of the screen a plain gradient? Give it ground, depth or air. Calm is not empty: something stands on the calm ground and touches it with a shadow, a reflection or an edge. A plain black or white one is fine then. In a sparse hero, empty space may stay if the picture or word beside it is large and the space is clearly placed.
 8. Blur the screenshot until no word can be read. Is there one clear shape to look at first, and empty space around it?
 9. On a page, list every text smaller than the headlines that is not on a control, and read the list as a whole ("Few words on a page" in details.md). One in a moving moment is unfinished. Then read each headline alone: does it make sense, and would anyone miss it? In every step of a moment, cover the line: does the visual still show the claim?
@@ -214,24 +243,27 @@ Fix and look again. The first pass usually says too little with its pictures and
 
 ## 8. Check it yourself before reporting
 
-The user should never be the one to find overlapping text or a stuttering page. The scripts run with a Playwright tool that accepts a file (`browser_run_code_unsafe` with `filename`), on the page that is already open. Without one, use the browser tool you have: run the `install` function from check.js in the page and call `__probe('')` at each size and scroll position. For contrast, call `__texts()` and `__hide(true)`, take a screenshot, call `__hide(false)`, then `await __contrast(<the PNG as base64>)`; if the tool cannot pass the picture back, calculate the ratios from the colors and say so.
+The user should never be the one to find overlapping text or a stuttering page. The scripts run with [browse.mjs](browse.mjs) from any folder ([pictures.md](pictures.md) shows how), or with a Playwright tool that accepts a file (`browser_run_code_unsafe` with `filename`), on the page that is already open. Without one, use the browser tool you have: run the `install` function from check.js in the page and call `__probe('')` at each size and scroll position. For contrast, call `__texts()` and `__hide(true)`, take a screenshot, call `__hide(false)`, then `await __contrast(<the PNG as base64>)`; if the tool cannot pass the picture back, calculate the ratios from the colors and say so.
 
 1. **[audit.js](audit.js)** hovers and focuses every kind of control, row and card, and lists text that touches the edge of its fill, uneven padding, reactions that move the layout, things without a reaction, and labels off center. Run it on every view; everything it lists is fixed or explained.
 2. **[feel.js](feel.js)** clicks every kind of link, fold, slider, button and pop-up and lists what changes in a single step: a page that stops dead with the wheel, links that teleport, folds that snap, pictures that jump to the slider, buttons that show nothing after the click. It takes about 40 seconds. It cannot see inside a canvas: try those by hand and take 5 screenshots, 60 ms apart.
-3. **[check.js](check.js)** scrolls through the page at nine window sizes, resizing without a reload, and lists overlapping text, text on controls, cut-off text, sideways scrolling and weak contrast. Copy it next to the page and fill `STATES` with the clicks that open **every** view, tab, menu and pop-up, for example `[], ['text=History'], ['text=Settings', 'text=Delete']`.
+3. **[check.js](check.js)** scrolls through the page at ten window sizes, resizing without a reload, and lists overlapping text, text on controls, cut-off text, sideways scrolling and weak contrast. Copy it to your test folder and fill `STATES` with the clicks that open **every** view, tab, menu and pop-up, for example `[], ['text=History'], ['text=Settings', 'text=Delete']`.
 4. **[open.js](open.js)** loads the page four times and lists a white flash, a flat empty stretch, a hard cut, a late headline, and an opening that is too long, cannot be skipped, or plays in full again. It takes about 25 seconds, needs Chromium, and saves `opening-sheet.png`, nine frames from 0.1 to 3 s: look at it. For an app, run it too: it should be at rest at once.
 5. **[empty.js](empty.js)** scrolls through a page in steps of half a window and lists every window with nothing to look at. Wherever it lists one, the next thing arrives too late: shorten the way or let the two overlap ("No empty window" in motion.md). It takes under a minute.
 6. **Open the page both ways:** from a server and by double-clicking the file. From a folder, browsers refuse pictures as textures and as canvas content, and the object shows up black. Put pictures that go into WebGL or a canvas into the page as data URLs, and if a texture does not load, show the plain picture instead. Look at every textured object in both.
 7. Fix the causes, then run all of it again. Repeat until every remaining row is one you have looked at in a screenshot and can explain. Mark a deliberate overlap with `data-overlap-ok`.
 8. The scripts cannot see objects or words inside the 3D scene. Take screenshots at 1440x900, 1280x640, 768x1024 and 390x844 at five scroll positions each, and look for text crossing busy objects or other words.
-9. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
+9. **Other browsers and a phone:** with [browse.mjs](browse.mjs) take screenshots in `webkit` (close to Safari) and `firefox` at 1440x900 and 390x844, at the top, in the middle and at the end, and read the errors it prints. Sizes under 500 px run with touch there: tap the menu, the main button and the signature. Load it once more with `page.emulateMedia({ reducedMotion: 'reduce' })` and a reload: everything is there and readable. If a browser is missing, run the command it prints; if that is not possible, say what was not checked.
+10. Open every link on the page once, and compare every number and name on it with its source.
+11. **[speed.js](speed.js)** measures frame times at rest and while scrolling on a high-resolution screen. Other programs and other browser pages disturb it, so close them, run it twice and keep the better result. It measures the graphics card the browser happens to use; a laptop may use its weaker one, so aim well under the budget. Over budget: work down the Speed list in details.md and measure again. The scroll must feel the same or smoother afterwards, never cheaper.
 
-Delete the copies and test screenshots afterwards. The final message names the six numbers drawn and contains this table, filled in from the last run:
+Delete the copies and test screenshots afterwards. The final message names the kind of page and the six numbers drawn, lists the facts, links and pictures the user still has to supply, and contains this table, filled in from the last run:
 
 | Check | Result |
 |---|---|
 | Window sizes and scroll positions checked | |
 | Views and pop-ups checked | |
+| Other browsers, touch, reduced motion: checked, not checked | |
 | Problems found, fixed, left (and why) | |
 | Hover, focus and padding check (audit.js): found, fixed, left | |
 | Small motions (feel.js): found, fixed, left | |
