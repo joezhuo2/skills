@@ -18,22 +18,27 @@
 > releases, apply for jobs and write LinkedIn posts. Install only the ones you
 > want.
 
-## Skills
+## Skills I'm using
 
 Each name links to that skill's own README, with its features, commands and
-settings.
+settings. There are other skills that I use, but are built in into my app [nova](https://github.com/joezhuo2/nova)
+
+| Skill | What it does | npm |
+| --- | --- | --- |
+| [ship-release](ship-release/README.md) | Ships a release the same way every time | [`ship-release-skill`](https://www.npmjs.com/package/ship-release-skill) |
+| [auto-context](auto-context/README.md) | Keeps tool output out of the context window | [`@crystalflux/auto-context`](https://www.npmjs.com/package/@crystalflux/auto-context) |
+| [ai-job-application](ai-job-application/README.md) | Finds postings, scores your fit and tailors your resume | [`ai-job-application`](https://www.npmjs.com/package/ai-job-application) |
+| [premium-feel](premium-feel/README.md) | Designs pages and apps that feel premium | [`premium-feel`](https://www.npmjs.com/package/premium-feel) |
+| [linkedin-post-writer](linkedin-post-writer/README.md) | Drafts and reviews LinkedIn posts | Not on npm |
+
+## Other cool skills
 
 | Skill | What it does | npm |
 | --- | --- | --- |
 | [stop-yap](stop-yap/README.md) | Stops Claude from over-explaining | [`stop-yap`](https://www.npmjs.com/package/stop-yap) |
 | [interrogate](interrogate/README.md) | Makes Claude ask before it builds | [`interrogate-skill`](https://www.npmjs.com/package/interrogate-skill) |
 | [delegate-skills](delegate-skills/README.md) | Hands tasks to Codex, Kiro, Gemini, Qwen Code, Copilot or Claude subagents | [`delegate-skills`](https://www.npmjs.com/package/delegate-skills) |
-| [ship-release](ship-release/README.md) | Ships a release the same way every time | [`ship-release-skill`](https://www.npmjs.com/package/ship-release-skill) |
 | [visual-pass](visual-pass/README.md) | Makes Claude check the UI it just changed | [`visual-pass`](https://www.npmjs.com/package/visual-pass) |
-| [auto-context](auto-context/README.md) | Keeps tool output out of the context window | [`@crystalflux/auto-context`](https://www.npmjs.com/package/@crystalflux/auto-context) |
-| [ai-job-application](ai-job-application/README.md) | Finds postings, scores your fit and tailors your resume | [`ai-job-application`](https://www.npmjs.com/package/ai-job-application) |
-| [premium-feel](premium-feel/README.md) | Designs pages and apps that feel premium | [`premium-feel`](https://www.npmjs.com/package/premium-feel) |
-| [linkedin-post-writer](linkedin-post-writer/README.md) | Drafts and reviews LinkedIn posts | Not on npm |
 
 > [!NOTE]
 > delegate-skills runs its external workers on Windows only.
