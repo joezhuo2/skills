@@ -163,6 +163,26 @@ The big moments make people look, the small motions make them believe it. **What
 
 During a transform, text leaves first (about 200 ms), the scene moves, then new text arrives. Raise `glass.lens.z` with camera speed.
 
+## The logo at play
+
+For the page that drew it as its signature, and an idea for one big change of scene on any other, where it suits. The logo is not shown, it is **taken apart and used**: each of its shapes becomes a window, a tile or a hinge, and the product comes in through it.
+
+1. **Take it apart.** Write down the simple shapes in it: a petal, a hexagon, a bar, a ring, the gap between two letters. If the mark is only a word, take one letter or the space inside it. With no logo, take the simplest shape the product itself has.
+2. **Let the product in.** From the first screen on, the shapes hold pieces of its real screen, photo or material, all cut from one picture, so that they belong together before they join.
+3. **Give each change of scene another move with the same shape.** Choose the ones that say something here:
+   - The shapes grow and lose their curves until together they are the whole product, sharp and usable.
+   - One shape grows past the edges of the window and is the ground of the next scene.
+   - It multiplies into a field of tiles that turn over one after the other, and the picture behind is the other state: dark to light, before to after.
+   - The tiles count or compare something true, then fall away until the right number is left.
+   - It travels over the product as a lens and enlarges what the text is about.
+   - Each tile is a feature and opens to show it.
+4. **Close the circle.** At the end the product folds back into the shapes, beside the main button.
+
+- **The product takes over early.** By the second scene people look at the product, and the shape is only how it moves. A scene in which the logo is alone and shows nothing is decoration and goes.
+- **At most three or four of these moves on one page,** each once. The sections between use the shape small or not at all.
+- **The mark stays right.** At rest it has its true proportions and colors. In between it may bend, split and multiply.
+- **Clean in the middle.** Draw the shapes as paths with the same number of points, so that the corners run straight to their places; use `clip-path` or a canvas path over one large picture, not one picture per shape. Parts start 40 to 80 ms apart. At 30, 50 and 70% it is still a shape, with crisp edges.
+
 ## Text
 
 - Headlines rise out of a line mask, by letter or word: `overflow: clip` on the line, `translateY(110%)` to 0. Keep the full text for screen readers and hide the split copies with `aria-hidden`.
