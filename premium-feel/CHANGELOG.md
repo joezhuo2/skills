@@ -4,6 +4,15 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.2] - 2026-12-25
+
+### Changed
+
+- Bold pages stay beautiful, not only unusual: the product is the largest and clearest thing in most scenes, with room around it, and the big idea rests between its moments.
+- Headlines keep the natural shape of their letters. A headline that is itself the picture belongs in the hero only.
+- Outlines are decided page by page instead of a set style, so they are no longer hard black lines by default.
+- The audit also asks whether a page is beautiful or only odd.
+
 ## [0.2.1] - 2026-12-25
 
 ### Added
