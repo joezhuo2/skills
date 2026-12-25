@@ -149,22 +149,31 @@ They save time on behaviour (keyboard, focus, gestures, springs) and on shaders,
 - An effect from here is never the signature. It carries one that comes from the subject.
 - Pick by what the part does for this product. Leave the dithered, glitching, spotlight and gradient-text parts alone: they are on every generated page.
 
+**Which library first.** Rated by hand for the quality of the animations and parts. If two have what you need, take it from the higher group. A lower group has weaker parts mixed in or repeats what a higher one does better, so look at each part there before you take it.
+
+1. React Bits, Transitions.dev
+2. Libraries.dev, Paper Shaders, Liquid Glass Design, Bencho, beUI
+3. Componentry, 21st, Aceternity UI, Animata, Magic UI, Evil Charts
+4. Motion Primitives, BoardUI, affectUI
+
 | Need | Library |
 |---|---|
 | Hero ground or picture effect: water over a photo, light rays, fluted glass, paper, lens | Paper Shaders, shaders.paper.design (Apache 2.0; React, or its GLSL in **any stack**) |
-| Hero picture the pointer changes | Space UI, spaceui.one (MIT): Fluid Distortion Image, Liquid Mask Crossfade |
 | Hero headline: masked, unfolding, blurred in, pushed by the pointer | React Bits, reactbits.dev (MIT with Commons Clause): Masked Heading, Fold Text. Componentry, componentry.dev (MIT): Kinetic Text Reveal, Text Repel |
 | A scene the pointer stirs: fluid, ink, swirls, a splash on click | React Bits: Splash Cursor (`contained`, `theme="light"` on light pages, own `colors` with `rainbow` off, low `intensity`) |
 | One big moment: type made of particles, image ripples, 3D stacks | Componentry |
 | One view carried into another | Libraries.dev, libraries.dev (MIT): Distortion Waves |
 | Menus, cards, tabs, digits and pages that open, resize and swap | Transitions.dev, transitions.dev (own license, CSS for **any stack**) |
-| Glass controls | Liquid Glass UI, liquidglass.onemorethink.dev (MIT). For **any stack**: github.com/archisvaze/liquid-glass (MIT), an SVG filter that bends real HTML in Chromium only, and a WebGL version for all browsers |
-| Switches, sliders and controls that change shape | Space UI, or Bencho, bencho.dev (MIT) |
-| Dashboards, settings, sign-in, loading states | Arc UI, uiarc.dev (free part is MIT; Pro items are paid), or BoardUI, boardui.com (MIT) |
+| Glass: how good ones look | Liquid Glass Design, liquidglassdesign.com/ui, a gallery of other designers' work: study it, copy nothing |
+| Glass controls | For **any stack**: github.com/archisvaze/liquid-glass (MIT), an SVG filter that bends real HTML in Chromium only, and a WebGL version for all browsers |
+| Switches, sliders and controls that change shape | Bencho, bencho.dev (MIT) |
+| Dashboards, settings, sign-in, loading states | BoardUI, boardui.com (MIT) |
 | Charts | Evil Charts, evilcharts.com (MIT) |
 | Chat, agent steps, streamed answers | affectUI, affectui.com (MIT) |
-| Animated parts for general use | beUI, beui.dev (MIT; Pro items are paid) |
+| Animated parts for general use | beUI, beui.dev (MIT; Pro items are paid), then Animata, animata.design, Magic UI, magicui.design, and Motion Primitives, motion-primitives.com (all MIT) |
+| Backgrounds, cards and scroll sections no higher group has | Aceternity UI, ui.aceternity.com (own license; Pro items are paid) |
+| A part you cannot find elsewhere | 21st, 21st.dev, a marketplace of parts by many authors: check the license of each one |
 
-**Two licenses with limits.** React Bits and Transitions.dev are free inside a product or website, also a paid one, but their parts may not be sold or passed on as a library. Transitions.dev also wants a paid plan before its parts go into a template or UI kit you give away or sell. For a component library or template, use the MIT rows.
+**Licenses with limits.** React Bits, Transitions.dev and Aceternity UI are free inside a product or website, also a paid one, but their parts may not be sold or passed on as a library. 21st forbids collecting its marketplace automatically: open single parts, do not scrape it. Transitions.dev also wants a paid plan before its parts go into a template or UI kit you give away or sell. For a component library or template, use the MIT rows.
 
 Check the license before copying from any other library. Some have no license at all, and some lock most components behind a payment.
