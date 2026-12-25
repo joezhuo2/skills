@@ -4,6 +4,35 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.0] - 2026-12-25
+
+### Added
+
+- One-line requests are enough: "build me a website for <product>". The skill finds out what the product is, what it promises and where its pictures come from.
+- Three kinds of page to ask for: `3d`, `scroll` and `static`. Without one, the skill picks the kind that fits.
+- Every page leads with the product's main promise. The skill asks you when that, or another key point, is unclear.
+- One object carries the page as one story, and every page gets its own way of moving instead of the same scroll and cursor effects.
+- Rules for pictures (`pictures.md`): sharp on large and high-density screens, real captures of the product, and nothing private in them.
+- `serve.mjs` serves a page on your computer, `browse.mjs` opens it in Chrome, Firefox or WebKit and takes pictures, and `window.ps1` captures Windows apps.
+- Rules for apps (`app-use.md`): response, live content, lost work and typing.
+- `empty.js` finds windows with nothing in them while you scroll.
+- `check.js` covers ten window sizes, up to 2560x1440.
+- Demo sites, in their own repository: [premium-feel-demos](https://github.com/joezhuo2/premium-feel-demos).
+
+### Changed
+
+- 3D is a choice, not a quota. A page can mix 3D and flat sections, and flat pages are as welcome.
+- The product itself is the main actor: effects happen to its own screens and parts.
+- Middle sections and endings stay alive, and effects have to earn their place.
+- Buttons, features and numbers each find their own form instead of a plain list.
+- Pages carry less small text, and sounds are loud enough to hear.
+- The design libraries are ranked, and three weak ones are gone.
+
+### Fixed
+
+- Clicking an object no longer scrolls the page.
+- The audit no longer asks for effects on pages that need none.
+
 ## [0.1.2] - 2026-12-22
 
 ### Added

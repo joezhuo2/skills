@@ -122,6 +122,10 @@ Everything the skill reads is in `skills/premium-feel/`.
 | `serve.mjs`, `browse.mjs`, `window.ps1` | Serve a page, open it in Chrome, Firefox or WebKit, and take sharp captures of websites and Windows apps. |
 | `check.js`, `audit.js`, `feel.js`, `open.js`, `speed.js` | The browser checks. |
 
+## Demo sites
+
+The pages built while making the skill are in [premium-feel-demos](https://github.com/joezhuo2/premium-feel-demos).
+
 ## Development
 
 ```bash
