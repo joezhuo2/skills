@@ -113,7 +113,7 @@ A title of a list entry is the text size in weight 600, not a size of its own.
 
 - One corner family: square, about 6 px, or fully round. Inner radius = outer radius minus padding. One cut or notched corner taken from the product can be the family.
 - Borders: 1 px, ink at 8 to 14%. On dark, the top edge a little brighter.
-- **Lines are soft, also the drawn ones.** An outline around a shape, a panel or a picture in a canvas, an SVG or a 3D scene is about 1 px, in a darker tone of its ground or ink at 15 to 25%, and a pale tone at 20 to 30% on dark. Near-black at full strength looks hard and cuts the page into boxes. A dark picture on a pale ground needs no line: its own edge is enough. Full ink is for text, icons, buttons and focus rings.
+- **Outlines are your decision, page by page.** Shapes, panels and pictures may have none, a faint one or a strong one, in any color that suits the page. Decide by looking at it on every ground the page uses. Near-black at full strength around everything often looks hard, so use it only when that is the look you want.
 - Shadows fall away from the scene's light. In-page things have none; floating things have two layers, one tight and one wide.
 - Prefer space, then a hairline, then a panel. Not everything belongs in a card.
 - Images share one crop and one color treatment.
