@@ -54,6 +54,8 @@ For every landing page, site, portfolio, campaign and story, whatever it is abou
 - Text: line height 1.45 to 1.5, 45 to 65 characters wide. Labels: +.02em, or +.08em in capitals.
 - One family, two at most: one for display, one for everything else. A mono only for code, keys and file names.
 
+**Letters keep their shape.** No headline is stretched, squeezed or changes its width to fill a box, also not with a variable font, and one page has one width of display type. A width that moves is an effect for one word in one place. Text runs upright and level; only a small label may stand on its side, and never something people have to read. In a scene that shows the product, its headline is smaller than the product.
+
 **Choosing the typeface.** A typeface chosen for the brand (logo, existing site) wins. After that comes the display type drawn in SKILL.md, then the table. The font an app merely uses for its menus does not count: keep it for small text or leave it out. Otherwise choose by how the letters look at the size they will be used, never by a story: "Ubuntu Sans because it is for developers" gives a page that looks like a settings window.
 
 | Tone | Start with | Settings that work at 60 px and up |
