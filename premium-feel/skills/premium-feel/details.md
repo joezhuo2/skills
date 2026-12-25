@@ -207,6 +207,6 @@ If WebGL fails, a still version made in CSS or SVG takes its place.
 
 - `<title>`: the name and what it is, under 60 characters. Never the framework's default.
 - `<meta name="description">`: one true sentence a person would say, under 155 characters.
-- `og:title`, `og:description` and `og:image` with a full address, 1200x630, made from the hero with the name readable at 300 px wide. `twitter:card` is `summary_large_image`.
+- `og:title`, `og:description` and `og:image` with a full address, 1200x630 (a relative one until the page has an address, named in the report), made from the hero with the name readable at 300 px wide. `twitter:card` is `summary_large_image`.
 
-Then: text selection color, scrollbar, favicon drawn from the thread, `theme-color`, focus order, a 404 that uses the scene. Sound only behind a visible switch, off by default.
+Then: text selection color, scrollbar, favicon drawn from the thread, `theme-color`, focus order, a 404 that uses the scene. Sound only behind a visible switch, off by default. On a 3d page or a story, consider it: short sounds of what the object really does (a lid, a pour, a click), started by the action, quiet, a little different each time, and one soft room tone at most. Nothing is lost without it.

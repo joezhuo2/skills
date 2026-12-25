@@ -25,6 +25,18 @@ People remember a place they were in, not a row of clever sections. The stronges
 - **One change of world is possible** when it is the point: from the old way to the new one, from the outside to the inside. The page shows how one becomes the other.
 - **Test:** put stills of all sections side by side without their words. Do they come from one film? Then name the weakest one: would you show it as the first screen? If not, work on it, merge it with its neighbour or take it out.
 
+## One object, one story
+
+The pages people love follow the main object from the first frame to the last, and it shows them the product on the way. This is how a **3d** page is built, as one live world without a page around it. A **scroll** page does the same inside a page with sections and text, with photos, a film, a drawing or one 3D object. On a **static** page the object returns in its sections without the travel.
+
+- **Write the story in one line before the sections:** what happens to the object between the opening and the ending. It is opened, filled, used, made, carried somewhere. "A closed jar is opened, its parts are met one by one, and it stands on the table in use." A list of features is not a story.
+- **Every section is the next thing that happens to it,** and shows one true detail of the product by that. It is opened and the parts float out; one part steps forward and has a scene of its own; the camera looks into it from above. A section the object has no part in is worked into the story, moves behind a link, or goes.
+- **The way to the next section leads through the object:** into its opening, along one of its lines, with one of its parts, on its shadow. No cut and no fade between two sections. Stop the scroll between any two and the picture still makes sense.
+- **The opening makes the object, and the ending may lead back to it.** It is built from lines, blocks, light or parts, and that is where the story starts. On a 3d page the last scene can turn into the first one, so that the page can go round.
+- **Each section moves in its own way.** Write the movement of every section and the answer of every control side by side. If two sections could swap theirs, one of them gets another: words that circle the object, a panel that slides in beside it, a view that tips over, a part that is pulled out. The same kind of control still behaves the same everywhere.
+- **The hand does something in the story** at two or three places: pull, open, pour, light. A small cue says what to do ("Cues" below).
+- **Test:** tell the page to somebody as a story in three sentences, each with the object as its subject. If a sentence only fits as "and then there is a section about", that section is not finished.
+
 ## A signature has a body
 
 People remember a thing, not a layout. That thing can be solid or flat. Choose what suits the product and write the reason in the sheet:
@@ -35,7 +47,7 @@ People remember a thing, not a layout. That thing can be solid or flat. Choose w
 For both:
 
 - **It is the claim.** For a moving company that needs one van: forty wooden crates stand in the hero, fold into each other, and the last one closes as the van's door. The number, the promise and the product are one object.
-- **It comes back where it has something to do,** each time in a new role: telling, comparing, opening, closing. Not in every section, and never only to be seen again.
+- **It comes back where it has something to do,** each time in a new role: telling, comparing, opening, closing. Never only to be seen again. On a 3d or scroll page that is every section ("One object, one story"), elsewhere it need not be.
 - **It answers a click, not only the pointer.** A click on an object is an invitation to play: it cracks, spins, scatters, rings, opens. Something follows from it: the next click goes on from there, a part can be thrown or stacked, a trace stays for a while. A big effect that only runs backwards looks like an undo.
 - **A click on an object does not scroll the page, jump to a section or start a download.** Links and buttons do that, and nobody expects it from a thing. The exception is an object that plainly is a way in: a door, a map, a picker with names on it.
 - **People find out that it can be pressed, and what happens then.** A hand cursor is not enough. The object shows it by itself once when it comes into view, a part is already a little open, it reacts when the pointer comes near, or two or three words stand beside it until it was used. What a section wants to say never waits behind a click nobody knows about: it plays by itself, the click is for playing with it.
@@ -52,7 +64,7 @@ For both:
 - **What people read, study or look up stays calm:** documentation, technical stories, timelines, numbers, long lists. There an effect explains a step or it goes.
 - **What already works is not decorated.** When improving a page, fix what is unclear, slow or broken first. A new effect needs a problem that it solves.
 
-**A camera that follows the pointer, or parts that shift, lift or tilt a little under it, does not count as an effect.** It is on every page, nobody remembers it, and it makes different pages feel like one. It may run quietly underneath or be left out.
+**A camera that follows the pointer, or parts that shift, lift or tilt a little under it, does not count as an effect.** It is on every page, nobody remembers it, and it makes different pages feel like one. Leave it out. The camera moves with the scroll and with what people do; it follows the pointer only where looking around is the point, such as in a room people explore.
 
 - **Where a section passed the test above, ask what the pointer and a click could do there.** What the product or its material would really do comes first.
 - **The picture itself changes, not only its position:** something is uncovered, opened, filled, sorted, taken apart or put to use.
@@ -60,6 +72,14 @@ For both:
 - **Not one trick for everything.** An effect may come back, and the same kind of part always behaves the same way: all buttons of a kind, all rows, the menu bar on every view. What to avoid is a page whose only answer everywhere is the same one. Effects share material, color and weight, so they belong together.
 - At most one strong pointer effect per section, and sections without one are normal. It runs in the scene or behind the text; text and screenshots can be read, and it rests when the hand does.
 - **Test:** hold the camera still and compare a screenshot at rest with one while the pointer moves, and one after a click. If you have to search for the difference, make it clear or take it out.
+
+### Cues
+
+Where people can do something they would not guess, a small cue says it: two to four words that name the action ("Pull the thread"), with a small sign of the movement if it helps.
+
+- It arrives with a short movement of its own once the scene rests, and leaves the same way as soon as the action is done or the scene moves on. It does not come back.
+- One at a time, always at the same place or right beside the thing, in the look of the page's controls. On touch it names the touch.
+- It is the only small text that may join a scene, and the object still shows by itself that it can be used. If nobody does it, the story goes on without it.
 
 ### The same thing, as good everywhere
 
@@ -76,7 +96,7 @@ It need not be something no competitor could show. Real content of the product i
 
 ### Where 3D goes
 
-There is no required place and no required amount. Go through the sections one by one and ask what 3D would show there that a sharp picture, a recording or type could not: how parts relate, scale, inside and outside, one thing becoming another. Where it has an answer, use it, in every section if every section has one. Where it has none, the sharp picture is better.
+On a 3d page the main object is in every section ("One object, one story"). On any other page there is no required place and no required amount: go through the sections one by one and ask what 3D would show there that a sharp picture, a recording or type could not: how parts relate, scale, inside and outside, one thing becoming another. Where it has an answer, use it, in every section if every section has one. Where it has none, the sharp picture is better.
 
 - Where it is used, it is real: geometry with thickness, lit by the scene's light, seen by a camera that moves.
 - If the page has none at all, that is fine: name the thing that makes it memorable instead.

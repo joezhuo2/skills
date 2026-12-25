@@ -34,6 +34,8 @@ A landing page, campaign, portfolio or story has one by default, before the open
 
 ## Choose an opening
 
+**A 3d page always has an opening of its own,** loading state included: made from its main object, and impossible to put on another page. Starting on a finished scene that is simply there feels as if something is missing. The table below gives the kind of movement, the product gives the form.
+
 Write down which one fits and why before building it. The first that comes to mind is usually the logo; take it only if the name is what people should remember. It has to suit the drawn signature and opening picture, and its shape, edge or material comes from the subject.
 
 | Opening | What happens | Fits | Falls flat when |
@@ -111,7 +113,7 @@ A sparse hero is not an empty one:
 The first and the last screen are read in a second, on both routes. **This is about the picture at rest, not about how it gets there.** A calm frame with a weak entrance is only plain: the opening, and the way into the ending, are two of the strongest moments of the page.
 
 - **One thing is seen first, with few words and one main button.** It may be an object, a picture, a video, a working piece of the product or the words themselves. Nothing competes with it: no second picture of the same weight, no text in the scene beside the headline.
-- **Read in one place, on both routes.** Besides the menu bar there are at most three pieces of text: the headline, one short line that says what the product is, the button. If the headline already says it, the line goes. They stand together, so the eye makes one stop; a headline cut in two across the window, a line in another corner and a hint at the bottom are five things to read. No written hint about what can be clicked: the object shows it by moving ("It answers a click" in [scene.md](scene.md)).
+- **Read in one place, on both routes.** Besides the menu bar there are at most three pieces of text: the headline, one short line that says what the product is, the button. If the headline already says it, the line goes. They stand together, so the eye makes one stop; a headline cut in two across the window, a line in another corner and a hint at the bottom are five things to read. A card, a badge, a second paragraph, a version or a date floating in a corner is what makes a hero feel crammed: leave it out or give it a section. The object shows by moving that it can be used; if the action starts the page, one cue may join after the opening ("Cues" in [scene.md](scene.md)).
 - **The product is in the first screen,** not only its logo or a stand-in for it. Within five seconds a stranger knows what it is and what they would do with it, from picture and headline together. For software that means some of its real interface is seen and recognised, even if only through a shape or in part.
 - **People can say what the object is.** Cover the text and ask what is in the picture. "Some glass", "something blue" is a fail: step back until the outline, the edges and the ground it stands on are in view. A close-up of a surface is for the middle of the page, when people have seen the whole.
 - **About half of the window is calm:** ground, light, air, nothing with an edge or a letter in it. A picture that fills the window is calm where it is soft.
