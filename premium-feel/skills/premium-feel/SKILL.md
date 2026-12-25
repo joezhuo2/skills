@@ -28,19 +28,32 @@ A correct, tidy, expected result is a failure of this skill. In every project, f
 
 ## A one-line request is enough
 
-"Build me a website for X" gets the same page as a long brief. The request says what they want; everything else you find or decide yourself.
+"Build me a website for X" gets the same page as a long brief. The request says what they want. The rest you find yourself, and what you cannot settle from the material you ask, once.
 
 1. **Find the product:** the open project, a folder, link or file that was named, its website and store page, the running app. For a known product, search the web and use its maker's own pages. Search with the product's name only, never with details about the user.
-2. **Write the brief** in six lines and go on without waiting for an answer: what it is, who comes to the page and what they should do there, the true facts that matter with their source, the links, the pictures there are and those still to take, and the kind of page.
-3. **Ask only** if you cannot tell which product is meant. If it does not exist yet, or nothing can be found, design from what the request says, make the pictures yourself, and list in the report what the user has to fill in.
+2. **Find the main promise before any idea for the page:** the one reason to choose this product over the others. The maker has usually said it already: in the first sentence of the README or home page, in what stands bold or large right under it, in what is repeated and measured. Write it in 8 words or fewer, with the fact that proves it.
+   - The hero says it and shows it, the signature is made from it, the section after the hero proves it, and the ending comes back to it.
+   - A single feature supports the promise and comes later, however well it could be animated. It leads only if the maker puts it first. An editor that calls itself light and fast is a page about light and fast, not about one of its commands.
+   - Which second and third features the page shows beside it is your choice: the ones that support the promise best and give this page its best scenes.
+   - Versions of the same page share the promise. They differ in how they show it and in the features they show beside it.
+3. **Write the brief** in six lines: what it is and its main promise, who comes to the page and what they should do there, the true facts that matter with their source, the links, the pictures there are and those still to take, and the kind of page.
+4. **Ask if you are unsure about a key point,** after reading the material and before the draw and the sheet. Key points are the ones that would make it a different page:
+   - which product is meant
+   - the main promise, if the material names several of the same weight, contradicts itself or says nothing clear
+   - who the page is for, or what they should do there, if two answers are equally likely
+   - the kind of page, if the request does not say and two kinds suit the product equally well
+
+   Ask as many questions as you really need, together in one go where possible, with the question tool if there is one. Each has two to four real options in plain words, your recommendation first with the reason in half a sentence. What the material answers is not asked, and neither are colors, fonts, effects, sections or anything else that is your work. If everything is clear, ask nothing and go on.
+   If nobody can answer, take your recommendation and name it at the top of the report as the first thing to check.
+5. **If the product does not exist yet,** or nothing can be found, design from what the request says, make the pictures yourself, and list in the report what the user has to fill in.
 
 **The kind of page** (pages only, not apps). The words in the request choose it; without one, you choose what suits the product and say why in the report.
 
 | | Take it when | What it means here |
 |---|---|---|
-| **3d** | The product is a thing worth turning, opening or taking apart, or its idea can be a place people travel through | One live world fills the window from start to end, and there is no page around it. Solid signature: the product or its main part in real geometry, followed from its own opening to the ending as one story ("One object, one story" in [scene.md](scene.md)). Motion 3. All steps below |
+| **3d** | The product is a thing worth turning, opening or taking apart, or its idea can be a place people travel through | Solid signature: the product or its main part in real geometry, followed from its own opening to the ending as one story ("One object, one story" in [scene.md](scene.md)). 3D is open to every section and forced on none, the hero included: each takes 3D or 2D, whichever shows its point better ("Where 3D goes" in scene.md). Motion 3. All steps below |
 | **scroll** | Something happens in an order: a process, a story, a before and after | A page with sections and text, and a product that moves through them with the scroll: photos, video, type, drawing, or one 3D object where the product is a thing. Signature flat or solid, followed as one story in the same way, Motion 2 or 3, two or three pinned moments from motion.md, also on a site. Step 6 only with a live 3D object |
-| **static** | Photos, words, a range of things or trust do the work, or people come to look something up | The page stands still and is excellent at rest: composition, type, pictures, space. Motion 0 or 1, no pinned scenes, skip steps 3 and 6. The signature is one picture, word or part that answers the hand. Openings, small motions and hover effects stay |
+| **static** | Photos, films, words, a range of things or trust do the work, there is much to explain, or people come to look something up | Every section is excellent at rest, one below the other: composition, type, large pictures, space. The life is in the pictures: short films that play when seen, a close-up that turns, something to choose or compare. Motion 0 or 1, no pinned scenes and no travelling object, skip steps 3 and 6. The signature is one picture, word or part that answers the hand. Openings, small motions and hover effects stay |
 
 The kind, named or chosen, beats the draw, the dials and "Be inventive" where they disagree. If the request wants one 3D object on an otherwise calm page, it means exactly that.
 
@@ -56,7 +69,7 @@ The kind, named or chosen, beats the draw, the dials and "Be inventive" where th
 
 ## 0. What does premium mean for this product?
 
-It means something else in every product. Work it out before choosing anything, without asking the user (the one exception is above):
+It means something else in every product. Work it out before choosing anything. Do not ask the user about it; the key points above are the only questions:
 
 1. **Read what exists**, in this order: the design doc and decisions, project instructions, README, theme or token file, a screenshot of the running app. A new project has only the brief you wrote: use that.
 2. **Write one sentence:** "Premium here means ___, because people come to ___ and would be annoyed by ___."
@@ -103,7 +116,7 @@ These are examples of the method, not styles to copy. **Swap test:** if your sen
 
 Right after step 0 and before the sheet, for a new page, site, campaign, portfolio, story or game menu. Skip it for a tool, an audit, or a change to something that exists.
 
-Your first idea for a brief is the same one every time, and so is your second. Ten good designers would hand in ten different pages. So the starting point is drawn, and your work is to make that draw look inevitable **for this product**. It decides form, never subject: "The product is the main actor" in [scene.md](scene.md) comes before every cell.
+Your first idea for a brief is the same one every time, and so is your second. Ten good designers would hand in ten different pages. So the starting point is drawn, and your work is to make that draw look inevitable **for this product**. It decides form, never subject and never the message. A cell is always read through the main promise: "what the user's hand does" is the thing they do that proves it. And "The product is the main actor" in [scene.md](scene.md) comes before every cell.
 
 1. Run `node <this skill's folder>/draw.mjs <product name>` once and write the six numbers down before you think about the look. It remembers what was drawn for this product on this computer, so other versions, also ones being built right now, get other cells. Below the numbers it lists how other versions showed their sections. When your sheet is done, add yours, one call per big section: `node draw.mjs <product name> used "<what it says>: <how it is shown>"`. Without a shell, use the browser tool: `() => Array.from(crypto.getRandomValues(new Uint32Array(6)), (n) => n % 6 + 1)`. Numbers you make up yourself are not random.
 2. Read one cell per column, first number for the first column:
@@ -148,6 +161,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 |---|---|
 | **Kind** | 3d, scroll or static, and why. For static, **Moments** may be empty and **Thread** is the part that returns |
 | **Draw** | The six numbers, the six cells, and one line on how they fit together for this product |
+| **Promise** | The main promise in 8 words, where the maker says it, the fact that proves it, and how the hero, the signature and the ending each show it. Then the features that support it, in order of weight |
 | **Showcase** | In 8 words, what the product is and what people do with it. What the hero shows of it. Then per section: the one thing it does there, what shows it (the product, a part, its content, its result, a drawing, a real screen), and the effect that happens **to that** and explains it |
 | **Thread** | The one thing that is on screen from first pixel to footer, the product, a part of it or something made from it, and what it becomes in each scene |
 | **Opening** | Which of the five from [opening.md](opening.md), why it suits this product, how long, and what each part of it becomes in the hero |
@@ -160,7 +174,7 @@ Read the files that steps 2 to 5 name for your kind of project first. Then write
 | **Scenes** | 4 to 7, more if the product has more that is worth seeing. For each: camera position, color world, its one line of copy (8 words at most while it moves, or none), and the transform that turns it into the next |
 | **Instruments** | One main live readout or control taken from the subject, and at most two small ones. Never more than two on screen at once |
 | **Pictures** | Every real screenshot, recording and still there is, and the section it goes to. See Pictures in [site.md](site.md), and [pictures.md](pictures.md) for taking the missing ones |
-| **Moments** | The big movements of the page, as many as the Motion dial says, from [motion.md](motion.md): what moves, what it turns into, what the scroll does to it |
+| **Moments** | On a 3d or scroll page first the one line on its own way of moving ("One object, one story" in [scene.md](scene.md)). Then the big movements of the page, as many as the Motion dial says, from [motion.md](motion.md): what moves, what it turns into, what the scroll does to it |
 | **Small motions** | One line for every link to a place, fold, button, slider, tab and pop-up on the page: what it does between before and after. From the table in [motion.md](motion.md) |
 | **Materials** | Body, mark, fill and action for the interface, from [interface.md](interface.md) |
 | **Type** | Three candidates from the Type part of [details.md](details.md), rendered side by side with the real headline, then the pick, its weight and tracking |
@@ -227,7 +241,7 @@ Before building a control, hero effect, chart or view change by hand, write the 
 
 Take screenshots at load (0.3 s and 2 s), at rest in every scene, halfway through every transition, with every pop-up open, and at 390 px wide. For each one answer:
 
-1. Look at the hero for five seconds. Do you know what this is and what you would do with it? Then cover the text of the whole page: can you still tell what the product does? Then name what people would describe to a friend. **If there is nothing, or if it happens to something other than the product, the page has no signature: go back to step 2, do not polish.** Last, the swap test from scene.md.
+1. Look at the hero for five seconds. Do you know what this is, what you would do with it, and the main promise? If a stranger would name a single feature as the point of the page, the hero is wrong. Then cover the text of the whole page: can you still tell what the product does? Then name what people would describe to a friend. **If there is nothing, or if it happens to something other than the product, the page has no signature: go back to step 2, do not polish.** Last, the swap test from scene.md.
 2. In every **scene** ask two things. Is it finished, with depth on the solid way and with a clear composition on the flat one, or is it one object on an empty ground? And is one thing seen first, or does it feel full? Between the ends more may happen; the first and last screen pass "Calm at both ends" in opening.md. Where 3D is used, name what it shows that a picture could not. In the **interface**, count blocks as in "Calm" in details.md. Over 5 is cluttered: remove, merge or move to the next screen.
 3. Zoom into any 300 px square of the thread. On the solid way: is there texture, an edge, a mark? Smooth plastic is unfinished. On the flat way: are lines, curves, spacing and color exact?
 4. Crop each button, the nav, each instrument and pop-up alone, at 2x zoom. Does it belong to this product, or could it come from any template? Go back to interface.md.
@@ -247,7 +261,7 @@ The user should never be the one to find overlapping text or a stuttering page. 
 
 1. **[audit.js](audit.js)** hovers and focuses every kind of control, row and card, and lists text that touches the edge of its fill, uneven padding, reactions that move the layout, things without a reaction, and labels off center. Run it on every view; everything it lists is fixed or explained.
 2. **[feel.js](feel.js)** clicks every kind of link, fold, slider, button and pop-up and lists what changes in a single step: a page that stops dead with the wheel, links that teleport, folds that snap, pictures that jump to the slider, buttons that show nothing after the click. It takes about 40 seconds. It cannot see inside a canvas: try those by hand and take 5 screenshots, 60 ms apart.
-3. **[check.js](check.js)** scrolls through the page at ten window sizes, resizing without a reload, and lists overlapping text, text on controls, cut-off text, sideways scrolling and weak contrast. Copy it to your test folder and fill `STATES` with the clicks that open **every** view, tab, menu and pop-up, for example `[], ['text=History'], ['text=Settings', 'text=Delete']`.
+3. **[check.js](check.js)** scrolls through the page at ten window sizes, resizing without a reload, and lists overlapping text, text on controls, cut-off text, sideways scrolling and weak contrast. Copy it to your test folder and fill `STATES` with the clicks that open **every** view, tab, menu and pop-up, for example `[], ['text=History'], ['text=Settings', 'text=Delete']`. A page with a heavy 3D scene takes minutes: split `SIZES` over several runs of two or three sizes.
 4. **[open.js](open.js)** loads the page four times and lists a white flash, a flat empty stretch, a hard cut, a late headline, and an opening that is too long, cannot be skipped, or plays in full again. It takes about 25 seconds, needs Chromium, and saves `opening-sheet.png`, nine frames from 0.1 to 3 s: look at it. For an app, run it too: it should be at rest at once.
 5. **[empty.js](empty.js)** scrolls through a page in steps of half a window and lists every window with nothing to look at. Wherever it lists one, the next thing arrives too late: shorten the way or let the two overlap ("No empty window" in motion.md). It takes under a minute.
 6. **Open the page both ways:** from a server and by double-clicking the file. From a folder, browsers refuse pictures as textures and as canvas content, and the object shows up black. Put pictures that go into WebGL or a canvas into the page as data URLs, and if a texture does not load, show the plain picture instead. Look at every textured object in both.

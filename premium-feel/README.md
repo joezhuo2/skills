@@ -76,13 +76,14 @@ Ask for what you want, and Claude picks the skill up by itself:
 build me a website for the product in this repo
 ```
 
-One line is enough. Claude finds the facts, links and pictures itself, and makes
+One line is enough. Claude finds the facts, links and pictures itself, asks you
+only if a key point such as the main feature is unclear, and makes
 the page work on phones, tablets and wide screens without being told. Add a word
 to choose the kind of page; without one, Claude picks what suits the product:
 
 | Word | You get |
 |------|---------|
-| `3d` | One live 3D world that follows the product from start to end. |
+| `3d` | The product leads the page as a real object, in 3D wherever that works better than 2D. |
 | `scroll` | A page whose product moves through its sections as you scroll. |
 | `static` | A calm page that lives from type, pictures and layout. |
 

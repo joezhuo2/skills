@@ -27,13 +27,14 @@ People remember a place they were in, not a row of clever sections. The stronges
 
 ## One object, one story
 
-The pages people love follow the main object from the first frame to the last, and it shows them the product on the way. This is how a **3d** page is built, as one live world without a page around it. A **scroll** page does the same inside a page with sections and text, with photos, a film, a drawing or one 3D object. On a **static** page the object returns in its sections without the travel.
+The pages people love follow the main object from the first frame to the last, and it shows them the product on the way. This is how a **3d** page is built, with the object as real geometry wherever that says more than a drawing. A **scroll** page does the same inside a page with sections and text, with photos, a film, a drawing or one 3D object. On a **static** page the object returns in its sections without the travel.
 
 - **Write the story in one line before the sections:** what happens to the object between the opening and the ending. It is opened, filled, used, made, carried somewhere. "A closed jar is opened, its parts are met one by one, and it stands on the table in use." A list of features is not a story.
-- **Every section is the next thing that happens to it,** and shows one true detail of the product by that. It is opened and the parts float out; one part steps forward and has a scene of its own; the camera looks into it from above. A section the object has no part in is worked into the story, moves behind a link, or goes.
+- **Every section is the next thing that happens to it,** and shows one true detail of the product by that. It is opened and the parts float out; one part steps forward and has a scene of its own; the camera looks into it from above. A section the object has no part in is worked into the story, moves behind a link, or goes. One idea per section, shown by the picture itself, and nothing beside it that the idea does not need.
 - **The way to the next section leads through the object:** into its opening, along one of its lines, with one of its parts, on its shadow. No cut and no fade between two sections. Stop the scroll between any two and the picture still makes sense.
 - **The opening makes the object, and the ending may lead back to it.** It is built from lines, blocks, light or parts, and that is where the story starts. On a 3d page the last scene can turn into the first one, so that the page can go round.
-- **Each section moves in its own way.** Write the movement of every section and the answer of every control side by side. If two sections could swap theirs, one of them gets another: words that circle the object, a panel that slides in beside it, a view that tips over, a part that is pulled out. The same kind of control still behaves the same everywhere.
+- **The page has a way of moving that no other page has.** Decide it before the first movement and write it in one line: what appears, what it is made of, how it leaves. It comes from the brand: its marker strokes wipe the pictures in, its engravings fill up and become photos, its can tumbles from section to section and the letters bend around it. Every transition, reveal and hover is made from that one idea. If the line would fit another product, or a page you built before, look for another.
+- **Each section moves in its own way,** within that idea: the same material does something else each time. Write the movement of every section and the answer of every control side by side. If two sections could swap theirs, one of them gets another: words that circle the object, a panel that slides in beside it, a view that tips over, a part that is pulled out. The same kind of control still behaves the same everywhere.
 - **The hand does something in the story** at two or three places: pull, open, pour, light. A small cue says what to do ("Cues" below).
 - **Test:** tell the page to somebody as a story in three sentences, each with the object as its subject. If a sentence only fits as "and then there is a section about", that section is not finished.
 
@@ -96,7 +97,12 @@ It need not be something no competitor could show. Real content of the product i
 
 ### Where 3D goes
 
-On a 3d page the main object is in every section ("One object, one story"). On any other page there is no required place and no required amount: go through the sections one by one and ask what 3D would show there that a sharp picture, a recording or type could not: how parts relate, scale, inside and outside, one thing becoming another. Where it has an answer, use it, in every section if every section has one. Where it has none, the sharp picture is better.
+There is no required place and no required amount, also not on a 3d page: the word says that 3D can be used, not that it must. The object leads through every section ("One object, one story"), as a solid thing or as a flat shape. The best pages mix both. If a page that was asked for as 3d ends up with almost none, say why in the report. On every page go through the sections one by one and ask what 3D would show there that a sharp picture, a recording or type could not: how parts relate, scale, inside and outside, one thing becoming another. Where it has an answer, use it, in every section if every section has one. Where it has none, the sharp picture is better.
+
+**2D is as good as 3D where it fits.** A logo that unfolds into the window, a shape that morphs into the next one, type that moves, a drawing that draws itself: these are clear, fast and often more surprising than one more camera move. 2D suits a sign, a number, a comparison, an order of steps and anything people read; 3D suits weight, depth, scale, inside and outside.
+
+- **The change between them is part of the story:** the object turns until it is only its outline and goes on as a drawing, a face of it becomes the page, a flat shape gets its thickness back. Same colors, same edge, same way of moving, so nobody feels a second page begin.
+- Write 3D or 2D beside every section on the sheet, with the reason. All of one kind is fine if every reason holds.
 
 - Where it is used, it is real: geometry with thickness, lit by the scene's light, seen by a camera that moves.
 - If the page has none at all, that is fine: name the thing that makes it memorable instead.
@@ -172,7 +178,7 @@ Small, true and useful. Pin them to the page margin on the edges and corners.
 - A live value that rolls as the scene changes
 - A scale, ruler or timeline with every stop labelled, which you can click to jump, built with the seven parts in [interface.md](interface.md)
 - A thin callout line from a part of the thread to a 1 to 3 word label, following it in 3D
-- A chapter list with the current one bright and the rest dim
+- A chapter list with the current one bright and the rest dim, on a dashboard or a tool; not on a page ("Calm" in [details.md](details.md))
 - A custom cursor or hint that names what a click will do here
 
 Every moment of the scroll has something to watch, and at most one line to read: no stretch longer than half a screen of scroll shows one flat color or a scene with no words and no event.
