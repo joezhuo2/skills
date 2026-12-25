@@ -4,6 +4,22 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.1] - 2026-12-25
+
+### Added
+
+- One in six pages plays with the product's logo: its shapes hold pieces of the product, open into it, turn over or multiply to change the scene, and close again at the end. Other pages can use it for one big change of scene.
+- Pages may have one quiet background tone under their sounds, on the same switch.
+
+### Changed
+
+- Pages show every main feature worth showing, also 3D and scroll pages. The features decide how long a page is, and the main promise still leads.
+- Sounds fit the product: something precise and fast gets short, dry clicks, not pops and booms.
+
+### Fixed
+
+- Text inside a 3D scene is as sharp as the text on the page.
+
 ## [0.2.0] - 2026-12-25
 
 ### Added
