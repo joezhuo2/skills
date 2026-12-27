@@ -218,16 +218,18 @@ function build(dir, spec, words) {
 
   function race(shot, i) {
     const most = Math.max(...shot.race.map((r) => r.value))
+    const start = (r) => (i ? 0 : Math.min(r.value, most * 0.4))
     const whole = shot.len * 0.72
     const rows = shot.race.map((r, j) => `<div class="row ${j ? 'us' : ''}"><div class="who">${esc(r.label)}</div><div class="num"><span id="n${i}_${j}">0</span><i>${esc(r.unit)}</i></div><div class="bar"><div id="b${i}_${j}"></div></div></div>`)
     clip(`race${i}`, shot.at, shot.len, 4, `<div class="race" id="race${i}in">${rows.join('')}${shot.raceNote ? `<div class="small">${rich(shot.raceNote)}</div>` : ''}</div>`)
     if (i > 0) pop(`#race${i}in`, shot.at, { scale: 0.95 })
     shot.race.forEach((r, j) => {
-      const len = (whole * r.value) / most
+      const from = start(r)
+      const len = (whole * (r.value - from)) / (i ? most : most * 0.6)
       const steps = Math.max(1, Math.round(len * 30))
       const show = (v) => v.toLocaleString('en-US', { minimumFractionDigits: r.digits || 0, maximumFractionDigits: r.digits || 0 })
-      for (let s = 0; s <= steps; s++) js.push(`tl.set("#n${i}_${j}",{textContent:"${show((r.value * s) / steps)}"},${n3(shot.at + (len * s) / steps)});`)
-      js.push(`tl.fromTo("#b${i}_${j}",{scaleX:0},{scaleX:${n3(r.value / most)},duration:${n3(len)},ease:"none"},${n3(shot.at)});`)
+      for (let s = 0; s <= steps; s++) js.push(`tl.set("#n${i}_${j}",{textContent:"${show(from + ((r.value - from) * s) / steps)}"},${n3(shot.at + (len * s) / steps)});`)
+      js.push(`tl.fromTo("#b${i}_${j}",{scaleX:${n3(from / most)}},{scaleX:${n3(r.value / most)},duration:${n3(len)},ease:"none"},${n3(shot.at)});`)
       js.push(`tl.fromTo("#n${i}_${j}",{scale:1},{scale:1.14,duration:0.09,yoyo:true,repeat:1,transformOrigin:"100% 60%"},${n3(shot.at + len)});`)
     })
   }

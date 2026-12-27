@@ -116,7 +116,7 @@ Order: voice first, then set `at` and `len` of each shot to the printed times, t
 | `fit` | Shows the whole source instead of filling the tall card. Use it for wide windows that must be seen whole, for less than 2 s. |
 | `full` | Fills the whole screen. Only for sources recorded at 9:16. |
 | `keys`, `label` | Drawn keys and a short label |
-| `race` | Two counters that run at the same speed: `[{label, value, unit}, {…}]`, the rival or the product's own heavier state first. `raceNote` holds the small print. |
+| `race` | Two counters that run at the same speed: `[{label, value, unit}, {…}]`, the rival or the product's own heavier state first. In the first shot they start at 40% of the larger number, so the first frame already shows a winner. `raceNote` holds the small print. |
 | `cut` | `true` starts the shot without the small pop. Use it when the footage goes on. |
 | `note` | Small print over the lower part of the card (move it with `.note{top:…px}` in `css` when it covers the interface): conditions, "Simulated", "Not advice" |
 | `end` | Name, icon, one line, and either `url` or `comment` (the word to comment), over the running product |
