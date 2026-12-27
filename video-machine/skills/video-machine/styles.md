@@ -1,6 +1,6 @@
 # Styles
 
-What the reels in `study/reels.md` that did well have in common, and what the ones that failed did. Based on likes and comments only; Instagram does not show views or followers there.
+What about 40 studied reels that did well have in common, and what the ones that failed did. Based on likes and comments only; Instagram does not show views or followers there.
 
 ## Hook patterns
 
@@ -17,6 +17,7 @@ Write five from different rows. Fill them with true things only.
 | Secret | "I found the [thing] you were not supposed to see." | Lists, hidden features, small tools |
 | Tiny and alive | No words but one line. A close-up of something charming that moves. | Widgets, pets, tray apps, players, islands |
 | Third thing | "The third thing it does you will use this week." | Goes after the hook, as the promise |
+| Your turn | "Up or down? You have 3 seconds." A guess, quiz or countdown, then the answer. | The product can show a result nobody can predict |
 | Would you | "Would you let [this] do [that]?" | People will argue about the answer |
 
 A strong hook has a known subject, a surprise, and proof in the same frame. Weak ones: the product's name, "check out this tool", "I built an app", a question nobody asks, a feature.
@@ -27,7 +28,7 @@ A strong hook has a known subject, a surprise, and proof in the same frame. Weak
 | --- | --- |
 | 0 to 1.5 s | Hook over the running product |
 | 1.5 to 4 s | Second surprise: who made it, how small, how free. The camera moves to the best looking part. |
-| 4 to 10 s | The one number, felt and not listed: a race, a split, a stopwatch |
+| 4 to 10 s | The one number, as early as the hook allows, felt and not listed: a race, a split, a stopwatch |
 | 10 to 11 s | The promise: "And it is not a toy", "The third one is the reason I switched" |
 | 11 to 17 s | Three or four moments, faster and faster, the best one last |
 | 17 to 21 s | Free, small, open source: whatever takes away the last doubt |

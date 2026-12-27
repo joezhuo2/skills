@@ -66,6 +66,15 @@ export function frame(shot, aspect) {
   return { x: Math.round((WIDE - w) / 2), y: Math.round(CARD.y + (CARD.h - h) * 0.4), w: Math.round(w), h: Math.round(h) }
 }
 
+export function seams(spec) {
+  const shots = [...spec.shots].sort((a, b) => a.at - b.at)
+  const ends = [...shots.map((s) => s.at), spec.length]
+  return shots.flatMap((s, i) => {
+    const gap = n3(ends[i + 1] - (s.at + s.len))
+    return Math.abs(gap) < 0.02 ? [] : [`FIX  shot ${i + 1} ends ${Math.abs(gap)} s ${gap > 0 ? 'before' : 'after'} ${i + 1 < shots.length ? 'the next one starts' : 'the video ends'}`]
+  })
+}
+
 function run(cmd, args, quiet = true) {
   const r = spawnSync(cmd, args, { encoding: 'utf8', maxBuffer: 1 << 28, stdio: quiet ? 'pipe' : 'inherit' })
   if (r.error || r.status !== 0) throw new Error(`${basename(cmd)} failed: ${(r.stderr || r.error || '').toString().slice(-1500)}`)
@@ -357,18 +366,21 @@ function main() {
   const library = join(pack, 'dist', 'skills', 'media-use', 'audio', 'assets', 'sfx')
   const silent = join(work, 'silent.mp4')
   const out = join(dir, `${spec.id || 'reel'}.mp4`)
+  const notes = seams(spec)
+  if (mode === '--sound' && !existsSync(silent)) throw new Error('There is no picture yet. Run it once without --sound.')
+  if (mode === '--sound' && words.length && statSync(timed).mtimeMs > statSync(silent).mtimeMs) notes.push('FIX  the voice is newer than the picture, so captions are at the old times. Render again without --sound.')
   if (mode !== '--sound') {
     const comp = build(dir, spec, words)
     if (mode === '--look') {
       const at = spec.look || [0, ...spec.shots.map((s) => s.at + s.len * 0.6)]
       const said = cli(['snapshot', comp, '--at', at.map(n3).join(',')])
-      return console.log(`Pictures at ${at.map(n3).join(', ')} s\n${(said.match(/\S[^\n]*contact-sheet[-\d]*\.jpg/g) || [said]).join('\n')}`)
+      return console.log(`${notes.map((n) => `${n}\n`).join('')}Pictures at ${at.map(n3).join(', ')} s\n${(said.match(/\S[^\n]*contact-sheet[-\d]*\.jpg/g) || [said]).join('\n')}`)
     }
     cli(['render', comp, '-o', silent, '-f', '60', '--video-frame-format', 'png', '-q', 'delivery'])
   }
   const sound = mix(dir, spec, library)
   run('ffmpeg', ['-v', 'error', '-y', '-i', silent, ...(sound ? ['-i', sound, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '256k'] : []), '-c:v', 'copy', '-t', String(spec.length), '-movflags', '+faststart', out])
-  console.log([out, ...check(out, join(work, 'sheet.jpg'))].join('\n'))
+  console.log([out, ...notes, ...check(out, join(work, 'sheet.jpg'))].join('\n'))
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {

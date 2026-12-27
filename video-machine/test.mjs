@@ -1,5 +1,5 @@
 import assert from 'node:assert'
-import { frame, groups, moves, place } from './skills/video-machine/reel.mjs'
+import { frame, groups, moves, place, seams } from './skills/video-machine/reel.mjs'
 
 const speech = (text, step = 0.3) => text.split(' ').map((w, i, all) => ({ w, s: i * step, e: (i + 1) * step, end: i === all.length - 1 }))
 const text = (words) => groups(words).map((g) => g.words.map((w) => w.w).join(' '))
@@ -25,4 +25,10 @@ for (const aspect of [0.56, 0.8, 1.78, 2.4]) {
 }
 const path = moves({ w: 100, h: 100 }, 1, [[0, 0.5, 0.5, 1], [2, 0.5, 0.5, 2]], 4)
 assert.ok(path.slice(1).every((m, i) => i === 0 || m.at >= path[i].at + path[i].len - 0.001), 'moves do not overlap')
+
+const cut = (...shots) => seams({ length: 5, shots: shots.map(([at, len]) => ({ at, len })) }).length
+assert.equal(cut([0, 2.1], [2.1, 2.9]), 0)
+assert.equal(cut([2.1, 2.9], [0, 2.1]), 0)
+assert.equal(cut([0, 2], [2.5, 2.5]), 1)
+assert.equal(cut([0, 3], [2, 2]), 2)
 console.log('ok')

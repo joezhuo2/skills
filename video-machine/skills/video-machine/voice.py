@@ -62,7 +62,7 @@ def main(project):
         track[at : at + len(piece)] += piece
         words += [{"w": w, "s": round(start + a, 3), "e": round(start + b, 3), "end": i == len(shown) - 1} for i, (w, a, b) in enumerate(zip(shown, marks, marks[1:]))]
         now = start + length
-        print(f"{start:6.2f} to {now:6.2f}  {line['say']}\n{'':17} heard: {' '.join(h[0] for h in heard)}{late}{over}")
+        print(f"{start:6.2f} to {now:6.2f}  {len(line['say'].split()) / length:.1f} words/s  {line['say']}\n{'':17} heard: {' '.join(h[0] for h in heard)}{late}{over}")
     sf.write(os.path.join(build, "voice.wav"), np.tanh(track * 1.4) / 1.4, SR)
     json.dump(words, open(os.path.join(build, "words.json"), "w"), indent=0)
 

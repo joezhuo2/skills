@@ -42,7 +42,7 @@ They are two videos, not one compromise. If the user names none, make both, reac
 Write **five** hooks from different patterns in styles.md, then keep the one a person who never heard of the product would stop for. Say in the report which ones you dropped.
 
 - **Second 0 is a poster.** The product is already on screen, already moving, with the hook over it in at most 7 words. No fade in, no logo, no empty background, no "introducing".
-- By second 5 the viewer knows what it is, why it is unusual and the one number.
+- By second 5 the viewer knows what it is and why it is unusual, and by second 10 the one number. A hook the viewer plays along with may take longer to say what it is.
 - By second 6 to 10 there is a promise that something better follows.
 - Then the three moments, 1 to 2.5 s each, each solving something.
 - The name comes late in a reach video. People watch to find out what it is.
@@ -65,7 +65,7 @@ python -m venv .venv
 .venv/Scripts/python -m pip install kokoro-onnx soundfile numpy scipy pywhispercpp
 ```
 
-(`.venv/bin/python` on macOS and Linux. ffmpeg must be installed. If the Kokoro voice is missing, `npx hyperframes tts "hello" -o x.wav` downloads it, about 350 MB; tell the user first.)
+(`.venv/bin/python` on macOS and Linux. ffmpeg must be installed. If the Kokoro voice is missing, `npx hyperframes tts "hello" -o x.wav` downloads it, about 350 MB; tell the user first. Word timing uses the whisper model `base.en`, about 150 MB, downloaded on first use, or the file in `WHISPER_MODEL`.)
 
 Make one folder per video with a `reel.json`:
 
@@ -74,7 +74,7 @@ Make one folder per video with a `reel.json`:
   "id": "name-reach",
   "length": 24.5,
   "theme": { "bg": "#0c1116", "ink": "#ffffff", "accent": "#8fdcf5", "font": "Inter", "mono": "JetBrains Mono" },
-  "voice": { "name": "am_michael", "speed": 1.14, "lines": [
+  "voice": { "name": "am_michael", "speed": 1.05, "lines": [
     { "at": 0.05, "say": "This is not a spreadsheet." },
     { "say": "It eats twelve hundred rows a second.", "show": "It eats 1,200 rows a second." }
   ] },
@@ -92,14 +92,16 @@ Make one folder per video with a `reel.json`:
 Then, with `S` as this skill's folder:
 
 ```
-.venv/Scripts/python S/voice.py <folder>     speaks the lines, prints when each starts and ends
+.venv/Scripts/python S/voice.py <folder>     speaks the lines, prints when each starts, ends and how fast it is
 .venv/Scripts/python S/music.py <folder>     makes the music, prints where the bars are
-node S/reel.mjs <folder> --look              pictures of every shot in about half a minute
+node S/reel.mjs <folder> --look              pictures of every shot, 1 to 2 minutes
 node S/reel.mjs <folder>                     renders, mixes the sound, checks the result
 node S/reel.mjs <folder> --sound             only mixes the sound again
 ```
 
-Order: voice first, then set `at` and `len` of each shot to the printed times, then the music with its `drop` on the biggest cut, then `--look` until every shot is right, then the full render.
+Order: voice first, then set `at` and `len` of each shot to the printed times, then the music with its `drop` on the biggest cut, then `--look` until every shot is right, then the full render. A changed voice needs a new full render, since the captions are in the picture.
+
+**Lines:** `say`, `show` (the caption when it is written differently), and per line `at` and `speed`. Keep lines under 3.5 words per second; short ones often need 0.85 to 0.95. Read what whisper heard: a wrong word there may be hard to understand for people too.
 
 **Shots**
 
@@ -108,15 +110,16 @@ Order: voice first, then set `at` and `len` of each shot to the printed times, t
 | `at`, `len` | Start and length in the video, seconds. Shots must touch, with no gap. |
 | `src`, `from`, `speed` | Video or picture, where to start in it, how much faster |
 | `crop` | `[x, y, width, height]` from 0 to 1. Cuts away empty or private parts. |
-| `camera` | List of `[time in shot, x, y, zoom]`. x and y are the point to look at, 0 to 1. It drifts slowly by itself. |
+| `camera` | List of `[time in shot, x, y, zoom]`. x and y are the point to look at, 0 to 1. The time is when it arrives; the move starts 0.7 s before. It zooms in slowly by itself and never goes past the edge of the source, so a point near the edge is not centered. |
 | `fit` | Shows the whole source instead of filling the tall card. Use it for wide windows that must be seen whole, for less than 2 s. |
 | `full` | Fills the whole screen. Only for sources recorded at 9:16. |
 | `keys`, `label` | Drawn keys and a short label |
-| `race` | Two counters that run at the same speed: `[{label, value, unit}, {…}]`, the rival first. `raceNote` holds the small print. |
+| `race` | Two counters that run at the same speed: `[{label, value, unit}, {…}]`, the rival or the product's own heavier state first. `raceNote` holds the small print. |
+| `note` | Small print over the lower part of the card: conditions, "Simulated", "Not advice" |
 | `end` | Name, icon, one line, and either `url` or `comment` (the word to comment), over the running product |
 | `html`, `js` | Your own scene inside the card. `js` gets `tl` (a paused GSAP timeline), `at`, `len`, `root`. Use only transforms and opacity, no timers and no random. |
 
-Also: `top` puts a line above the card (`*word*` gets the accent color) and hides captions while it shows. `css` at the top level restyles anything. `song` uses the user's own track instead of made music. `fontFile` in `theme` loads the product's font.
+Also: `top` puts a line above the card (`*word*` gets the accent color) and hides captions while it shows. `css` at the top level restyles anything. `song` uses the user's own track instead of made music. `fontFile` in `theme` loads the product's own font; the name alone is enough for common Google fonts. `look` lists the seconds for `--look`; give several for a long shot with camera moves. `musicVolume` is 0.42 under a voice. `music` also takes `bpm` and `breaks`, a list of seconds where the beat stops for a moment.
 
 **Voices:** am_michael (calm, friendly), am_puck (lively), af_heart (warm), bm_george (British). **Moods:** `drive` (house, fast tools), `phonk` (dark, loud, games and speed), `lofi` (calm, notes, planners, reading), `pulse` (minimal, under a lot of talking). Choose for the product and change `key` and `seed` for every video.
 
@@ -131,13 +134,14 @@ Look at the pictures from `--look`, `build/first.jpg` and `build/sheet.jpg` at p
 3. Does something happen in every 1.5 s? Is each shot already at its interesting part when it starts, and does it end on the result?
 4. Without sound, is the story still clear? Without picture, is it?
 5. Does every caption line up with what is said, and does no caption end on a lone small word?
-6. Nothing important in the top 170 px, the lowest 320 px, or the right 130 px below the middle: Instagram covers those.
+6. The card is x 24, y 440, 1032 by 1290 px, so its lowest 130 px lie under Instagram's text. Nothing important there, in the top 170 px, the lowest 320 px, or the right 130 px below the middle.
 7. Is every claim in the README or a measurement, with conditions in small print?
-8. No personal data: names, paths with a user name, mail, tokens, chats, other windows, notifications.
-9. Is it different from the last reel in hook, content, color and music?
-10. Watch the seam: last frame, then first frame.
+8. Money, health or law: is the data invented, is that said on screen, and is nothing advice or a promise? Do the app's own hints name real companies?
+9. No personal data: names, paths with a user name, mail, tokens, chats, other windows, notifications.
+10. Is it different from the last reel in hook, content, color and music?
+11. Watch the seam: last frame, then first frame.
 
-`reel.mjs` prints a line starting with `FIX` for a wrong size, stillness, black frames, an empty first frame, or bad loudness. None may be left.
+`reel.mjs` prints a line starting with `FIX` for a wrong size, stillness, black frames, an empty first frame, gaps between shots, old captions, or bad loudness. None may be left.
 
 You cannot hear. Say that voice and music were measured, not heard, and ask the user to listen once.
 
