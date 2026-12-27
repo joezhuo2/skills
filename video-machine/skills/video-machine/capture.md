@@ -64,8 +64,10 @@ Run it from the work folder where hyperframes is installed. A target is the text
 On Windows, a window that you started, even when it is off the screen:
 
 ```
-powershell -File S/record.ps1 -ProcessId <id> -Out rec/name.mkv -Seconds 9 [-W 2160 -H 2700] [-Cursor]
+powershell -File S/record.ps1 -ProcessId <id> -Out rec/name.mkv -Seconds 9 [-W 2160 -H 2700] [-Hide] [-Cursor]
 ```
+
+`-Hide` moves the window past the left edge of the screen first, so the user is not disturbed. Many apps still take the keyboard once when they start: warn the user, or start them minimized if the app can do that and restore it off the screen.
 
 It asks the window to draw all the time and prints how many **different** frames it got. Compare that with what you saw: animation should give 40 or more per second, typing and clicks 5 to 30 in total. **One different frame means that the app is stuck or nothing happened**, so the take is useless. The window must be open and not minimized.
 

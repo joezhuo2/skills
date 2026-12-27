@@ -149,7 +149,7 @@ You cannot hear. Say that voice and music were measured, not heard, and ask the 
 
 Give the user the file, and for each video:
 
-- **A cover.** Instagram crops it to 3:4 in the profile grid, so the hook must lie between y 240 and 1680. Copy the `reel.json` to a new folder without `voice`, add `"css": ".layer,.clip{transform:translateY(110px)}"` and `"look": [0.2]`, and take the picture from `--look`.
+- **A cover.** Instagram crops it to 3:4 in the profile grid, so the hook must lie between y 240 and 1680. Copy the `reel.json` to a new folder without `voice`, add `"css": ".layer,.clip{transform:translateY(110px)}"` and `"look": [0.2]`, and take the picture from `--look`. If the first shot is `full`, use `"css": ".text{top:270px}"` instead, since moving the picture would leave an empty band.
 - **A caption of 1 or 2 short lines,** then 3 exact hashtags. Only the first line shows before "more", so it holds the hook or the request.
 - **A pinned comment** with the honest limit, asked as a question people will argue about.
 - **Alt text** in one sentence.

@@ -233,7 +233,7 @@ function build(dir, spec, words) {
 .card.full{border-radius:0;box-shadow:none}
 .cam{position:absolute;left:0;top:0;transform-origin:0 0}.cam>*{position:absolute;inset:0;width:100%;height:100%;display:block}
 .own{position:absolute;inset:0}.veil{position:absolute;inset:0;background:${theme.bg}db}
-.scrim{position:absolute;inset:0;background:linear-gradient(${theme.bg}e6 0,${theme.bg}99 420px,${theme.bg}00 640px)}
+.scrim{position:absolute;inset:0;background:linear-gradient(${theme.bg}e6 0,${theme.bg}99 380px,${theme.bg}00 520px)}
 .text{position:absolute;left:36px;width:1008px;top:176px;height:240px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;line-height:1.02;letter-spacing:-0.035em;text-wrap:balance}
 .text b,.text em{font-weight:inherit;font-style:normal}.text b{color:${theme.accent}}.text em{display:inline-block}
 .keys{position:absolute;left:0;width:1080px;top:1250px;display:flex;justify-content:center;gap:18px}
@@ -379,7 +379,7 @@ function main() {
     cli(['render', comp, '-o', silent, '-f', '60', '--video-frame-format', 'png', '-q', 'delivery'])
   }
   const sound = mix(dir, spec, library)
-  run('ffmpeg', ['-v', 'error', '-y', '-i', silent, ...(sound ? ['-i', sound, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '256k'] : []), '-c:v', 'copy', '-t', String(spec.length), '-movflags', '+faststart', out])
+  run('ffmpeg', ['-v', 'error', '-y', '-i', silent, ...(sound ? ['-i', sound, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '256k'] : []), ...(statSync(silent).size > 60e6 ? ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p'] : ['-c:v', 'copy']), '-t', String(spec.length), '-movflags', '+faststart', out])
   console.log([out, ...notes, ...check(out, join(work, 'sheet.jpg'))].join('\n'))
 }
 
