@@ -1,7 +1,7 @@
 {
   "name": "video-machine",
   "version": "0.1.0",
-  "description": "Makes reels and short demo videos for apps and projects.",
+  "description": "Makes reels and short demo videos: records the real product, writes the hook, adds voice, captions and music, and checks the result.",
   "author": { "name": "joezhuo2" },
   "repository": "https://github.com/joezhuo2/skills/tree/main/video-machine",
   "license": "MIT"
