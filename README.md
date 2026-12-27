@@ -30,6 +30,7 @@ settings. There are other skills that I use, but are built in into my app [nova]
 | [ai-job-application](ai-job-application/README.md) | Finds postings, scores your fit and tailors your resume | [`ai-job-application`](https://www.npmjs.com/package/ai-job-application) |
 | [premium-feel](premium-feel/README.md) | Designs pages and apps that feel premium | [`premium-feel`](https://www.npmjs.com/package/premium-feel) |
 | [linkedin-post-writer](linkedin-post-writer/README.md) | Drafts and reviews LinkedIn posts | Not on npm |
+| [video-machine](video-machine/README.md) | Makes reels and short demo videos (in progress, not installable yet) | Not on npm |
 
 ## Other cool skills
 

@@ -1,0 +1,8 @@
+{
+  "name": "video-machine",
+  "version": "0.1.0",
+  "description": "Makes reels and short demo videos for apps and projects.",
+  "author": { "name": "joezhuo2" },
+  "repository": "https://github.com/joezhuo2/skills/tree/main/video-machine",
+  "license": "MIT"
+}
