@@ -82,6 +82,7 @@ All in [`skills/video-machine`](skills/video-machine):
 | `capture.md` | Demo data, driving the app, recording |
 | `reel.mjs` | Renders, mixes and checks a video |
 | `voice.py`, `music.py` | Voice with word times, and music |
+| `web.mjs` | Records a web page or web app, frame by frame |
 | `record.ps1` | Records one window on Windows |
 
 The hook patterns come from [`study/reels.md`](study/reels.md), a log of the

@@ -14,7 +14,7 @@ The content on screen decides how the video looks, more than any effect. Before 
 ## Set up the window
 
 - **Tall:** 4:5 at 2160x2700 when the app can do it, 9:16 for a phone app or a responsive page. A tray popup or widget keeps its own shape; enlarge it with the app's zoom or the display scale so it is at least 1000 px wide.
-- **Large text:** raise the app's zoom until 25 to 40 lines fit in the height. Close side panels that the moment does not need, minimaps, blame notes and tips.
+- **Large text:** raise the app's zoom until 25 to 40 lines fit in the height. For a chart, board or map, count what a thumb-sized area shows instead: one candle, card or label must be readable. Close side panels that the moment does not need, minimaps, blame notes and tips.
 - A wide app that breaks when narrow: record it wide at 3840x2160 and use `camera` to go to the part that matters. Show the whole window for one second at most.
 - Dark or light: whichever looks better in the product, and the same in the whole video.
 - Hide notifications, update notes, account names, paths with a user name, other windows.
@@ -24,7 +24,7 @@ The content on screen decides how the video looks, more than any effect. Before 
 Do not take over the user's mouse, keyboard or open windows, and never close a program you did not start. In this order:
 
 1. **The project's own way:** a demo mode, replay file, test harness, screenshot script, preview build or command line. Search the repo for `demo`, `preview`, `capture`, `replay`, `screenshot` and its docs first.
-2. **A website or web view:** a headless browser at 1080x1920 with `deviceScaleFactor: 2` and a scripted, eased cursor. Step the page frame by frame if it can be controlled, or record the screencast at a steady rate.
+2. **A website, or an app whose interface is a web page:** `web.mjs`, below. If the page needs a backend, run its own dev build and answer the backend calls with invented data (for Tauri: `window.__TAURI_INTERNALS__.invoke`; for others: `fetch`). Work in a copy, not in the user's repo.
 3. **An app with a debugging port** (Electron, WebView2, Tauri): drive it the same way over that port.
 4. **A command line tool:** run it in a terminal window you started, with a large font and a short prompt.
 5. **Nothing else works:** say so and ask the user to let you use the desktop for a minute.
@@ -33,7 +33,33 @@ Back up any settings you must change and put them back, also when the recording 
 
 Do one action at a time with 200 to 400 ms between them, and speed it up later with `speed`. Quicker input than a person can give gets dropped. Leave a second of quiet before and after.
 
-## Record
+**What cannot be recorded** (a tray icon, a system tooltip, a phone in a hand) may be drawn as a scene, if it does exactly what the product does and the small print says that it is drawn. Never draw the product's own window.
+
+## Record a web page
+
+`web.mjs` stops the page's clock and takes every frame at its own moment, so animation is perfectly smooth on any computer. Write the takes in one file:
+
+```js
+export default {
+  search: {
+    url: 'http://localhost:5173/', w: 600, h: 750, scale: 4, len: 4,
+    clip: [24, 50, 552, 690],
+    init: 'localStorage.setItem("theme", "dark")',
+    before: async ({ page, press, wait }) => { await press('Dashboard'); await wait(500) },
+    mouse: [300, 600],
+    acts: [[0.1, 'move', 'Search', 0.4], [0.6, 'click'], [0.8, 'key', 'h'], [1.2, 'key', 'Control+k'], [2, 'wheel', 300], [3, 'js', 'go()']],
+  },
+}
+```
+
+```
+node S/web.mjs takes.mjs search rec/search.png 1.5     one picture at 1.5 s, to check first
+node S/web.mjs takes.mjs search rec/search.mp4         the take, about 10 s of work per second
+```
+
+Run it from the work folder where hyperframes is installed. A target is the text, label or title of a control, a CSS selector, or `[x, y]`. Keep the page **500 to 760 px wide at 4:5 with `scale` 3 to 4**: 1080 px makes desktop text tiny. Video elements, workers and data from the network do not follow the stopped clock.
+
+## Record a window
 
 On Windows, a window that you started, even when it is off the screen:
 
