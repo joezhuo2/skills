@@ -1,0 +1,150 @@
+---
+name: video-machine
+description: Use when making a reel, short, demo video, promo or launch clip for an app, tool, website, library or repo, mainly vertical video for Instagram Reels. Records the real product with demo data, writes the hook and script, makes voice, captions, music and sound effects, renders a finished 1080x1920 MP4 and checks it. Also for a new version of an existing reel, for hooks and scripts only, or for a post caption. Add reach or developer to choose the style.
+argument-hint: "[reach | developer] [product or repo folder] [what to show]"
+---
+
+# video-machine
+
+Makes short vertical videos that get a product seen by many people, and starred, cloned and used by the right ones.
+
+**The real product is the picture.** Words, numbers and effects only point at it. A viewer decides in one second, on a phone, often without sound. Every choice below follows from that.
+
+This file is the way of working. Read [styles.md](styles.md) before you write the script and [capture.md](capture.md) before you record.
+
+## 1. Learn the product
+
+Read its README, release notes, measurements and code until you can fill this in. Never invent a line; leave it out.
+
+- **What it is**, in words a stranger uses, without its name.
+- **What it replaces or fights**: the famous thing or the daily annoyance everybody already has an opinion on.
+- **One number** that is measured, has a source, and is easy to feel. Note its conditions and version.
+- **Three moments** where something visible happens in one or two seconds. Rank them by how good they look with no explanation.
+- **What it cannot do.** Never claim or hint at it. If viewers will ask, put it in the post caption.
+- **Look**: background, accent color and font from the product itself, its icon, its real URL.
+
+Two products must not end up with the same video. The hook, the demo content, the colors, the music mood and the order come from this list, not from the last reel.
+
+## 2. Choose the style
+
+| | **Reach** | **Developer** |
+| --- | --- | --- |
+| For | As many people as possible | People who star, clone and use it |
+| Length | 18 to 30 s | 9 to 16 s |
+| Sound | Voice, captions, music under it | Music only, cuts on the bar |
+| Text | A hook, then captions | One fixed line on top, a label per shot |
+| Ends with | The name, then "Comment WORD and I'll send you the link" | A question and the repo path |
+
+They are two videos, not one compromise. If the user names none, make both, reach first. A product that is fun to look at but hard to explain can use the developer style for everybody: that is the close-up loop in styles.md.
+
+## 3. Write the hook and the script
+
+Write **five** hooks from different patterns in styles.md, then keep the one a person who never heard of the product would stop for. Say in the report which ones you dropped.
+
+- **Second 0 is a poster.** The product is already on screen, already moving, with the hook over it in at most 7 words. No fade in, no logo, no empty background, no "introducing".
+- By second 5 the viewer knows what it is, why it is unusual and the one number.
+- By second 6 to 10 there is a promise that something better follows.
+- Then the three moments, 1 to 2.5 s each, each solving something.
+- The name comes late in a reach video. People watch to find out what it is.
+- The last line leads back into the first one, so the loop has no seam.
+- Speak like a person: short sentences, no "revolutionary", "seamless", "supercharge", "game changer". Read it aloud. One idea per line.
+- Give exact numbers on screen, rounded down when spoken ("over twelve hundred"). Small print gives the versions and conditions.
+- Joke about the problem, never about people. Compare with a rival only on something measured, in the way that is fairest to the rival.
+
+## 4. Record
+
+Follow capture.md. In short: the real app, **demo data that is itself worth watching**, a tall window, large text, 60 fps, and a still of every take checked for personal data before it is used.
+
+## 5. Put it together
+
+In a work folder outside any repo:
+
+```
+npm install hyperframes
+python -m venv .venv
+.venv/Scripts/python -m pip install kokoro-onnx soundfile numpy scipy pywhispercpp
+```
+
+(`.venv/bin/python` on macOS and Linux. ffmpeg must be installed. If the Kokoro voice is missing, `npx hyperframes tts "hello" -o x.wav` downloads it, about 350 MB; tell the user first.)
+
+Make one folder per video with a `reel.json`:
+
+```json
+{
+  "id": "name-reach",
+  "length": 24.5,
+  "theme": { "bg": "#0c1116", "ink": "#ffffff", "accent": "#8fdcf5", "font": "Inter", "mono": "JetBrains Mono" },
+  "voice": { "name": "am_michael", "speed": 1.14, "lines": [
+    { "at": 0.05, "say": "This is not a spreadsheet." },
+    { "say": "It eats twelve hundred rows a second.", "show": "It eats 1,200 rows a second." }
+  ] },
+  "music": { "mood": "drive", "drop": 4.1, "key": 45, "seed": 1 },
+  "top": [{ "at": 0, "len": 1.5, "text": "This is *NOT*\na spreadsheet." }],
+  "shots": [
+    { "at": 0, "len": 4.1, "src": "../rec/a.mkv", "from": 1, "camera": [[0, 0.5, 0.5, 1], [2.4, 0.7, 0.7, 1.6]] },
+    { "at": 4.1, "len": 2, "src": "../rec/b.mkv", "from": 3, "speed": 2, "keys": [{ "at": 0.1, "text": ["Ctrl", "K"] }], "label": "Find anything" },
+    { "at": 6.1, "len": 4, "src": "../rec/a.mkv", "end": { "name": "Name", "icon": "icon.png", "line": "One line", "url": "github.com/user/repo" } }
+  ],
+  "sounds": [{ "at": 4.04, "name": "whoosh-short", "volume": 0.3 }]
+}
+```
+
+Then, with `S` as this skill's folder:
+
+```
+.venv/Scripts/python S/voice.py <folder>     speaks the lines, prints when each starts and ends
+.venv/Scripts/python S/music.py <folder>     makes the music, prints where the bars are
+node S/reel.mjs <folder> --look              pictures of every shot in about half a minute
+node S/reel.mjs <folder>                     renders, mixes the sound, checks the result
+node S/reel.mjs <folder> --sound             only mixes the sound again
+```
+
+Order: voice first, then set `at` and `len` of each shot to the printed times, then the music with its `drop` on the biggest cut, then `--look` until every shot is right, then the full render.
+
+**Shots**
+
+| Field | Meaning |
+| --- | --- |
+| `at`, `len` | Start and length in the video, seconds. Shots must touch, with no gap. |
+| `src`, `from`, `speed` | Video or picture, where to start in it, how much faster |
+| `crop` | `[x, y, width, height]` from 0 to 1. Cuts away empty or private parts. |
+| `camera` | List of `[time in shot, x, y, zoom]`. x and y are the point to look at, 0 to 1. It drifts slowly by itself. |
+| `fit` | Shows the whole source instead of filling the tall card. Use it for wide windows that must be seen whole, for less than 2 s. |
+| `full` | Fills the whole screen. Only for sources recorded at 9:16. |
+| `keys`, `label` | Drawn keys and a short label |
+| `race` | Two counters that run at the same speed: `[{label, value, unit}, {…}]`, the rival first. `raceNote` holds the small print. |
+| `end` | Name, icon, one line, and either `url` or `comment` (the word to comment), over the running product |
+| `html`, `js` | Your own scene inside the card. `js` gets `tl` (a paused GSAP timeline), `at`, `len`, `root`. Use only transforms and opacity, no timers and no random. |
+
+Also: `top` puts a line above the card (`*word*` gets the accent color) and hides captions while it shows. `css` at the top level restyles anything. `song` uses the user's own track instead of made music. `fontFile` in `theme` loads the product's font.
+
+**Voices:** am_michael (calm, friendly), am_puck (lively), af_heart (warm), bm_george (British). **Moods:** `drive` (house, fast tools), `phonk` (dark, loud, games and speed), `lofi` (calm, notes, planners, reading), `pulse` (minimal, under a lot of talking). Choose for the product and change `key` and `seed` for every video.
+
+**Sounds:** click-soft, click, key-press, typing, pop, whoosh, whoosh-short, whoosh-cinematic, riser, impact-bass-1, impact-bass-2, chime, ping, sparkle, notification, error, glitch-1 to 3. One per event at most, quiet, a hair before the cut.
+
+## 6. Make it better before you show it
+
+Look at the pictures from `--look`, `build/first.jpg` and `build/sheet.jpg` at phone size, and at a few full-size frames. Fix everything you can answer no to:
+
+1. Would a stranger stop on the first frame alone?
+2. Is the product on screen, large, in every shot? Can you read what matters at 25% size?
+3. Does something happen in every 1.5 s? Is each shot already at its interesting part when it starts, and does it end on the result?
+4. Without sound, is the story still clear? Without picture, is it?
+5. Does every caption line up with what is said, and does no caption end on a lone small word?
+6. Nothing important in the top 170 px, the lowest 320 px, or the right 130 px below the middle: Instagram covers those.
+7. Is every claim in the README or a measurement, with conditions in small print?
+8. No personal data: names, paths with a user name, mail, tokens, chats, other windows, notifications.
+9. Is it different from the last reel in hook, content, color and music?
+10. Watch the seam: last frame, then first frame.
+
+`reel.mjs` prints a line starting with `FIX` for a wrong size, stillness, black frames, an empty first frame, or bad loudness. None may be left.
+
+You cannot hear. Say that voice and music were measured, not heard, and ask the user to listen once.
+
+## 7. Hand over
+
+Give the user the file, and for each video a post caption: first line is the hook in other words, then one honest line about a limit or a question that people will argue about, the link, and 3 to 5 exact hashtags. Do not post, push or upload without a clear yes.
+
+If the video asks for a comment, tell the user plainly that **every commenter must get the link in a message**, by hand or with an automatic reply tool that they set up themselves, and give them the text of that message with the link. If they do not want that, end on `url` or "Send this to…" instead.
+
+Tell the user what helps after posting: put the repo link in the bio, answer the first comments, and add a trending track at very low volume in Instagram.
