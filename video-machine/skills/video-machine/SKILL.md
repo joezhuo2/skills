@@ -20,7 +20,7 @@ Read its README, release notes, measurements and code until you can fill this in
 - **What it replaces or fights**: the famous thing or the daily annoyance everybody already has an opinion on.
 - **One number** that is measured, has a source, and is easy to feel. Note its conditions and version.
 - **Three moments** where something visible happens in one or two seconds. Rank them by how good they look with no explanation.
-- **What it cannot do.** Never claim or hint at it. If viewers will ask, put it in the post caption.
+- **What it cannot do.** Never claim or hint at it. If viewers will ask, put it in the pinned comment.
 - **Look**: background, accent color and font from the product itself, its icon, its real URL.
 
 Two products must not end up with the same video. The hook, the demo content, the colors, the music mood and the order come from this list, not from the last reel.
@@ -143,7 +143,14 @@ You cannot hear. Say that voice and music were measured, not heard, and ask the 
 
 ## 7. Hand over
 
-Give the user the file, and for each video a post caption: first line is the hook in other words, then one honest line about a limit or a question that people will argue about, the link, and 3 to 5 exact hashtags. Do not post, push or upload without a clear yes.
+Give the user the file, and for each video:
+
+- **A cover.** Instagram crops it to 3:4 in the profile grid, so the hook must lie between y 240 and 1680. Copy the `reel.json` to a new folder without `voice`, add `"css": ".layer,.clip{transform:translateY(110px)}"` and `"look": [0.2]`, and take the picture from `--look`.
+- **A caption of 1 or 2 short lines,** then 3 exact hashtags. Only the first line shows before "more", so it holds the hook or the request.
+- **A pinned comment** with the honest limit, asked as a question people will argue about.
+- **Alt text** in one sentence.
+
+Do not post, push or upload without a clear yes.
 
 If the video asks for a comment, tell the user plainly that **every commenter must get the link in a message**, by hand or with an automatic reply tool that they set up themselves, and give them the text of that message with the link. If they do not want that, end on `url` or "Send this to…" instead.
 
