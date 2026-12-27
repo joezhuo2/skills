@@ -13,9 +13,9 @@ const THEME = { bg: '#0d1015', ink: '#ffffff', accent: '#7fd8ff', dim: '#9aa4b2'
 const n3 = (v) => Math.round(v * 1000) / 1000
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const rich = (s) => esc(s).replace(/\*([^*]+)\*/g, '<b>$1</b>').replace(/\n/g, '<br>')
-const fit = (text, most, lines = 2) => {
+const fit = (text, most, lines = 2, wide = 980) => {
   const longest = Math.max(...text.replace(/\*/g, '').split('\n').map((l) => l.length), 1)
-  return Math.round(Math.min(most, 980 / (longest * MIDDLE), 236 / Math.max(lines, text.split('\n').length)))
+  return Math.round(Math.min(most, wide / (longest * MIDDLE), 236 / Math.max(lines, text.split('\n').length)))
 }
 
 export function groups(words) {
@@ -73,6 +73,31 @@ export function seams(spec) {
     const gap = n3(ends[i + 1] - (s.at + s.len))
     return Math.abs(gap) < 0.02 ? [] : [`FIX  shot ${i + 1} ends ${Math.abs(gap)} s ${gap > 0 ? 'before' : 'after'} ${i + 1 < shots.length ? 'the next one starts' : 'the video ends'}`]
   })
+}
+
+export function pace(spec) {
+  const out = []
+  const cuts = spec.shots.flatMap((s) => [s.at, ...(s.camera || []).slice(1).map((c) => s.at + c[0])]).filter((t) => t > 0)
+  const first = Math.min(...cuts, spec.length)
+  if (first > 2) out.push(`NOTE the picture first changes at ${n3(first)} s. Many viewers leave before 3 s, so cut or move by 2 s.`)
+  if (spec.length > 16) out.push(`NOTE ${spec.length} s is long. New accounts keep people for 3 to 5 s on average; 10 to 16 s works better.`)
+  const end = spec.shots.find((s) => s.end?.comment)
+  if (end && !(spec.ask?.at <= 7)) out.push('NOTE the request to comment only comes at the end, when most viewers are gone. Add "ask" at about 5 s.')
+  return out
+}
+
+export function coverSpec(spec) {
+  const c = spec.cover || {}
+  const shot = { ...spec.shots[c.shot || 0], at: 0 }
+  for (const k of ['end', 'label', 'keys', 'note']) delete shot[k]
+  const text = c.text || spec.top?.[0]?.text
+  if (!text) throw new Error('The cover needs "cover": {"text": "…"} or a line in "top".')
+  const theme = { ...THEME, ...spec.theme }
+  const css = `.text{left:160px;width:760px;top:436px;height:240px}.card{top:706px!important}.card.full{top:0!important}.scrim{background:linear-gradient(${theme.bg}f2 0,${theme.bg}d9 600px,${theme.bg}00 900px)}.race{left:150px;width:780px;bottom:440px}`
+  return {
+    id: 'cover', length: shot.len, theme: spec.theme, shots: [shot], look: [Math.min(c.at ?? 0.2, shot.len - 0.05)],
+    top: [{ at: 0, len: shot.len, text, size: c.size || fit(text, 128, 2, 740) }], css: `${spec.css && !spec.css.endsWith('.css') ? spec.css : ''}${css}${c.css || ''}`,
+  }
 }
 
 function run(cmd, args, quiet = true) {
@@ -207,6 +232,13 @@ function build(dir, spec, words) {
     })
   }
 
+  if (spec.ask) {
+    const last = spec.shots.find((s) => s.end)
+    clip('ask', spec.ask.at, (last ? last.at : spec.length) - spec.ask.at, 5, `<div class="chip" id="askin"><span>Comment</span> <b>${esc(spec.ask.word)}</b> <span>${esc(spec.ask.after || 'for the link')}</span></div>`)
+    pop('#askin', spec.ask.at, { y: 30 })
+    css.push('.note{top:1462px}')
+  }
+
   const heads = spec.top || []
   heads.forEach((h, i) => {
     clip(`top${i}`, h.at, h.len, 6, `<div class="text" id="top${i}in" style="font-size:${h.size || fit(h.text, 118)}px"><span>${rich(h.text)}</span></div>`)
@@ -253,6 +285,8 @@ kbd{display:block;min-width:132px;padding:26px 34px;border-radius:26px;text-alig
 .url{margin-top:44px;padding:26px 40px;border-radius:26px;font-family:"${theme.mono}",monospace;font-weight:700;background:${theme.accent};color:${theme.bg};white-space:nowrap}
 .ask{margin-top:44px;padding:24px 28px 24px 44px;border-radius:32px;font-size:64px;font-weight:800;letter-spacing:-0.03em;background:${theme.ink};color:${theme.bg};display:flex;align-items:center;gap:22px;white-space:nowrap}
 .ask b{padding:10px 30px;border-radius:20px;background:${theme.accent};color:${theme.bg}}.after{margin-top:26px;font-size:44px;font-weight:600}
+.chip{position:absolute;left:48px;top:1520px;padding:14px 26px;border-radius:24px;font-size:42px;font-weight:750;letter-spacing:-0.02em;background:${theme.ink};color:${theme.bg};display:flex;align-items:center;gap:14px;white-space:nowrap;box-shadow:0 16px 50px #000c;transform-origin:0 100%}
+.chip b{padding:6px 20px;border-radius:14px;background:${theme.accent};color:${theme.bg};font-weight:800}
 ${css.join('\n')}
 ${spec.css ? (existsSync(path(spec.css)) ? readFileSync(path(spec.css), 'utf8') : spec.css) : ''}
 </style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${spec.length}" data-width="1080" data-height="1920">
@@ -348,7 +382,7 @@ export function check(file, sheet) {
 function main() {
   const [where, mode] = process.argv.slice(2)
   if (!where) {
-    console.log('node reel.mjs <folder with reel.json> [--look | --sound]\nnode reel.mjs <video.mp4>')
+    console.log('node reel.mjs <folder with reel.json> [--look | --sound | --cover]\nnode reel.mjs <video.mp4>')
     process.exit(1)
   }
   process.env.HYPERFRAMES_NO_TELEMETRY = '1'
@@ -360,13 +394,25 @@ function main() {
   mkdirSync(work, { recursive: true })
   const pack = hyperframes(dir)
   const cli = (args) => run(process.execPath, [join(pack, 'dist', 'cli.js'), ...args])
+  if (mode === '--cover') {
+    const plan = coverSpec(spec)
+    const comp = build(dir, plan, [])
+    const said = cli(['snapshot', comp, '--at', plan.look.join(',')])
+    const sheet = said.match(/\S[^\n]*contact-sheet[-\d]*\.jpg/)?.[0]
+    const one = sheet && readdirSync(dirname(sheet)).find((f) => /^frame-00.*\.png$/.test(f))
+    if (!one) throw new Error(`No picture came out: ${said.slice(-400)}`)
+    const to = join(dir, 'cover.jpg')
+    run('ffmpeg', ['-v', 'error', '-y', '-i', join(dirname(sheet), one), '-q:v', '2', to])
+    run('ffmpeg', ['-v', 'error', '-y', '-i', to, '-vf', 'crop=814:1083:133:419,scale=264:-1', join(work, 'cover-grid.jpg')])
+    return console.log(`${to}\nin the profile grid: ${join(work, 'cover-grid.jpg')}`)
+  }
   const timed = join(work, 'words.json')
   const words = spec.voice && existsSync(timed) ? JSON.parse(readFileSync(timed, 'utf8')) : []
   if (spec.voice && !words.length) throw new Error('The voice is not made yet. Run voice.py first.')
   const library = join(pack, 'dist', 'skills', 'media-use', 'audio', 'assets', 'sfx')
   const silent = join(work, 'silent.mp4')
   const out = join(dir, `${spec.id || 'reel'}.mp4`)
-  const notes = seams(spec)
+  const notes = [...seams(spec), ...pace(spec)]
   if (mode === '--sound' && !existsSync(silent)) throw new Error('There is no picture yet. Run it once without --sound.')
   if (mode === '--sound' && words.length && statSync(timed).mtimeMs > statSync(silent).mtimeMs) notes.push('FIX  the voice is newer than the picture, so captions are at the old times. Render again without --sound.')
   if (mode !== '--sound') {

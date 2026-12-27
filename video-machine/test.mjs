@@ -1,5 +1,5 @@
 import assert from 'node:assert'
-import { frame, groups, moves, place, seams } from './skills/video-machine/reel.mjs'
+import { coverSpec, frame, groups, moves, pace, place, seams } from './skills/video-machine/reel.mjs'
 
 const speech = (text, step = 0.3) => text.split(' ').map((w, i, all) => ({ w, s: i * step, e: (i + 1) * step, end: i === all.length - 1 }))
 const text = (words) => groups(words).map((g) => g.words.map((w) => w.w).join(' '))
@@ -31,4 +31,11 @@ assert.equal(cut([0, 2.1], [2.1, 2.9]), 0)
 assert.equal(cut([2.1, 2.9], [0, 2.1]), 0)
 assert.equal(cut([0, 2], [2.5, 2.5]), 1)
 assert.equal(cut([0, 3], [2, 2]), 2)
+
+const slow = { length: 24, shots: [{ at: 0, len: 5 }, { at: 5, len: 19, end: { comment: 'X' } }] }
+assert.equal(pace(slow).length, 3)
+assert.deepEqual(pace({ length: 12, ask: { at: 5 }, shots: [{ at: 0, len: 5, camera: [[0, 0, 0, 1], [1.2, 0, 0, 2]] }, { at: 5, len: 7, end: { comment: 'X' } }] }), [])
+const cover = coverSpec({ ...slow, cover: { shot: 1, text: 'Hi' }, voice: {}, ask: { at: 5 } })
+assert.ok(cover.shots.length === 1 && cover.shots[0].at === 0 && !cover.shots[0].end && !cover.voice && !cover.ask)
+assert.throws(() => coverSpec(slow))
 console.log('ok')

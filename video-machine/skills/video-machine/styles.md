@@ -26,13 +26,13 @@ A strong hook has a known subject, a surprise, and proof in the same frame. Weak
 
 | Time | What |
 | --- | --- |
-| 0 to 1.5 s | Hook over the running product |
-| 1.5 to 4 s | Second surprise: who made it, how small, how free. The camera moves to the best looking part. |
-| 4 to 10 s | The one number, as early as the hook allows, felt and not listed: a race, a split, a stopwatch |
-| 10 to 11 s | The promise: "And it is not a toy", "The third one is the reason I switched" |
-| 11 to 17 s | Three or four moments, faster and faster, the best one last |
-| 17 to 21 s | Free, small, open source: whatever takes away the last doubt |
-| 21 to 25 s | The name, then one single request (below) |
+| 0 to 1.5 s | Hook over the running product. The race, swap or question has already started. |
+| 1.5 to 4 s | The payoff: the number lands, the ugly side becomes the good one, the answer comes |
+| 4 to 6 s | What it is, in one line. The request appears on screen. |
+| 6 to 10 s | Two or three moments, faster and faster, the best one last |
+| 10 to 14 s | Free, open source, the name, one single request (below) |
+
+A longer build-up was tried: reels of 24 and 29 s, with the first change after 4 to 5 s and the request at the end, were watched for 5 and 3 s on average and got no comments.
 
 **The request.** One only, never two:
 

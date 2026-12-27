@@ -30,10 +30,10 @@ Two products must not end up with the same video. The hook, the demo content, th
 | | **Reach** | **Developer** |
 | --- | --- | --- |
 | For | As many people as possible | People who star, clone and use it |
-| Length | 18 to 30 s | 14 to 22 s |
+| Length | 10 to 16 s | 14 to 22 s |
 | Sound | Voice, captions, music under it | The same, drier and faster: one short line per feature |
 | Text | A hook, then captions | The technical truth as the hook, then captions. A `label` only for what the voice does not say. |
-| Ends with | The name, then "Comment WORD and I'll send you the link" | A question and the repo path |
+| Ends with | The name, then "Comment WORD and I'll send you the link". The same request is on screen as a small chip from about 5 s. | A question and the repo path |
 
 They are two videos, not one compromise. If the user names none, make both, reach first. A product that is fun to look at but hard to explain can use the developer style for everybody: that is the close-up loop in styles.md.
 
@@ -42,10 +42,11 @@ They are two videos, not one compromise. If the user names none, make both, reac
 Write **five** hooks from different patterns in styles.md, then keep the one a person who never heard of the product would stop for. Say in the report which ones you dropped.
 
 - **Second 0 is a poster.** The product is already on screen, already moving, with the hook over it in at most 7 words. No fade in, no logo, no empty background, no "introducing".
-- By second 5 the viewer knows what it is and why it is unusual, and by second 10 the one number. A hook the viewer plays along with may take longer to say what it is.
-- By second 6 to 10 there is a promise that something better follows.
-- Then the three moments, 1 to 2.5 s each, each solving something.
-- The name comes late in a reach video. People watch to find out what it is.
+- **Most people are gone after 3 to 5 seconds.** So the picture changes by 1.5 s, and the payoff (the number, the before and after, the answer) is there by second 3. Nothing is saved for later.
+- By second 5 the viewer knows what it is and why it is unusual, and the request is on screen (`ask`).
+- Then two or three moments, 1 to 2 s each, each solving something. Drop the rest; they are the next reel.
+- 25 to 40 spoken words in total.
+- The name is spoken late, but the chip may show it early.
 - The last line leads back into the first one, so the loop has no seam.
 - Speak like a person: short sentences, no "revolutionary", "seamless", "supercharge", "game changer". Read it aloud. One idea per line.
 - Give exact numbers on screen, rounded down when spoken ("over twelve hundred"). Small print gives the versions and conditions.
@@ -97,6 +98,7 @@ Then, with `S` as this skill's folder:
 node S/reel.mjs <folder> --look              pictures of every shot, 1 to 2 minutes
 node S/reel.mjs <folder>                     renders, mixes the sound, checks the result
 node S/reel.mjs <folder> --sound             only mixes the sound again
+node S/reel.mjs <folder> --cover             makes cover.jpg, and shows how the profile grid crops it
 ```
 
 Order: voice first, then set `at` and `len` of each shot to the printed times, then the music with its `drop` on the biggest cut, then `--look` until every shot is right, then the full render. A changed voice needs a new full render, since the captions are in the picture.
@@ -120,6 +122,10 @@ Order: voice first, then set `at` and `len` of each shot to the printed times, t
 | `end` | Name, icon, one line, and either `url` or `comment` (the word to comment), over the running product |
 | `html`, `js` | Your own scene inside the card. `js` gets `tl` (a paused GSAP timeline), `at`, `len`, `root`. Use only transforms and opacity, no timers and no random. |
 
+**Early request:** `"ask": { "at": 5, "word": "NAME" }` shows "Comment NAME for the link" at the lower left until the end card. `after` changes the last words.
+
+**Cover:** `"cover": { "text": "Two short\nlines", "shot": 0, "at": 0.2 }` picks the shot and the second in it; `size` and `css` adjust it.
+
 Also: `top` puts a line above the card (`*word*` gets the accent color) and hides captions while it shows. `css` at the top level restyles anything. `song` uses the user's own track instead of made music. `fontFile` in `theme` loads the product's own font; the name alone is enough for common Google fonts. `look` lists the seconds for `--look`; give several for a long shot with camera moves. `musicVolume` is 0.42 under a voice. `music` also takes `bpm` and `breaks`, a list of seconds where the beat stops for a moment.
 
 **Voices:** am_michael (calm, friendly), am_puck (lively), af_heart (warm), bm_george (British). **Moods:** `drive` (house, fast tools), `phonk` (dark, loud, games and speed), `lofi` (calm, notes, planners, reading), `pulse` (minimal, under a lot of talking). Choose for the product and change `key` and `seed` for every video.
@@ -142,7 +148,7 @@ Look at the pictures from `--look`, `build/first.jpg` and `build/sheet.jpg` at p
 10. Is it different from the last reel in hook, content, color and music?
 11. Watch the seam: last frame, then first frame.
 
-`reel.mjs` prints a line starting with `FIX` for a wrong size, stillness, black frames, an empty first frame, gaps between shots, old captions, or bad loudness. None may be left.
+`reel.mjs` prints a line starting with `FIX` for a wrong size, stillness, black frames, an empty first frame, gaps between shots, old captions, or bad loudness. None may be left. A line with `NOTE` is a warning about pace: fix it or say why not.
 
 You cannot hear. Say that voice and music were measured, not heard, and ask the user to listen once.
 
@@ -150,7 +156,7 @@ You cannot hear. Say that voice and music were measured, not heard, and ask the 
 
 Give the user the file, and for each video:
 
-- **A cover.** Instagram crops it to 3:4 in the profile grid, so the hook must lie between y 240 and 1680. Copy the `reel.json` to a new folder without `voice` and `sounds` and with only the first shot, add `"css": ".layer,.clip{transform:translateY(110px)}"` and `"look": [0.2]`, and take the picture from `--look`. If the first shot is `full`, use `"css": ".text{top:270px}"` instead, since moving the picture would leave an empty band.
+- **A cover** from `--cover`. The profile grid shows only the middle, about x 135 to 945 and y 420 to 1500, so look at `build/cover-grid.jpg`: every word must be whole there, and readable at that size. At most 6 words.
 - **A caption of 1 or 2 short lines,** then 3 exact hashtags. Only the first line shows before "more", so it holds the hook or the request.
 - **A pinned comment** with the honest limit, asked as a question people will argue about.
 - **Alt text** in one sentence.
@@ -160,3 +166,5 @@ Do not post, push or upload without a clear yes.
 If the video asks for a comment, tell the user plainly that **every commenter must get the link in a message**, by hand or with an automatic reply tool that they set up themselves, and give them the text of that message with the link. If they do not want that, end on `url` or "Send this to…" instead.
 
 Tell the user what helps after posting: put the repo link in the bio, answer the first comments, and add a trending track at very low volume in Instagram.
+
+**Then learn from it.** After a day, look at views, average watch time, shares, saves, comments and new followers of each reel. Watch time says whether the first seconds work, comments and saves whether the offer does. Change one thing at a time, and do not conclude anything from fewer than about four reels. Post reels some hours apart.
