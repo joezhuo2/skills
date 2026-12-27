@@ -66,7 +66,7 @@ make a reel for the product in this repo
 | Word | You get |
 |------|---------|
 | `reach` | 18 to 30 s with voice and captions, for as many people as possible |
-| `developer` | 9 to 16 s with music only, for people who star, clone and use it |
+| `developer` | 14 to 22 s with a drier, faster voice, for people who star, clone and use it |
 
 Without a word you get both. Claude also writes the caption for the post, and
 posts nothing by itself.

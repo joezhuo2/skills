@@ -45,10 +45,11 @@ A strong hook has a known subject, a surprise, and proof in the same frame. Weak
 
 ## Developer
 
-- One fixed line on top for the whole video, saying the unusual technical truth ("zero Electron", "one binary", "no account").
-- One feature per bar of music. Each shot starts right before the result and ends on it. Label it in 1 to 4 words, as a developer would say it.
+- It has a voiceover, like reach. The first line is the unusual technical truth ("zero Electron", "one binary", "no account"), on top as the hook for the first 2 to 3 s.
+- One feature per spoken line of 2 to 6 words, said as a developer would say it. Each shot starts right before the result and ends on it.
 - Zoom in until 10 to 15 lines of content fill the card. Show the whole window once, at the start.
 - Order: the look, then the most surprising feature, then the ones they use daily, then the end. Drop features every rival has.
+- Say the biggest limit out loud near the end ("The catch?"). Developers trust it and argue about it.
 - End on a question they have an opinion on ("Would you switch?") with the repo path readable for at least 1.5 s.
 
 ## Close-up loop

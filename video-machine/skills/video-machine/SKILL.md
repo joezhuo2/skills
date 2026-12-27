@@ -30,9 +30,9 @@ Two products must not end up with the same video. The hook, the demo content, th
 | | **Reach** | **Developer** |
 | --- | --- | --- |
 | For | As many people as possible | People who star, clone and use it |
-| Length | 18 to 30 s | 9 to 16 s |
-| Sound | Voice, captions, music under it | Music only, cuts on the bar |
-| Text | A hook, then captions | One fixed line on top, a label per shot |
+| Length | 18 to 30 s | 14 to 22 s |
+| Sound | Voice, captions, music under it | The same, drier and faster: one short line per feature |
+| Text | A hook, then captions | The technical truth as the hook, then captions. A `label` only for what the voice does not say. |
 | Ends with | The name, then "Comment WORD and I'll send you the link" | A question and the repo path |
 
 They are two videos, not one compromise. If the user names none, make both, reach first. A product that is fun to look at but hard to explain can use the developer style for everybody: that is the close-up loop in styles.md.
