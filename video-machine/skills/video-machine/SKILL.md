@@ -101,7 +101,7 @@ node S/reel.mjs <folder> --sound             only mixes the sound again
 
 Order: voice first, then set `at` and `len` of each shot to the printed times, then the music with its `drop` on the biggest cut, then `--look` until every shot is right, then the full render. A changed voice needs a new full render, since the captions are in the picture.
 
-**Lines:** `say`, `show` (the caption when it is written differently), and per line `at` and `speed`. Keep lines under 3.5 words per second; short ones often need 0.85 to 0.95. Read what whisper heard: a wrong word there may be hard to understand for people too.
+**Lines:** `say`, `show` (the caption when it is written differently), and per line `at` and `speed`. Aim for 3 to 4 words per second; up to 4.5 is fine when the words are short. Short lines often need a speed of 0.85 to 0.95. Read what whisper heard: a wrong word there may be hard to understand for people too.
 
 **Shots**
 
@@ -115,7 +115,8 @@ Order: voice first, then set `at` and `len` of each shot to the printed times, t
 | `full` | Fills the whole screen. Only for sources recorded at 9:16. |
 | `keys`, `label` | Drawn keys and a short label |
 | `race` | Two counters that run at the same speed: `[{label, value, unit}, {…}]`, the rival or the product's own heavier state first. `raceNote` holds the small print. |
-| `note` | Small print over the lower part of the card: conditions, "Simulated", "Not advice" |
+| `cut` | `true` starts the shot without the small pop. Use it when the footage goes on. |
+| `note` | Small print over the lower part of the card (move it with `.note{top:…px}` in `css` when it covers the interface): conditions, "Simulated", "Not advice" |
 | `end` | Name, icon, one line, and either `url` or `comment` (the word to comment), over the running product |
 | `html`, `js` | Your own scene inside the card. `js` gets `tl` (a paused GSAP timeline), `at`, `len`, `root`. Use only transforms and opacity, no timers and no random. |
 
@@ -149,7 +150,7 @@ You cannot hear. Say that voice and music were measured, not heard, and ask the 
 
 Give the user the file, and for each video:
 
-- **A cover.** Instagram crops it to 3:4 in the profile grid, so the hook must lie between y 240 and 1680. Copy the `reel.json` to a new folder without `voice`, add `"css": ".layer,.clip{transform:translateY(110px)}"` and `"look": [0.2]`, and take the picture from `--look`. If the first shot is `full`, use `"css": ".text{top:270px}"` instead, since moving the picture would leave an empty band.
+- **A cover.** Instagram crops it to 3:4 in the profile grid, so the hook must lie between y 240 and 1680. Copy the `reel.json` to a new folder without `voice` and `sounds` and with only the first shot, add `"css": ".layer,.clip{transform:translateY(110px)}"` and `"look": [0.2]`, and take the picture from `--look`. If the first shot is `full`, use `"css": ".text{top:270px}"` instead, since moving the picture would leave an empty band.
 - **A caption of 1 or 2 short lines,** then 3 exact hashtags. Only the first line shows before "more", so it holds the hook or the request.
 - **A pinned comment** with the honest limit, asked as a question people will argue about.
 - **Alt text** in one sentence.

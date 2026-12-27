@@ -374,7 +374,11 @@ function main() {
     if (mode === '--look') {
       const at = spec.look || [0, ...spec.shots.map((s) => s.at + s.len * 0.6)]
       const said = cli(['snapshot', comp, '--at', at.map(n3).join(',')])
-      return console.log(`${notes.map((n) => `${n}\n`).join('')}Pictures at ${at.map(n3).join(', ')} s\n${(said.match(/\S[^\n]*contact-sheet[-\d]*\.jpg/g) || [said]).join('\n')}`)
+      return console.log(`${notes.map((n) => `${n}\n`).join('')}Pictures at ${at.map(n3).join(', ')} s\n${(said.match(/\S[^\n]*contact-sheet[-\d]*\.jpg/g) || []).map((f, i) => {
+        const to = join(work, `look${i || ''}.jpg`)
+        copyFileSync(f, to)
+        return `${to}\nsingle pictures: ${dirname(f)}`
+      }).join('\n') || said}`)
     }
     cli(['render', comp, '-o', silent, '-f', '60', '--video-frame-format', 'png', '-q', 'delivery'])
   }

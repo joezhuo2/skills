@@ -17,6 +17,7 @@ The content on screen decides how the video looks, more than any effect. Before 
 - **Large text:** raise the app's zoom until 25 to 40 lines fit in the height. For a chart, board or map, count what a thumb-sized area shows instead: one candle, card or label must be readable. Close side panels that the moment does not need, minimaps, blame notes and tips.
 - A wide app that breaks when narrow: record it wide at 3840x2160 and use `camera` to go to the part that matters. Show the whole window for one second at most.
 - Dark or light: whichever looks better in the product, and the same in the whole video.
+- A taskbar, dock or player bar: show it at the top if the app allows that, since Instagram covers the bottom.
 - Hide notifications, update notes, account names, paths with a user name, other windows.
 
 ## Drive it
@@ -26,8 +27,9 @@ Do not take over the user's mouse, keyboard or open windows, and never close a p
 1. **The project's own way:** a demo mode, replay file, test harness, screenshot script, preview build or command line. Search the repo for `demo`, `preview`, `capture`, `replay`, `screenshot` and its docs first.
 2. **A website, or an app whose interface is a web page:** `web.mjs`, below. If the page needs a backend, run its own dev build and answer the backend calls with invented data (for Tauri: `window.__TAURI_INTERNALS__.invoke`; for others: `fetch`). Work in a copy, not in the user's repo.
 3. **An app with a debugging port** (Electron, WebView2, Tauri): drive it the same way over that port.
-4. **A command line tool:** run it in a terminal window you started, with a large font and a short prompt.
-5. **Nothing else works:** say so and ask the user to let you use the desktop for a minute.
+4. **A native app with its own drawing tests:** let the project's harness draw the real interface to pictures, 60 for each second, with invented state. It gives the cleanest footage. Do it in a copy, and check first what a click or a build does: it may change real settings or talk to the user's running app.
+5. **A command line tool:** run it in a terminal window you started, with a large font and a short prompt.
+6. **Nothing else works:** say so and ask the user to let you use the desktop for a minute.
 
 Back up any settings you must change and put them back, also when the recording fails. Better: a separate profile folder.
 
