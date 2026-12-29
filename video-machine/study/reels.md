@@ -75,6 +75,62 @@ this list for the ID before you open a reel, and add a row for each new one.
 | [DadGOThPPFz](https://www.instagram.com/reel/DadGOThPPFz/) | sevenframesco | 3,945 / 63 | 32 s | Product film with a bar below that names its parts: hook, reveal, demo, benefit, call to action | Liked by designers, not by users of the product. |
 | [DgulRsVz0hd](https://www.instagram.com/reel/DgulRsVz0hd/) | garv_fx | 3,168 / 40 | 31 s | Same idea, wide film inside a tall frame | A wide video in a tall frame wastes two thirds of the screen. |
 
+## Studied on 2026-12-29
+
+### A screen in a room
+
+| ID | Account | Likes / comments | Length | What it does | Lesson |
+| --- | --- | --- | --- | --- | --- |
+| [DhZp_vViA-Y](https://www.instagram.com/reel/DhZp_vViA-Y/) | installember | 4,919 / 130 in 4 days | 20 s | A monitor on a desk by a night window, a before/after slider moving from the first frame, then close-ups with one-word labels. Ends on "left, or right?". No voice. | The best model for a small desktop app: a mood people want, proof in one frame, an easy question, a loop |
+| [DhXShj4tHo_](https://www.instagram.com/reel/DhXShj4tHo_/) | brodyautomates | 3,923 / 6,366 | 31 s | A filmed curved monitor with a map of agents: "The personal OS era is getting crazy", "Comment OS to get the repo" | More comments than likes: an open source repo is a strong thing to offer |
+| [DhWYkgpxA68](https://www.instagram.com/reel/DhWYkgpxA68/) | souzastoress | 16K / 516 | 24.6 s | A filmed monitor, "POV: improving my Windows", before to after | A real desk makes a plain change feel like a gift to yourself |
+| [Dg2LFMivfsb](https://www.instagram.com/reel/Dg2LFMivfsb/) | pinkeshpatel98 | 61 / 59 | 14 s | The same kind of room, but the monitor is blank and still for 2.5 s | The room alone does nothing. Something must move on frame 0. |
+| [DhOh3o_SzhF](https://www.instagram.com/reel/DhOh3o_SzhF/) | bennitka | 3,772 / 99 | 47 s | "POV: Jarvis is building…" on four monitors, then a tutorial | The room earns the first seconds of a longer lesson |
+
+### Windows looks
+
+| ID | Account | Likes / comments | Length | What it does | Lesson |
+| --- | --- | --- | --- | --- | --- |
+| [Dfy7rc0vkNt](https://www.instagram.com/reel/Dfy7rc0vkNt/) | getnotchpixel | 163K / 1,342 | 113 s | Shows the finished desktop for 3 s, then goes back to stock and gets there in 5 steps | Result first. A second copy of the reel did as well, so the topic carries it. |
+| [DhICAG5oufx](https://www.instagram.com/reel/DhICAG5oufx/) | hasib_on_ | 15K / 2,266 | 68.5 s | "Want your Windows desktop to look like this?" Rust, 2.4 MB, repo path, Comment LITE | A small size is a hook of its own |
+| [DhfdBufvPLe](https://www.instagram.com/reel/DhfdBufvPLe/) | nexttab | 560 / 253 in 1 day | 29.5 s | "New Windows taskbar. One 4 MB file.", Comment SMOOTH | One comment for every two likes |
+| [DhYTZGCMeUf](https://www.instagram.com/reel/DhYTZGCMeUf/) | ctrlz_bro | hidden | 42 s | "How does a 3-megabyte app make Windows 11 look this good?" | A nearly empty first frame wastes a good line |
+
+### Developers and agents
+
+| ID | Account | Likes / comments | Length | What it does | Lesson |
+| --- | --- | --- | --- | --- | --- |
+| [DYVZBGXxCSi](https://www.instagram.com/reel/DYVZBGXxCSi/) | cupidbity | 509K / 2,534 | 69 s | "What do you mean your love language is programming?", then builds a cute music player as a gift | People share a feeling, not a feature |
+| [DfpYhPADdFA](https://www.instagram.com/reel/DfpYhPADdFA/) | weirdkyrgyzkid | 35K / 356 | 5.9 s | One line of editor humor over one clip | Six seconds are enough for one joke |
+| [DbVwhXoAfel](https://www.instagram.com/reel/DbVwhXoAfel/) | trypitch.co | 5,272 / 282 | 56 s | A nearly still cartoon: VS Code and Vim argue about memory | The argument carries it, not the animation |
+| [DgbboeuI8SV](https://www.instagram.com/reel/DgbboeuI8SV/) | motionreel.dev | 1,304 / 701 | 30.6 s | "You wait for Claude. Your friend runs three at once." Three commands, then Comment PARALLEL | A race against a friend, and something useful to keep |
+| [DhhBNm6RfE9](https://www.instagram.com/reel/DhhBNm6RfE9/) | techwith_aira | 2,294 / 130 in 1 day | 69.5 s | "Rust is taking over your apps", rewrites of known apps one by one | Rust and known names still pull |
+| [DhiPfU-O7rq](https://www.instagram.com/reel/DhiPfU-O7rq/) | elbidigital | 9 / 4, new | 41 s | 100 AI agents as mascots | Too new to judge |
+
+### Trading
+
+| ID | Account | Likes / comments | Length | What it does | Lesson |
+| --- | --- | --- | --- | --- | --- |
+| [Dgxc1tFRnkB](https://www.instagram.com/reel/Dgxc1tFRnkB/) | artillerytrades | 24 / 13 | 35 s | Trading practice app, well made | Good videos, few likes: the topic is weak here |
+| [DhAcvH7Tegj](https://www.instagram.com/reel/DhAcvH7Tegj/) | wickfy.io | 60 / 8 | 18 s | "Duolingo but for trading" | Show such an app through a stronger topic: work, a joke, a famous thing |
+
+## Our own first four
+
+Posted on 2026-12-26 and 27 from an account without followers, read on 2026-12-29.
+A small sample: one reel each.
+
+| Hook | Length | Views | Watched on average | Likes / shares / saves |
+| --- | --- | --- | --- | --- |
+| Looks like a famous app, "This is not…" | 24.1 s | 179 | 4.6 s | 1 / 2 / 0 |
+| A universe of agents | 28.7 s | 169 | 3.1 s | 2 / 0 / 3 |
+| A new look for the desktop | 24.1 s | 153 | 3.5 s | 2 / 1 / 0 |
+| A quiz with a countdown, posted 2 minutes after another reel | 28.1 s | 58 | 1.8 s | 0 / 0 / 0 |
+
+No comments and no new followers. All views came from people who do not follow
+the account, so this is Instagram's first test audience, and nobody got as far
+as the request at the end. The famous name held people longest. The quiz asked
+for work before anybody cared.
+
 ## Found but not studied yet
 
 Instagram refused more pages on 2026-12-26 after about 40 reels in two hours, so
@@ -82,10 +138,10 @@ stop at 20 to 25 in one sitting.
 
 | ID | Account | Likes / comments | Why it is worth a look |
 | --- | --- | --- | --- |
-| [DbVwhXoAfel](https://www.instagram.com/reel/DbVwhXoAfel/) | trypitch.co | 5,277 / 282 | VS Code against Vim, "eating all your RAM" |
-| [DfpYhPADdFA](https://www.instagram.com/reel/DfpYhPADdFA/) | aikhanjum | 35K / 348 | Editor humor: "400 lines of config, gone" |
-| [DYVZBGXxCSi](https://www.instagram.com/reel/DYVZBGXxCSi/) | cupidbity | 509K / 2,534 | Cute desktop music player, biggest app reel found |
-| [DgbboeuI8SV](https://www.instagram.com/reel/DgbboeuI8SV/) | motionreel.dev | 1,299 / 698 | Running three Claude sessions at once, close to nova |
+| [DhDs-NHR9mh](https://www.instagram.com/reel/DhDs-NHR9mh/) | techow__ | 3,379 / 50 | Liquid glass on Windows |
+| [Dg2OS0XsDpO](https://www.instagram.com/reel/Dg2OS0XsDpO/) | exo.techh | 5,480 / 107 | Windows looks |
+| [DcjlHpeS2ha](https://www.instagram.com/reel/DcjlHpeS2ha/) | benevid | 1,672 / 406 | A small device that shows Claude usage |
+| [Dgge--bNoW1](https://www.instagram.com/reel/Dgge--bNoW1/) | gola.launcher | 26K / 206 | A launcher that keeps growing |
 | [DhPFEtgyhMv](https://www.instagram.com/reel/DhPFEtgyhMv/) | mann.ascends | 19K / 6,436 | Free replacements for subscriptions |
 | [DggKAa5qjjh](https://www.instagram.com/reel/DggKAa5qjjh/) | forrestpknight | 6,768 / 156 | "Literally nobody is rewriting anything in Rust", developer humor |
 | [Df2itnmhEs7](https://www.instagram.com/reel/Df2itnmhEs7/) | beker.dev | 2,431 / 850 | Repo a day series |

@@ -39,7 +39,7 @@ They are two videos, not one compromise. If the user names none, make both, reac
 
 ## 3. Write the hook and the script
 
-Write **five** hooks from different patterns in styles.md, then keep the one a person who never heard of the product would stop for. Say in the report which ones you dropped.
+Look at what people already watch about the topic, then write **five** hooks from different patterns in styles.md, then keep the one a person who never heard of the product would stop for. Say in the report which ones you dropped.
 
 - **Second 0 is a poster.** The product is already on screen, already moving, with the hook over it in at most 7 words. No fade in, no logo, no empty background, no "introducing".
 - **Most people are gone after 3 to 5 seconds.** So the picture changes by 1.5 s, and the payoff (the number, the before and after, the answer) is there by second 3. Nothing is saved for later.
@@ -118,6 +118,8 @@ Order: voice first, then set `at` and `len` of each shot to the printed times, t
 | `keys`, `label` | Drawn keys and a short label |
 | `race` | Two counters that run at the same speed: `[{label, value, unit}, {…}]`, the rival or the product's own heavier state first. In the first shot they start at 40% of the larger number, so the first frame already shows a winner. `raceNote` holds the small print. |
 | `cut` | `true` starts the shot without the small pop. Use it when the footage goes on. |
+| `split` | A before/after slider: `{ "src": "before.png", "from": 0, "x": [[0, 0.2], [1, 0.8], [2.4, 0.5]] }`. The other picture is on the left of the handle, `x` is where the handle is (0 left, 1 right) at each second. Needs no `camera`. |
+| `close` | In a reel with a room: show this shot as the large card in front of the room, not on the monitor |
 | `note` | Small print over the lower part of the card (move it with `.note{top:…px}` in `css` when it covers the interface): conditions, "Simulated", "Not advice" |
 | `end` | Name, icon, one line, and either `url` or `comment` (the word to comment), over the running product |
 | `html`, `js` | Your own scene inside the card. `js` gets `tl` (a paused GSAP timeline), `at`, `len`, `root`. Use only transforms and opacity, no timers and no random. |
@@ -125,6 +127,15 @@ Order: voice first, then set `at` and `len` of each shot to the printed times, t
 **Early request:** `"ask": { "at": 5, "word": "NAME" }` shows "Comment NAME for the link" at the lower left until the end card. `after` changes the last words.
 
 **Cover:** `"cover": { "text": "Two short\nlines", "shot": 0, "at": 0.2 }` picks the shot and the second in it; `size` and `css` adjust it.
+
+**A room:** `room.mjs` renders a desk with a monitor, window, lamp and plant, new for every reel. It needs a graphics card and about 2 minutes.
+
+```
+npm install three@0.170.0 three-mesh-bvh@0.7.8 three-gpu-pathtracer@0.0.23
+node room.mjs room.png night picture=still.png seed=3 flip=1 led=#ff9a3c samples=280
+```
+
+The looks are `night`, `dusk` and `day`; `picture` is a still of your recording, so its light falls on the desk. Try `w=540 h=960 samples=80` first. Then `"room": { "src": "room.png", "camera": [[0, 0.5, 0.5, 1], [4, 0.5, 0.45, 1.6]] }`: every shot plays on the monitor, and `camera` moves through the whole room (seconds of the video, x, y, zoom). The screen is x 76 to 1004, y 624 to 1146, so record in 16:9, at least 1920 wide. Zoom 1.6 to 2 for close views.
 
 Also: `top` puts a line above the card (`*word*` gets the accent color) and hides captions while it shows. `css` at the top level restyles anything. `song` uses the user's own track instead of made music. `fontFile` in `theme` loads the product's own font; the name alone is enough for common Google fonts. `look` lists the seconds for `--look`; give several for a long shot with camera moves. `musicVolume` is 0.42 under a voice. `music` also takes `bpm` and `breaks`, a list of seconds where the beat stops for a moment.
 
@@ -167,4 +178,4 @@ If the video asks for a comment, tell the user plainly that **every commenter mu
 
 Tell the user what helps after posting: put the repo link in the bio, answer the first comments, and add a trending track at very low volume in Instagram.
 
-**Then learn from it.** After a day, look at views, average watch time, shares, saves, comments and new followers of each reel. Watch time says whether the first seconds work, comments and saves whether the offer does. Change one thing at a time, and do not conclude anything from fewer than about four reels. Post reels some hours apart.
+**Then learn from it.** After a day, look at views, average watch time, shares, saves, comments and new followers of each reel. Watch time says whether the first seconds work, comments and saves whether the offer does. Change one thing at a time, and do not conclude anything from fewer than about four reels. Post one a day, never two within hours: of two reels posted 2 minutes apart, the second got a third of the views.

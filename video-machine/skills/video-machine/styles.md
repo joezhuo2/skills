@@ -1,6 +1,6 @@
 # Styles
 
-What about 40 studied reels that did well have in common, and what the ones that failed did. Based on likes and comments only; Instagram does not show views or followers there.
+What about 60 studied reels that did well have in common, and what the ones that failed did. Based on likes and comments only; Instagram does not show views or followers there.
 
 ## Hook patterns
 
@@ -17,10 +17,14 @@ Write five from different rows. Fill them with true things only.
 | Secret | "I found the [thing] you were not supposed to see." | Lists, hidden features, small tools |
 | Tiny and alive | No words but one line. A close-up of something charming that moves. | Widgets, pets, tray apps, players, islands |
 | Third thing | "The third thing it does you will use this week." | Goes after the hook, as the promise |
-| Your turn | "Up or down? You have 3 seconds." A guess, quiz or countdown, then the answer. | The product can show a result nobody can predict |
+| On a desk | The product on a monitor in a room people would like to sit in, already moving. One calm line. | It is visual and lives on a screen. See below. |
+| POV | "pov: you check stocks at work", the situation acted out, and the product saves it | A 6 to 10 s joke everybody has lived |
+| Your turn | "Up or down? You have 3 seconds." A guess, quiz or countdown, then the answer. | Only when viewers care already. As a first line it asks for work too early: our own try was left after 1.8 s. |
 | Would you | "Would you let [this] do [that]?" | People will argue about the answer |
 
 A strong hook has a known subject, a surprise, and proof in the same frame. Weak ones: the product's name, "check out this tool", "I built an app", a question nobody asks, a feature.
+
+**Pick the angle by what people already watch.** Before you write, look up three reels about the product's topic and compare their likes. Desktop looks, personal agent systems, famous editors and Rust get thousands; an app for practicing trades gets tens, however good the video. If the topic is weak, show the product through a stronger one: work, a joke, a look, a famous rival.
 
 ## Reach
 
@@ -36,7 +40,7 @@ A longer build-up was tried: reels of 24 and 29 s, with the first change after 4
 
 **The request.** One only, never two:
 
-- **"Comment WORD and I'll send you the link"** is the default. Comments tell Instagram that people care, so it shows the reel to more of them, and a link in a message can be tapped while one in a video or caption cannot. In the study such reels had up to one comment for every two likes. The word is the product's name or something short and fun. It only works if somebody really sends the links.
+- **"Comment WORD and I'll send you the link"** is the default. Comments tell Instagram that people care, so it shows the reel to more of them, and a link in a message can be tapped while one in a video or caption cannot. In the study such reels had one comment for every two likes, and one that offered an open source repo had more comments than likes. The word is the product's name or something short and fun. It only works if somebody really sends the links.
 - **"Send this to the friend who…"** when nobody can answer comments, or when the joke is about a person.
 - **A question** when people will argue about it.
 
@@ -57,11 +61,23 @@ A longer build-up was tried: reels of 24 and 29 s, with the first change after 4
 
 For small, charming or visual things. 7 to 12 s, no voice. One line of text on top that names the feeling or the situation, the real thing below at very large zoom, reacting to something every 1 to 2 s. The name appears only at the end. The last frame is the first frame.
 
+## On a desk
+
+For anything on a computer screen that is nice to look at: a monitor in a room, made with `room.mjs` (see SKILL.md). 9 to 14 s, often without a voice.
+
+1. The wide view first, with the picture on the screen **already moving**: a slider, a cursor, a live scene. A still or blank monitor lost everybody, in the same kind of room.
+2. Then the camera goes into the screen for two or three moments of 1.3 to 2 s, with a line of two or three words each: "your music.", "your mail."
+3. Back to the wide view for the name, the request and an easy question: "left or right?". End as it began, so that it loops.
+
+- Text on the screen is small in the wide view, so the line above must carry the story there. Read the interface only in the close views.
+- Choose the hour, the colors and the side of the lamp for the product, and never the same room twice in a row.
+- For a before and after, both sides show the same screen at the same moment. Draw the old side yourself if you must, and say so in small print.
+
 ## What failed
 
 - Words only, or drawn blocks and bars instead of the app: 24 to 364 likes, even with a good topic. Numbers may lie on top of the running product, never replace it.
 - A first second that is empty, dark, a logo, a keyboard or a fade in.
-- A wide video in the middle of a tall frame: two thirds of the screen is wasted.
+- A wide video in the middle of an empty tall frame: two thirds of the screen is wasted. In a room it works, because the room is part of the picture.
 - A polished launch film with abstract shapes: designers like it, users do not come.
 - A whole window at normal text size: nobody can read it.
 - Two ideas in one video.
