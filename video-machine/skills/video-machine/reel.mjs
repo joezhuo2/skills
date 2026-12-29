@@ -87,7 +87,7 @@ export function seams(spec) {
 
 export function pace(spec) {
   const out = []
-  const cuts = spec.shots.flatMap((s) => [s.at, ...[...(s.camera || []), ...(s.split?.x || [])].filter((c) => c[0] > 0).map((c) => s.at + c[0])]).filter((t) => t > 0)
+  const cuts = spec.shots.flatMap((s) => [s.at, ...[...(s.camera || []), ...(s.split?.x || [])].filter((c) => c[0] > 0).map((c) => s.at + c[0])]).concat((spec.room?.camera || []).map((c) => c[0])).filter((t) => t > 0)
   const first = Math.min(...cuts, spec.length)
   if (first > 2) out.push(`NOTE the picture first changes at ${n3(first)} s. Many viewers leave before 3 s, so cut or move by 2 s.`)
   if (spec.length > 16) out.push(`NOTE ${spec.length} s is long. New accounts keep people for 3 to 5 s on average; 10 to 16 s works better.`)
@@ -284,7 +284,10 @@ function build(dir, spec, words) {
     clip(`top${i}`, h.at, h.len, 6, `<div class="text" id="top${i}in" style="font-size:${h.size || fit(h.text, 118)}px"><span>${rich(h.text)}</span></div>`)
     if (h.at > 0) pop(`#top${i}in`, h.at)
   })
-  groups(words).filter((g) => !heads.some((h) => g.from < h.at + h.len - 0.05 && g.to > h.at + 0.05)).forEach((g, i) => {
+  const names = spec.room ? spec.shots.filter((x) => x.end) : []
+  const said = groups(words).filter((g) => !names.some((e) => g.from > e.at - 0.2 && g.from < e.at + e.len))
+  for (const g of said) for (const e of names) if (g.from < e.at) g.to = Math.min(g.to, e.at)
+  said.filter((g) => !heads.some((h) => g.from < h.at + h.len - 0.05 && g.to > h.at + 0.05)).forEach((g, i) => {
     const text = g.words.map((w) => w.w).join(' ')
     clip(`cap${i}`, g.from, Math.max(0.1, g.to - g.from), 7, `<div class="text" id="cap${i}in" style="font-size:${fit(text, 104, 1)}px"><span>${g.words.map((w, j) => `<em id="w${i}_${j}">${esc(w.w)}</em>`).join(' ')}</span></div>`)
     js.push(`tl.fromTo("#cap${i}in",{scale:0.88,y:12},{scale:1,y:0,duration:0.14,ease:"back.out(2.2)"},${n3(g.from)});`)
@@ -334,7 +337,7 @@ kbd{display:block;min-width:132px;padding:26px 34px;border-radius:26px;text-alig
 .chip b{padding:6px 20px;border-radius:14px;background:${theme.accent};color:${theme.bg};font-weight:800}
 ${css.join('\n')}
 ${spec.css ? (existsSync(path(spec.css)) ? readFileSync(path(spec.css), 'utf8') : spec.css) : ''}
-${spec.room ? `.text{top:300px;height:270px}.end{top:176px}.icon{width:150px;height:150px}.name{font-size:120px}.line{font-size:42px}.ask{position:absolute;margin:0;top:1090px}.after{position:absolute;margin:0;top:1236px;text-shadow:0 2px 12px ${theme.bg}}.keys{top:1236px}.chip{top:1390px;left:0;right:0;margin:auto;width:max-content;font-size:50px;padding:20px 32px}.note{left:60px;width:960px;top:1520px!important;text-align:center}` : ''}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${spec.length}" data-width="1080" data-height="1920">
+${spec.room ? `.text{top:300px;height:270px}.end{top:176px}.icon{width:150px;height:150px}.name{font-size:120px}.line{font-size:42px}.ask{position:absolute;margin:0;top:1090px}.after{position:absolute;margin:0;top:1262px;text-shadow:0 2px 12px ${theme.bg}}.keys{top:1196px}.chip{top:1390px;left:0;right:0;margin:auto;width:max-content;font-size:50px;padding:20px 32px}.note{left:60px;width:960px;top:1520px!important;text-align:center}` : ''}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${spec.length}" data-width="1080" data-height="1920">
 ${spec.room ? `<div id="set">${set.join('\n')}</div><div class="shade"></div>` : '<div id="glow"></div><div id="floor"></div>'}
 ${html.join('\n')}
 </div><script>

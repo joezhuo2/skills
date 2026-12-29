@@ -1,3 +1,4 @@
+import { spawnSync } from 'node:child_process'
 import { createServer } from 'node:http'
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { homedir } from 'node:os'
@@ -149,7 +150,7 @@ async function main() {
     r.writeHead(200, { 'content-type': types[extname(file)] || 'application/octet-stream' }).end(readFileSync(file))
   }).listen(0, '127.0.0.1')
   await new Promise((r) => server.once('listening', r))
-  const browser = await puppeteer.launch({ protocolTimeout: 600000, executablePath: chrome(), args: ['--use-angle=gl', '--enable-gpu', '--ignore-gpu-blocklist', '--force-color-profile=srgb'].slice(process.platform === 'win32' ? 0 : 1), defaultViewport: { width: o.w, height: o.h }, protocolTimeout: 120000 })
+  const browser = await puppeteer.launch({ executablePath: chrome(), args: ['--use-angle=gl', '--enable-gpu', '--ignore-gpu-blocklist', '--force-color-profile=srgb'].slice(process.platform === 'win32' ? 0 : 1), defaultViewport: { width: o.w, height: o.h }, protocolTimeout: 600000 })
   try {
     const page = await browser.newPage()
     page.on('pageerror', (e) => console.log(e.message.slice(0, 400)))
@@ -158,7 +159,12 @@ async function main() {
     await page.waitForFunction('window.ready', { timeout: 40000 })
     let done = 0
     for (let i = 0; i < 90 && done < o.samples; i++) done = await page.evaluate('go(4000)')
-    writeFileSync(out, Buffer.from((await page.evaluate('shot()')).split(',')[1], 'base64'))
+    const grainy = Buffer.from((await page.evaluate('shot()')).split(',')[1], 'base64')
+    const clean = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', '-', '-vf', 'median=radius=1,nlmeans=s=5:p=5:r=11', out], { input: grainy })
+    if (clean.status !== 0) {
+      writeFileSync(out, grainy)
+      console.log('NOTE ffmpeg could not clean the picture, so it has some grain.')
+    }
     const b = screenBox(o.aspect)
     console.log(`${resolve(out)}\n${Math.round(done)} samples, screen at x ${Math.round(b.x)}, y ${Math.round(b.y)}, ${Math.round(b.w)} by ${Math.round(b.h)}`)
   } finally {
