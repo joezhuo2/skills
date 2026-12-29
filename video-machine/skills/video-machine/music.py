@@ -106,7 +106,7 @@ def compose(length, mood="drive", bpm=None, key=45, drop=None, breaks=(), seed=1
                 f = pitch(chord[0] - 24 if chord[0] > 52 else chord[0] - 12)
                 x = np.tanh((np.sin(2 * np.pi * f * t) + 0.45 * np.sign(np.sin(2 * np.pi * f * t))) * (3.5 if mood == "phonk" else 1.3))
                 put(out, at, cut(x, 900 if mood == "phonk" else 600, "low") * np.minimum(1, t / 0.004) * np.minimum(1, (t[-1] - t) / 0.02), 0.2)
-            if s in m["kick"] and (full or (b >= first - 1 and s % 8 == 0)) and (not rest or s == 0):
+            if at >= 0 and s in m["kick"] and (full or (b >= first - 1 and s % 8 == 0)) and (not rest or s == 0):
                 put(drums, at, drumkick, 0.55 if full else 0.25)
                 i = int(at * SR)
                 dip = 1 - 0.6 * np.exp(-span(0.3) / 0.09)

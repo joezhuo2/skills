@@ -149,7 +149,7 @@ async function main() {
     r.writeHead(200, { 'content-type': types[extname(file)] || 'application/octet-stream' }).end(readFileSync(file))
   }).listen(0, '127.0.0.1')
   await new Promise((r) => server.once('listening', r))
-  const browser = await puppeteer.launch({ executablePath: chrome(), args: ['--use-angle=gl', '--enable-gpu', '--ignore-gpu-blocklist', '--force-color-profile=srgb'].slice(process.platform === 'win32' ? 0 : 1), defaultViewport: { width: o.w, height: o.h }, protocolTimeout: 120000 })
+  const browser = await puppeteer.launch({ protocolTimeout: 600000, executablePath: chrome(), args: ['--use-angle=gl', '--enable-gpu', '--ignore-gpu-blocklist', '--force-color-profile=srgb'].slice(process.platform === 'win32' ? 0 : 1), defaultViewport: { width: o.w, height: o.h }, protocolTimeout: 120000 })
   try {
     const page = await browser.newPage()
     page.on('pageerror', (e) => console.log(e.message.slice(0, 400)))
