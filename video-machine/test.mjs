@@ -1,5 +1,6 @@
 import assert from 'node:assert'
-import { coverSpec, frame, groups, moves, pace, place, seams } from './skills/video-machine/reel.mjs'
+import { coverSpec, frame, groups, moves, pace, place, seams, slide } from './skills/video-machine/reel.mjs'
+import { screenBox } from './skills/video-machine/room.mjs'
 
 const speech = (text, step = 0.3) => text.split(' ').map((w, i, all) => ({ w, s: i * step, e: (i + 1) * step, end: i === all.length - 1 }))
 const text = (words) => groups(words).map((g) => g.words.map((w) => w.w).join(' '))
@@ -38,4 +39,17 @@ assert.deepEqual(pace({ length: 12, ask: { at: 5 }, shots: [{ at: 0, len: 5, cam
 const cover = coverSpec({ ...slow, cover: { shot: 1, text: 'Hi' }, voice: {}, ask: { at: 5 } })
 assert.ok(cover.shots.length === 1 && cover.shots[0].at === 0 && !cover.shots[0].end && !cover.voice && !cover.ask)
 assert.throws(() => coverSpec(slow))
+
+const screen = screenBox()
+assert.ok(screen.x > 0 && screen.x + screen.w < 1080 && Math.abs(screen.w / screen.h - 16 / 9) < 0.01)
+assert.deepEqual(frame({}, 0.8, {}), screen)
+assert.deepEqual(frame({ close: true }, 1.78, {}), frame({}, 1.78))
+for (const [i, m] of slide({ w: 900 }, [[0, 0.3], [2, 0.9]]).entries()) {
+  assert.equal(m.half + m.back, 0, 'the second picture stays still')
+  assert.equal(m.half + 900, m.edge, 'the handle sits on the seam')
+  assert.deepEqual([m.at, m.len], i ? [0, 2] : [0, 0])
+}
+assert.ok(!pace({ length: 9, shots: [{ at: 0, len: 9, split: { x: [[0, 0.3], [1.5, 0.9]] } }] }).some((n) => n.includes('first changes')))
+const roomCover = coverSpec({ length: 9, room: { src: 'r.png', camera: [[0, 0.5, 0.45, 1.1], [3, 0.5, 0.5, 1]] }, top: [{ text: 'Hi' }], shots: [{ at: 0, len: 9 }] })
+assert.deepEqual(roomCover.room, { src: 'r.png', camera: [[0, 0.5, 0.45, 1.1]] })
 console.log('ok')

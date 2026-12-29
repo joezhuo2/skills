@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { basename, dirname, extname, isAbsolute, join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
+import { screenBox } from './room.mjs'
 
 const WIDE = 1080
 const HIGH = 1920
@@ -59,11 +60,20 @@ export function moves(card, aspect, camera, len) {
   return out
 }
 
-export function frame(shot, aspect) {
+export function frame(shot, aspect, room) {
+  if (room && !shot.close) return screenBox(room.aspect)
   if (shot.full) return { x: 0, y: 0, w: WIDE, h: HIGH }
   const h = shot.fit ? Math.min(CARD.h, CARD.w / aspect) : CARD.h
   const w = aspect < 0.72 || shot.fit ? Math.min(CARD.w, h * aspect) : CARD.w
   return { x: Math.round((WIDE - w) / 2), y: Math.round(CARD.y + (CARD.h - h) * 0.4), w: Math.round(w), h: Math.round(h) }
+}
+
+export function slide(box, keys) {
+  const to = (x) => n3((x - 1) * box.w)
+  return keys.map(([at, x], i) => {
+    const from = i ? keys[i - 1][0] : at
+    return { at: from, len: n3(at - from), half: to(x), back: n3(-to(x)), edge: n3(x * box.w) }
+  })
 }
 
 export function seams(spec) {
@@ -77,7 +87,7 @@ export function seams(spec) {
 
 export function pace(spec) {
   const out = []
-  const cuts = spec.shots.flatMap((s) => [s.at, ...(s.camera || []).slice(1).map((c) => s.at + c[0])]).filter((t) => t > 0)
+  const cuts = spec.shots.flatMap((s) => [s.at, ...[...(s.camera || []), ...(s.split?.x || [])].filter((c) => c[0] > 0).map((c) => s.at + c[0])]).filter((t) => t > 0)
   const first = Math.min(...cuts, spec.length)
   if (first > 2) out.push(`NOTE the picture first changes at ${n3(first)} s. Many viewers leave before 3 s, so cut or move by 2 s.`)
   if (spec.length > 16) out.push(`NOTE ${spec.length} s is long. New accounts keep people for 3 to 5 s on average; 10 to 16 s works better.`)
@@ -94,6 +104,13 @@ export function coverSpec(spec) {
   if (!text) throw new Error('The cover needs "cover": {"text": "…"} or a line in "top".')
   const theme = { ...THEME, ...spec.theme }
   const css = `.text{left:160px;width:760px;top:436px;height:240px}.card{top:706px!important}.card.full{top:0!important}.scrim{background:linear-gradient(${theme.bg}f2 0,${theme.bg}d9 600px,${theme.bg}00 900px)}.race{left:150px;width:780px;bottom:440px}`
+  if (spec.room) {
+    const zoom = spec.room.camera?.[0] || [0, 0.5, 0.5, 1]
+    return {
+      id: 'cover', length: shot.len, theme: spec.theme, room: { ...spec.room, camera: [[0, ...zoom.slice(1)]] }, shots: [shot], look: [Math.min(c.at ?? 0.2, shot.len - 0.05)],
+      top: [{ at: 0, len: shot.len, text, size: c.size || fit(text, 88, 2, 740) }], css: `${spec.css && !spec.css.endsWith('.css') ? spec.css : ''}.text{left:150px;width:780px;top:424px;height:196px}${c.css || ''}`,
+    }
+  }
   return {
     id: 'cover', length: shot.len, theme: spec.theme, shots: [shot], look: [Math.min(c.at ?? 0.2, shot.len - 0.05)],
     top: [{ at: 0, len: shot.len, text, size: c.size || fit(text, 128, 2, 740) }], css: `${spec.css && !spec.css.endsWith('.css') ? spec.css : ''}${css}${c.css || ''}`,
@@ -167,27 +184,48 @@ function build(dir, spec, words) {
     css.push(`@font-face{font-family:"${theme.font}";src:url("assets/${name}");font-weight:100 900}`)
   }
 
+  const set = []
+  if (spec.room) {
+    const name = `room${extname(spec.room.src)}`
+    copyFileSync(path(spec.room.src), join(assets, name))
+    set.push(`<img src="assets/${name}">`)
+    for (const m of moves({ w: WIDE, h: HIGH }, WIDE / HIGH, spec.room.camera || [[0, 0.5, 0.5, 1]], spec.length)) {
+      if (m.set) act('set', '#set', 0, m.set)
+      else act('to', '#set', m.at, { ...m.to, duration: n3(m.len), ease: m.ease })
+    }
+  }
+
   spec.shots.forEach((shot, i) => {
     const media = shot.src ? footage(shot, i, assets, path) : null
-    const box = frame(shot, media ? media.aspect : 0.8)
+    const box = frame(shot, media ? media.aspect : 0.8, spec.room)
+    const onScreen = spec.room && !shot.close
+    const flat = (onScreen || shot.split) && !shot.camera
+    const old = shot.split ? footage({ ...shot.split, len: shot.len }, `${i}b`, assets, path) : null
     const base = media && Math.max(box.w, box.h * media.aspect)
     const hug = `width:${media ? n3(base) : box.w}px;height:${media ? n3(base / media.aspect) : box.h}px`
     const time = `data-start="${n3(shot.at)}" data-duration="${n3(shot.len)}" data-track-index="1"`
-    const inner = media
-      ? `<div class="cam" id="cam${i}" style="${hug}">${media.still ? `<img src="${media.name}">` : `<video id="v${i}" src="${media.name}" muted playsinline ${time} data-media-start="0"></video>`}</div>`
+    const picture = (m, id) => (m.still ? `<img src="${m.name}">` : `<video id="${id}" src="${m.name}" muted playsinline ${time} data-media-start="0"></video>`)
+    const inner = media && flat ? `<div class="flat">${picture(media, `v${i}`)}</div>` : media
+      ? `<div class="cam" id="cam${i}" style="${hug}">${picture(media, `v${i}`)}</div>`
       : ''
     const extra = shot.html ? `<div class="own" id="own${i}">${existsSync(path(shot.html)) ? readFileSync(path(shot.html), 'utf8') : shot.html}</div>` : ''
-    const veil = shot.end ? '<div class="veil"></div>' : shot.full ? '<div class="scrim"></div>' : ''
-    html.push(`<div class="layer" id="shot${i}"><div class="card${shot.full ? ' full' : ''}" id="card${i}" style="left:${box.x}px;top:${box.y}px;width:${box.w}px;height:${box.h}px">${inner}${extra}${veil}</div></div>`)
+    const swap = old ? `<div class="half" id="half${i}"><div class="flat" id="back${i}">${picture(old, `o${i}`)}</div></div><div class="edge" id="edge${i}"><i></i></div>` : ''
+    const veil = onScreen ? '' : shot.end ? '<div class="veil"></div>' : shot.full ? '<div class="scrim"></div>' : ''
+    ;(onScreen ? set : html).push(`<div class="layer" id="shot${i}">${spec.room && shot.close ? '<div class="dim"></div>' : ''}<div class="card${onScreen ? ' screen' : shot.full ? ' full' : ''}" id="card${i}" style="left:${box.x}px;top:${box.y}px;width:${box.w}px;height:${box.h}px">${inner}${swap}${extra}${veil}</div></div>`)
     if (shot.at > 0) act('set', `#shot${i}`, shot.at, { visibility: 'visible' })
     if (shot.at + shot.len < spec.length - 0.01) act('set', `#shot${i}`, shot.at + shot.len, { visibility: 'hidden' })
-    if (media) {
+    if (old) {
+      for (const [k, m] of slide(box, shot.split.x || [[0, 0.5]]).entries()) {
+        for (const [part, x] of [['half', m.half], ['back', m.back], ['edge', m.edge]]) act(k ? 'to' : 'set', `#${part}${i}`, shot.at + m.at, k ? { x, duration: m.len, ease: 'power2.inOut' } : { x })
+      }
+    }
+    if (media && !flat) {
       for (const m of moves(box, media.aspect, shot.camera || [[0, 0.5, 0.5, 1]], shot.len)) {
         if (m.set) act('set', `#cam${i}`, shot.at, m.set)
         else act('to', `#cam${i}`, shot.at + m.at, { ...m.to, duration: n3(m.len), ease: m.ease })
       }
     }
-    if (i > 0 && !shot.cut) js.push(`tl.fromTo("#card${i}",{scale:0.955,y:26},{scale:1,y:0,duration:0.26,ease:"power3.out"},${n3(shot.at)});`)
+    if (i > 0 && !shot.cut && !onScreen) js.push(`tl.fromTo("#card${i}",{scale:0.955,y:26},{scale:1,y:0,duration:0.26,ease:"power3.out"},${n3(shot.at)});`)
     if (shot.js) js.push(`(function(tl,at,len,root){${existsSync(path(shot.js)) ? readFileSync(path(shot.js), 'utf8') : shot.js}})(tl,${n3(shot.at)},${n3(shot.len)},document.getElementById("own${i}"));`)
 
     ;(shot.keys || []).forEach((k, j) => {
@@ -266,6 +304,11 @@ function build(dir, spec, words) {
 .card{position:absolute;overflow:hidden;border-radius:36px;background:#0006;box-shadow:0 0 0 2px #ffffff24,0 40px 90px #000a}
 .card.full{border-radius:0;box-shadow:none}
 .cam{position:absolute;left:0;top:0;transform-origin:0 0}.cam>*{position:absolute;inset:0;width:100%;height:100%;display:block}
+.flat{position:absolute;inset:0}.flat>*{width:100%;height:100%;object-fit:cover;display:block}.half{position:absolute;inset:0;overflow:hidden}
+.edge{position:absolute;left:-2px;top:0;width:4px;height:100%;background:#fff;box-shadow:0 0 18px #0009}.edge i{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff;box-shadow:0 4px 16px #0008}
+.edge i::before,.edge i::after{content:"";position:absolute;top:16px;border:7px solid #0000}.edge i::before{left:3px;border-right-color:#222}.edge i::after{right:3px;border-left-color:#222}
+.card.screen{border-radius:2px;box-shadow:none;background:#000}#set{position:absolute;inset:0;transform-origin:0 0}#set>img{position:absolute;width:100%;height:100%}.dim{position:absolute;inset:0;background:${theme.bg}cc}
+.shade{position:absolute;inset:0;background:linear-gradient(${theme.bg}d9 0,${theme.bg}99 420px,${theme.bg}00 660px)}
 .own{position:absolute;inset:0}.veil{position:absolute;inset:0;background:${theme.bg}db}
 .scrim{position:absolute;inset:0;background:linear-gradient(${theme.bg}e6 0,${theme.bg}99 380px,${theme.bg}00 520px)}
 .text{position:absolute;left:36px;width:1008px;top:176px;height:240px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;line-height:1.02;letter-spacing:-0.035em;text-wrap:balance}
@@ -291,13 +334,13 @@ kbd{display:block;min-width:132px;padding:26px 34px;border-radius:26px;text-alig
 .chip b{padding:6px 20px;border-radius:14px;background:${theme.accent};color:${theme.bg};font-weight:800}
 ${css.join('\n')}
 ${spec.css ? (existsSync(path(spec.css)) ? readFileSync(path(spec.css), 'utf8') : spec.css) : ''}
-</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${spec.length}" data-width="1080" data-height="1920">
-<div id="glow"></div><div id="floor"></div>
+${spec.room ? `.text{top:300px;height:270px}.end{top:176px}.icon{width:150px;height:150px}.name{font-size:120px}.line{font-size:42px}.ask{position:absolute;margin:0;top:1090px}.after{position:absolute;margin:0;top:1236px;text-shadow:0 2px 12px ${theme.bg}}.keys{top:1236px}` : ''}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${spec.length}" data-width="1080" data-height="1920">
+${spec.room ? `<div id="set">${set.join('\n')}</div><div class="shade"></div>` : '<div id="glow"></div><div id="floor"></div>'}
 ${html.join('\n')}
 </div><script>
 window.__timelines=window.__timelines||{};
 const tl=gsap.timeline({paused:true});
-tl.fromTo("#glow",{x:-160},{x:160,duration:${spec.length / 2},ease:"sine.inOut",yoyo:true,repeat:1},0);
+${spec.room ? '' : `tl.fromTo("#glow",{x:-160},{x:160,duration:${spec.length / 2},ease:"sine.inOut",yoyo:true,repeat:1},0);`}
 ${js.join('\n')}
 window.__timelines["main"]=tl;
 </script></body></html>`
