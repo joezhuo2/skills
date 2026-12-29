@@ -71,7 +71,7 @@ powershell -File S/record.ps1 -ProcessId <id> -Out rec/name.mkv -Seconds 9 [-W 2
 
 `-Hide` moves the window past the left edge of the screen first, so the user is not disturbed. Many apps still take the keyboard once when they start: warn the user, or start them minimized if the app can do that and restore it off the screen.
 
-If it says that the window sent no pictures though it is open, that app cannot be recorded this way at the moment. Take pictures of the window with `PrintWindow` (flag 2) in a loop instead, about 13 to 20 per second at 1440p: enough for typing and clicks, not for smooth animation.
+If it says that the window sent no pictures though it is open, that app cannot be recorded this way at the moment. Take pictures of the window with `PrintWindow` (flag 2) in a loop instead, about 13 to 20 per second at 1440p: enough for typing and clicks, not for smooth animation. Such a picture can catch the app halfway through drawing, so look at frames next to each other and repeat the last whole one in place of a broken one.
 
 It asks the window to draw all the time and prints how many **different** frames it got. Compare that with what you saw: animation should give 40 or more per second, typing and clicks 5 to 30 in total. **One different frame means that the app is stuck or nothing happened**, so the take is useless. The window must be open and not minimized.
 

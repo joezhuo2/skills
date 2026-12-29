@@ -336,8 +336,8 @@ kbd{display:block;min-width:132px;padding:26px 34px;border-radius:26px;text-alig
 .chip{position:absolute;left:48px;top:1520px;padding:14px 26px;border-radius:24px;font-size:42px;font-weight:750;letter-spacing:-0.02em;background:${theme.ink};color:${theme.bg};display:flex;align-items:center;gap:14px;white-space:nowrap;box-shadow:0 16px 50px #000c;transform-origin:0 100%}
 .chip b{padding:6px 20px;border-radius:14px;background:${theme.accent};color:${theme.bg};font-weight:800}
 ${css.join('\n')}
-${spec.css ? (existsSync(path(spec.css)) ? readFileSync(path(spec.css), 'utf8') : spec.css) : ''}
-${spec.room ? `.text{top:300px;height:270px}.end{top:176px}.icon{width:150px;height:150px}.name{font-size:120px}.line{font-size:42px}.ask{position:absolute;margin:0;top:1090px}.after{position:absolute;margin:0;top:1262px;text-shadow:0 2px 12px ${theme.bg}}.keys{top:1196px}.chip{top:1390px;left:0;right:0;margin:auto;width:max-content;font-size:50px;padding:20px 32px}.note{left:60px;width:960px;top:1520px!important;text-align:center}` : ''}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${spec.length}" data-width="1080" data-height="1920">
+${spec.room ? `.text{top:300px;height:270px}.end{top:176px}.icon{width:150px;height:150px}.name{font-size:120px}.line{font-size:42px}.ask{position:absolute;margin:0;top:1090px}.after{position:absolute;margin:0;top:1262px;text-shadow:0 2px 12px ${theme.bg}}.keys{top:1196px}.chip{top:1390px;left:0;right:0;margin:auto;width:max-content;font-size:50px;padding:20px 32px}.note{left:60px;width:960px;top:1520px!important;text-align:center}` : ''}
+${spec.css ? (existsSync(path(spec.css)) ? readFileSync(path(spec.css), 'utf8') : spec.css) : ''}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${spec.length}" data-width="1080" data-height="1920">
 ${spec.room ? `<div id="set">${set.join('\n')}</div><div class="shade"></div>` : '<div id="glow"></div><div id="floor"></div>'}
 ${html.join('\n')}
 </div><script>
