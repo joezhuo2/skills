@@ -37,10 +37,15 @@ Run these inside Claude Code, then restart it:
 
 - **Idea first.** A hook has to pass five checks, such as "why should I care?",
   before its wording is polished.
-- **Three hooks.** You get the draft with the strongest hook in place, plus two
-  others in different shapes.
+- **One line hooks.** You get the draft with the strongest hook in place, plus
+  two others in different shapes. The hook is meant to be all people see before
+  the "...".
+- **A strong second line.** The first line after the click raises the stakes
+  instead of explaining a term.
 - **Flow check.** Each section answers the question the last one raised, then
   raises the next.
+- **Worth saving or sharing.** Every post gives readers something to reuse or a
+  reason to send it to someone, and never asks for it.
 - **Made for phones.** No block runs past four lines on a narrow screen.
 - **True to what happened.** It asks for missing facts, marks guesses as
   guesses, and never inflates a number.
