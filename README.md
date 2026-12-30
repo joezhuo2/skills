@@ -29,7 +29,7 @@ settings. There are other skills that I use, but are built in into my app [nova]
 | [auto-context](auto-context/README.md) | Keeps tool output out of the context window | [`@crystalflux/auto-context`](https://www.npmjs.com/package/@crystalflux/auto-context) |
 | [ai-job-application](ai-job-application/README.md) | Finds postings, scores your fit and tailors your resume | [`ai-job-application`](https://www.npmjs.com/package/ai-job-application) |
 | [premium-feel](premium-feel/README.md) | Designs pages and apps that feel premium | [`premium-feel`](https://www.npmjs.com/package/premium-feel) |
-| [linkedin-post-writer](linkedin-post-writer/README.md) | Drafts and reviews LinkedIn posts | Not on npm |
+| [linkedin-post-writer](linkedin-post-writer/README.md) | Drafts and reviews LinkedIn posts | [`linkedin-post-writer`](https://www.npmjs.com/package/linkedin-post-writer) |
 | [video-machine](video-machine/README.md) | Records your app and makes a finished reel | Not on npm |
 
 ## Other cool skills

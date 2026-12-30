@@ -1,6 +1,8 @@
 <h1 align="center">linkedin-post-writer</h1>
 
 <p align="center">
+  <a href="https://www.npmjs.com/package/linkedin-post-writer"><img src="https://img.shields.io/npm/v/linkedin-post-writer?logo=npm&color=orange" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/linkedin-post-writer"><img src="https://img.shields.io/npm/dt/linkedin-post-writer?logo=npm&color=blue" alt="npm downloads"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows, macOS, Linux">
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/joezhuo2/skills?color=green" alt="license"></a>
@@ -26,12 +28,33 @@
 
 ## Install
 
-Run these inside Claude Code, then restart it:
+Pick one. All of them install the same plugin.
 
-```
-/plugin marketplace add joezhuo2/skills
-/plugin install linkedin-post-writer@joezhuo2
-```
+- **npx:** nothing stays installed besides the plugin.
+
+  ```bash
+  npx linkedin-post-writer
+  ```
+
+- **npm, global:** installs the `linkedin-post-writer` command, which you then
+  run once.
+
+  ```bash
+  npm i -g linkedin-post-writer
+  ```
+
+  ```bash
+  linkedin-post-writer
+  ```
+
+- **Claude Code plugin marketplace:** run these inside Claude Code.
+
+  ```
+  /plugin marketplace add joezhuo2/skills
+  /plugin install linkedin-post-writer@joezhuo2
+  ```
+
+Restart Claude Code afterwards.
 
 ## Features
 
@@ -84,10 +107,11 @@ Fork the repo and edit
 
 ## Development
 
-Try local changes without installing:
+Try local changes without installing, and run the test:
 
 ```bash
 claude --plugin-dir .
+npm test
 ```
 
 ## License

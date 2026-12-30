@@ -1,0 +1,30 @@
+{
+  "name": "linkedin-post-writer",
+  "version": "0.2.0",
+  "description": "Claude Code skill that drafts, rewrites and reviews LinkedIn posts: idea first, one line hooks, a strong second line, and a body where each section pulls into the next.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joezhuo2/skills.git",
+    "directory": "linkedin-post-writer"
+  },
+  "bin": {
+    "linkedin-post-writer": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    ".claude-plugin"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-plugin",
+    "skill",
+    "linkedin",
+    "writing"
+  ]
+}
