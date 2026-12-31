@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.0] - 2026-12-31
+
+- Hooks aim for 6 words or fewer, with 10 as the limit.
+- New subject test: would someone who never uses the project have an opinion on this?
+- New section on visuals: one still image per post that makes sense on its own, and no video by default.
+- Links always go in the first comment.
+- "I built" can open a post about a big finished project.
+- Posts no longer all follow one template: the second line, the list and the ending have to vary.
+- A closing question is allowed when the goal is comments.
+- New section with the study behind these rules: 610 posts by 22 creators.
+
 ## [0.2.0] - 2026-12-30
 
 - On npm: `npx linkedin-post-writer` installs the plugin.
