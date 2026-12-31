@@ -1,6 +1,6 @@
 ---
 name: "linkedin-post-writer"
-description: "Use when drafting, rewriting or reviewing a LinkedIn post or its hook for Joe: finds an interesting idea first, writes 3 one-line hooks, follows the hook with a strong second line, keeps each section pulling into the next, gives readers something to save or share, applies his voice, then reminds him to read it aloud."
+description: "Use when drafting, rewriting or reviewing a LinkedIn post or its hook for Joe: finds an interesting idea first, writes 3 one-line hooks, follows the hook with a strong second line, keeps each section pulling into the next, gives readers something to save or share, plans one still image that works on its own, applies his voice, then reminds him to read it aloud."
 ---
 
 # LinkedIn post writer
@@ -12,7 +12,7 @@ Use this for every LinkedIn post Joe asks for, whether a fresh draft, a rewrite 
 1. **Hook.** The hook is one line, and it is the only thing meant to show before the "...". Its one job is to earn that click. Say what happened or what was found, and hold back the how or the why. Follow the Hooks section below, since this is the part Joe has been least happy with.
 2. **Every sentence earns the next.** One idea per sentence. Open each paragraph with its point. Delete any line a reader could skip without missing anything.
 3. **Four line rule.** No block may run past four lines on a phone screen; estimate how it wraps on a narrow screen and split when in doubt. Parallel points belong in a list. No bold or italics. Do not put every sentence on its own line either.
-4. **Dwell anchor.** The longer someone stays on the post, the more LinkedIn tends to push it, so make it value dense and give the reader something to study. A pretty graphic with three words gets scrolled past.
+4. **Dwell anchor.** The longer someone stays on the post, the more LinkedIn tends to push it, so make the text value dense and give the reader something to study. The image has a different job, see Visuals.
 5. **Payoff contract.** The hook is a promise and the body has to keep it. If the hook says nine, deliver nine things a reader can use today. Clickbait wins one click; a kept promise is why people open the next post.
 6. **Read aloud test.** Rewrite any line Joe would trip over when reading aloud, or would never say to a client on a call. Those are usually the lines that sound like AI.
 
@@ -20,7 +20,7 @@ Use this for every LinkedIn post Joe asks for, whether a fresh draft, a rewrite 
 
 **Format: a one line hook, a blank line, then the second line.** Joe settled on this on Dec 30, 2026.
 
-- **The hook stops the scroll.** One line, about 2 to 10 words. It looks wrong or hurts a little at a glance, needs no background, and works with nothing after it.
+- **The hook stops the scroll.** One line, 6 words or fewer when the idea allows it and never more than 10. It looks wrong or hurts a little at a glance, needs no background, and works with nothing after it.
 - **The second line pays for the click.** It is the first thing they read after the "...", so it has to be as strong as the hook. See The second line below.
 
 LinkedIn cuts by lines, and blank lines seem to count. Phones show about two or three, so on some screens the second line peeks out. The hook must never need it, and it must never give the answer away.
@@ -32,6 +32,8 @@ His ratings:
 - He rewrote "I halved my LLM engine's memory cache and it got 35% slower." as something like "I intentionally made my inference engine 35% slower". His version drops the technical part and makes it an odd choice he made, so the reader asks why anyone would do that. Look for the choice in the story, and only say "intentionally" or "on purpose" when it is true.
 - Decent, but not catchy enough: "My GPU was reading the same data 8 times." and "I tested my rules for saving Claude usage one at a time. One of them saved nothing." Both report a finding. Neither puts Joe or the reader in it.
 - Failed: "Halo is a text editor." It only looks odd to someone who already knows the game and the project.
+
+**Start with the subject test.** Would someone who never uses his project have an opinion on this? The posts that take off are about something readers already use, fear or argue about: a tool they pay for, a job, a habit, a mistake they could be making too. Posts about the author's own setup, version updates and benchmarks mostly flop, even with a good hook. If the answer is no, change the angle before writing anything.
 
 **Pick the idea before the wording.** A good structure on an ordinary idea still falls flat. Every hook has to pass all five:
 
@@ -78,7 +80,7 @@ Joe finds this cut-off hit or miss, so use it in at most one of the 3 options, a
 
 **Never open with**
 
-- An announcement: "I built", "I added", "Excited to share", "Introducing". "I built" works only as the answer to a problem named first.
+- An announcement: "I added", "Excited to share", "Introducing". "I built" works in two cases: as the answer to a problem named first, or for a big project that is finished, where the first line says exactly what it is. Never use it for a feature or an update.
 - A general truth on its own. An everyday observation is fine only when the next sentence turns it into his story.
 - A question aimed at the reader. A question someone asked Joe, in quotes, is fine.
 - A project name, feature name or term the reader has to know first.
@@ -88,7 +90,7 @@ Joe finds this cut-off hit or miss, so use it in at most one of the 3 options, a
 1. List the most surprising true facts in the story, plus the before and the after. If something is missing, ask Joe what annoyed, shocked or stumped him.
 2. Write at least 8 hooks across different shapes, and keep the best 3. The 3 must use different shapes, not reworded versions of one.
 3. Test each one: read the hook alone at scrolling speed, run the five checks, then name the question a stranger would ask. If any part fails, change the idea before the wording.
-4. Keep the hook under about 45 characters so it fits on one phone line.
+4. Count the words. Aim for 6 or fewer, stop at 10, and stay under about 45 characters so it fits on one phone line.
 5. Keep it true. No inflated numbers, and the body must answer the open question.
 
 ## The second line
@@ -100,7 +102,7 @@ A strong second line does all four:
 1. **Follows from the hook.** It continues the same moment. No "their" or "it" for something the hook never named. Recheck this every time the hook changes.
 2. **Raises the stakes.** It makes things worse, stranger or more personal: how long he had spent, who was watching, what else was wrong too.
 3. **Sounds like Joe telling a friend.** One or two short sentences, about 60 to 130 characters.
-4. **Leaves the question open.** It never gives the technical cause or the fix. A colon at the end works when the next block delivers.
+4. **Leaves the question open.** It never gives the technical cause or the fix. A colon at the end works when the next block delivers, but not in every post (see Flow, rule 11).
 
 | Hook | Weak second line | Strong second line |
 | --- | --- | --- |
@@ -122,10 +124,11 @@ Joe wants every section to keep the reader hooked, not only the first line. Each
 4. **Raise questions with facts.** An unexpected result pulls the reader on ("You'd think a stronger GPU would make it faster, but it did the opposite"). Empty teasers do not: no "But here's the thing", "It gets better" or "Let that sink in".
 5. **Turn from story to reader.** Before a list of tips, say in one line why the same thing could be happening to them.
 6. **Vary the blocks.** Mix one-line blocks, two or three line blocks and at most one or two lists.
-7. **End inside the story.** The last line is the next step, the last result or the last useful tip, and it follows from the block before it. Never close with a question to the audience ("What's an optimization that...?", "Thoughts?", "Agree?"). Joe cut one because it did not connect to the post and felt like AI. No summary and no moral either.
+7. **End inside the story.** The last line is the next step, the last result or the last useful tip, and it follows from the block before it. Never close with a question to the audience ("What's an optimization that...?", "Thoughts?", "Agree?"). Joe cut one because it did not connect to the post and felt like AI. The one exception is a post whose goal is comments: then ask one specific question that only someone with experience can answer. Questions bring more comments, not more reactions. No summary and no moral either.
 8. **Carry one thread.** Each block picks up a word, number or question from the block before it. If two blocks could swap places without anyone noticing, one of them is filler.
 9. **No definitions in a row.** After one line of background, something has to happen.
 10. **Limits belong in the story.** Give a caveat where it changes what the reader believes, in one line. Test conditions that change nothing go in the first comment.
+11. **Do not reuse one template.** Read the last few posts and drafts first. A short hook, a second line ending in a colon, an explanation and a closing list is a good shape once, and looks generated when every post has it. Change at least two of these each time: how the second line ends, whether there is a list, where the list sits, and how the post closes. When the post is mainly something to copy, put it right after the opening.
 
 Two tests:
 
@@ -147,6 +150,20 @@ How to build it in:
 4. Write one sentence worth quoting on its own, built on a fact. A slogan does not count.
 5. Never ask for it. No "save this", "repost if" or "tag someone".
 
+## Visuals
+
+Every post gets one still image. Someone who sees only the image should get the point, or at least the "wait, what?".
+
+- **What works:** a screenshot of the real thing (an email, a chat, an error, a bill), one sentence in large type, two huge facts side by side, a photo with people in it, a comic, or a chart or table worth saving on its own.
+- **What does not:** dark cards full of project stats, benchmark tables, bar charts with many rows, product covers and logos nobody knows.
+- **Charts:** use one only when a single gap is obvious at a glance. Otherwise put the one number that matters in large type.
+- **No video by default.** In the study below it did worse for every author who used it. Use it only when the motion is the story, and show the point in the first second.
+- **Test it:** shrink it to phone width and look for one second. If the point is not clear, simplify it.
+- Say what the image shows and any words on it, exactly. Never mock up a result or a screenshot that does not exist, and hide names and private details.
+
+## Links
+
+Never put a link in the post. It goes in the first comment, together with the test conditions. Do not write file names such as "CLAUDE.md" either, since LinkedIn can turn them into links.
 
 ## Voice
 
@@ -163,11 +180,25 @@ The rules above shape the post. These make it sound like Joe.
 - **Honest credit.** When the post is about using AI, name the AI openly. Never claim work the author did not do.
 - **No hashtags or emojis** unless he asks.
 
+## Where the numbers come from
+
+On Dec 31, 2026, 610 posts by 22 creators (324 with over 300 reactions) were compared with each author's own median, so audience size does not decide the result.
+
+| Feature | Authors whose posts did better with it |
+| --- | --- |
+| Hook of 6 words or fewer, in posts over 60 words | 11 of 12 |
+| First person hook plus a list | 7 of 8 |
+| Image | 15 of 19 |
+| Link in the post | 2 of 14 |
+| Video | 0 of 6 |
+
+No clear effect: post length, numbers in the hook, big names in the first two lines, question hooks. Do not add rules about these. The subject test and the kinds of image come from reading the best and worst posts, not from counting. Most of these creators have large audiences and the study saw reactions only, so his own results win when they disagree.
+
 ## Workflow
 
 1. If the topic, the concrete result, the numbers or the audience are missing or ambiguous, ask before drafting.
 2. Write the 3 hooks first, each with its own second line, then draft the post around the strongest pair.
-3. Check the draft against each rule, hook test, second line point, flow point, the save and share reasons and each voice point above, in order, and fix every miss. For rule 5, count what the hook promises against what the body delivers.
-4. Give Joe the post as plain text, ready to paste, with your top hook in place. Under it, list the other 2 hooks with their second lines and say in one line why you picked the top one. Make sure the body pays off whichever hook he picks, or say what would need to change.
+3. Check the draft against each rule, the subject test, hook test, second line point, flow point, the save and share reasons, the image, the link rule and each voice point above, in order, and fix every miss. For rule 5, count what the hook promises against what the body delivers.
+4. Give Joe the post as plain text, ready to paste, with your top hook in place. Under it, list the other 2 hooks with their second lines and say in one line why you picked the top one. Make sure the body pays off whichever hook he picks, or say what would need to change. Then give the image (what it shows and the exact words on it) and the first comment with any links.
    If he edits the hook or second line, compare his version with yours, name what he changed, and offer to add it to his ratings.
 5. End every reply that contains a draft with this reminder: "Before posting: read it out loud and fix anything you trip over or wouldn't say to a client, then preview it on your phone to check no block runs past four lines."

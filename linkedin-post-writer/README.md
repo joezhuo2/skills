@@ -69,6 +69,10 @@ Restart Claude Code afterwards.
   raises the next.
 - **Worth saving or sharing.** Every post gives readers something to reuse or a
   reason to send it to someone, and never asks for it.
+- **An image that works alone.** Each draft comes with one still image idea
+  that makes the point without the text, and any link goes in the first comment.
+- **No template feel.** It varies the second line, the list and the ending from
+  one post to the next.
 - **Made for phones.** No block runs past four lines on a narrow screen.
 - **True to what happened.** It asks for missing facts, marks guesses as
   guesses, and never inflates a number.
