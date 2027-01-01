@@ -20,7 +20,7 @@ Use this for every LinkedIn post Joe asks for, whether a fresh draft, a rewrite 
 
 **Format: a one line hook, a blank line, then the second line.** Joe settled on this on Dec 30, 2026.
 
-- **The hook stops the scroll.** One line, 6 words or fewer when the idea allows it and never more than 10. It looks wrong or hurts a little at a glance, needs no background, and works with nothing after it.
+- **The hook stops the scroll.** One line, with the fewest words that keep the detail that makes it odd, such as the number, the date or the name. There is no target count. Past about 12 words, cut. It looks wrong or hurts a little at a glance, needs no background, and works with nothing after it.
 - **The second line pays for the click.** It is the first thing they read after the "...", so it has to be as strong as the hook. See The second line below.
 
 LinkedIn cuts by lines, and blank lines seem to count. Phones show about two or three, so on some screens the second line peeks out. The hook must never need it, and it must never give the answer away.
@@ -34,6 +34,8 @@ His ratings:
 - Failed: "Halo is a text editor." It only looks odd to someone who already knows the game and the project.
 
 **Start with the subject test.** Would someone who never uses his project have an opinion on this? The posts that take off are about something readers already use, fear or argue about: a tool they pay for, a job, a habit, a mistake they could be making too. Posts about the author's own setup, version updates and benchmarks mostly flop, even with a good hook. If the answer is no, change the angle before writing anything.
+
+**A failure needs its turn.** A loss on its own is not a hook. When the story is a failure, the first two lines also show that something turned, with a date or a number: the rejection and what came after it, the slow version and the fact that he kept it. Show that it turned, and hold back how. If nothing has turned yet, wait to post it or pick another story.
 
 **Pick the idea before the wording.** A good structure on an ordinary idea still falls flat. Every hook has to pass all five:
 
@@ -90,7 +92,7 @@ Joe finds this cut-off hit or miss, so use it in at most one of the 3 options, a
 1. List the most surprising true facts in the story, plus the before and the after. If something is missing, ask Joe what annoyed, shocked or stumped him.
 2. Write at least 8 hooks across different shapes, and keep the best 3. The 3 must use different shapes, not reworded versions of one.
 3. Test each one: read the hook alone at scrolling speed, run the five checks, then name the question a stranger would ask. If any part fails, change the idea before the wording.
-4. Count the words. Aim for 6 or fewer, stop at 10, and stay under about 45 characters so it fits on one phone line.
+4. Cut every word that is not doing work, but never the number, date or name that makes it odd. Around 45 characters fits on one phone line, and up to about 70 is fine when the detail needs the room.
 5. Keep it true. No inflated numbers, and the body must answer the open question.
 
 ## The second line
@@ -137,7 +139,14 @@ Two tests:
 
 ## Worth saving and sharing
 
-Likes and comments keep a post near his own network. Saves and shares take it to strangers. Every post needs a reason for at least one of these:
+Likes and comments keep a post near his own network. Saves and shares take it to strangers. Pick one goal for each post before writing it, since the two pull in different directions:
+
+- **Story, for reactions and comments.** First person, a dated moment and a turn. Short enough to read in one go.
+- **Reference, for saves and reposts.** A ranked list, a set of checks or something to copy. It can run longer and say "I" less, and the useful part comes early.
+
+A story can hold a short list and a reference can open on a story, but when they compete for space, the goal decides what gets cut. Across a month, mix both.
+
+Whichever goal it has, every post needs a reason for at least one of these:
 
 - **Save:** something to come back to, such as 3 to 5 checks, a ranked list with numbers, or one line to copy. It has to work for someone who will never use his project.
 - **Share or repost:** something that makes a reader think of one person. A mistake their team could be making, or a result that settles an argument they keep having.
@@ -146,7 +155,7 @@ How to build it in:
 
 1. Before drafting, finish both sentences: "Someone saves this because ..." and "Someone sends this to ... because ...". If neither has an honest ending, change the angle.
 2. Take the lessons from the story. Each point names what to check or do, and carries a detail from what happened.
-3. Put it in the second half, so the story earns it.
+3. In a story, put it in the second half, so the story earns it. In a reference post, put it right after the opening.
 4. Write one sentence worth quoting on its own, built on a fact. A slogan does not count.
 5. Never ask for it. No "save this", "repost if" or "tag someone".
 
@@ -192,12 +201,28 @@ On Dec 31, 2026, 610 posts by 22 creators (324 with over 300 reactions) were com
 | Link in the post | 2 of 14 |
 | Video | 0 of 6 |
 
-No clear effect: post length, numbers in the hook, big names in the first two lines, question hooks. Do not add rules about these. The subject test and the kinds of image come from reading the best and worst posts, not from counting. Most of these creators have large audiences and the study saw reactions only, so his own results win when they disagree.
+On Jan 1, 2027, a second round read about 1,500 more posts, 483 of them with 300 or more reactions, and looked at what small accounts did when one post took off.
+
+| Feature | Result |
+| --- | --- |
+| Opens on a milestone, such as finished, accepted or reached | Better for 5 of 5 authors |
+| A date or a length of time at the top | Better for 6 of 9 |
+| Opens on a loss or a mistake | Better for only 6 of 15 |
+| Opens with "I" | More comments for 11 of 17, more reposts for only 3 of 17 |
+| Post over 250 words | More reposts for 9 of 11 |
+| List | More reposts for 7 of 9 |
+| Link in the post | Better for 3 of 16 |
+| Video | Better for 0 of 8 |
+| Hook of 6 words or fewer | Only 1 of 9 small accounts' biggest posts had one |
+
+The two rounds disagree on short hooks. The first was mostly large accounts, whose name already earns the click, so length is a choice and not a rule. The second round picked its small accounts because they had a hit, so treat it as a lead and not as proof.
+
+No clear effect on reactions: post length, numbers in the hook, big names in the first two lines, question hooks. Do not add rules about these. The subject test and the kinds of image come from reading the best and worst posts, not from counting. Most of these creators have large audiences and neither round could see impressions or saves, so his own results win when they disagree.
 
 ## Workflow
 
 1. If the topic, the concrete result, the numbers or the audience are missing or ambiguous, ask before drafting.
-2. Write the 3 hooks first, each with its own second line, then draft the post around the strongest pair.
+2. Pick the goal, story or reference, and name it in the reply. Then write the 3 hooks first, each with its own second line, then draft the post around the strongest pair.
 3. Check the draft against each rule, the subject test, hook test, second line point, flow point, the save and share reasons, the image, the link rule and each voice point above, in order, and fix every miss. For rule 5, count what the hook promises against what the body delivers.
 4. Give Joe the post as plain text, ready to paste, with your top hook in place. Under it, list the other 2 hooks with their second lines and say in one line why you picked the top one. Make sure the body pays off whichever hook he picks, or say what would need to change. Then give the image (what it shows and the exact words on it) and the first comment with any links.
    If he edits the hook or second line, compare his version with yours, name what he changed, and offer to add it to his ratings.

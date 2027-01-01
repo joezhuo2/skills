@@ -60,6 +60,8 @@ Restart Claude Code afterwards.
 
 - **Idea first.** A hook has to pass five checks, such as "why should I care?",
   before its wording is polished.
+- **One goal per post.** A story for reactions and comments, or a reference for
+  saves and reposts, picked before the writing starts.
 - **One line hooks.** You get the draft with the strongest hook in place, plus
   two others in different shapes. The hook is meant to be all people see before
   the "...".
