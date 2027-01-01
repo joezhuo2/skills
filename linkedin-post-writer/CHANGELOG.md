@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.4.1] - 2027-01-01
+
+- When your notes have a `linkedin` folder with a `_guide.md`, the skill reads that first, follows its rules, and saves new rules, findings and ratings there.
+- Posts by others that were already studied are read from your `_studied.md`, never studied twice, and new ones are added to it.
+
 ## [0.4.0] - 2027-01-01
 
 - Hooks no longer aim for 6 words. They use the fewest words that keep the number, date or name that makes them odd.

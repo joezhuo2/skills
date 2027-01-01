@@ -1,6 +1,6 @@
 {
   "name": "linkedin-post-writer",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Claude Code skill that drafts, rewrites and reviews LinkedIn posts: idea first, one line hooks, a strong second line, and a body where each section pulls into the next.",
   "license": "MIT",
   "repository": {
