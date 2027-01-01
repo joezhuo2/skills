@@ -85,12 +85,18 @@ export function seams(spec) {
   })
 }
 
+export const laps = (shot) => shot.lanes.map((l) => n3((shot.hold ?? 0.35) + l.value / (l.src ? shot.rate || 1 : Math.max(...shot.lanes.map((x) => x.value)) / (shot.len * 0.5))))
+
+export function late(spec) {
+  return spec.shots.flatMap((s, i) => (s.lanes ? laps(s).flatMap((t, j) => (t > s.len - 0.3 ? [`FIX  the clock of "${s.lanes[j].name}" in shot ${i + 1} needs ${t} s, the shot has ${s.len} s. Make it longer or raise "rate".`] : [])) : []))
+}
+
 export function pace(spec) {
   const out = []
   const cuts = spec.shots.flatMap((s) => [s.at, ...[...(s.camera || []), ...(s.split?.x || [])].filter((c) => c[0] > 0).map((c) => s.at + c[0])]).concat((spec.room?.camera || []).map((c) => c[0])).filter((t) => t > 0)
   const first = Math.min(...cuts, spec.length)
   if (first > 2) out.push(`NOTE the picture first changes at ${n3(first)} s. Many viewers leave before 3 s, so cut or move by 2 s.`)
-  if (spec.length > 16) out.push(`NOTE ${spec.length} s is long. New accounts keep people for 3 to 5 s on average; 10 to 16 s works better.`)
+  if (spec.length > 16 && !spec.shots.some((s) => s.lanes)) out.push(`NOTE ${spec.length} s is long. New accounts keep people for 3 to 5 s on average; 10 to 16 s works better.`)
   const end = spec.shots.find((s) => s.end?.comment)
   if (end && !(spec.ask?.at <= 7)) out.push('NOTE the request to comment only comes at the end, when most viewers are gone. Add "ask" at about 5 s.')
   return out
@@ -240,6 +246,8 @@ function build(dir, spec, words) {
       pop(`#label${i}in`, shot.at + 0.06, { y: 24 })
     }
     if (shot.race) race(shot, i)
+    if (shot.lanes) lanes(shot, i)
+    if (shot.table) table(shot, i)
     if (shot.note) clip(`note${i}`, shot.at, shot.len, 4, `<div class="note">${rich(shot.note)}</div>`)
     if (shot.end) {
       const e = shot.end
@@ -253,6 +261,57 @@ function build(dir, spec, words) {
       js.push(`tl.fromTo("#end${i}in > *",{opacity:0,y:40},{opacity:1,y:0,duration:0.3,stagger:0.07,ease:"power3.out"},${n3(shot.at)});`)
     }
   })
+
+  function mark(src, id) {
+    if (!src) return ''
+    const name = `${id}${extname(src)}`
+    copyFileSync(path(src), join(assets, name))
+    return `<img src="assets/${name}">`
+  }
+
+  function lanes(shot, i) {
+    const box = frame(shot, 0.8)
+    const rate = shot.rate || 1
+    const hold = shot.hold ?? 0.35
+    const filmed = shot.lanes.some((l) => l.src)
+    const gap = 14
+    const high = Math.min(filmed ? 620 : 250, Math.floor((box.h - gap * (shot.lanes.length - 1)) / shot.lanes.length))
+    const most = Math.max(...shot.lanes.map((l) => l.value))
+    const ends = laps(shot)
+    const rows = shot.lanes.map((l, j) => {
+      const film = l.src ? footage({ ...l, from: Math.max(0, (l.from || 0) - hold * rate), speed: rate, len: shot.len }, `${i}l${j}`, assets, path) : null
+      const time = `data-start="${n3(shot.at)}" data-duration="${n3(shot.len)}" data-track-index="1"`
+      const back = film ? `<div class="flat">${film.still ? `<img src="${film.name}">` : `<video id="lv${i}_${j}" src="${film.name}" muted playsinline ${time} data-media-start="0"></video>`}</div>` : `<div class="fill" id="lf${i}_${j}"></div>`
+      return `<div class="lane" style="top:${j * (high + gap)}px;height:${high}px">${back}<div class="tag">${mark(l.icon, `lane${i}_${j}`)}${esc(l.name)}</div><div class="clock" id="lc${i}_${j}"><span id="ln${i}_${j}"></span> <i>${esc(l.unit ?? 's')}</i></div>${l.badge ? `<div class="badge" id="lb${i}_${j}">${esc(l.badge)}</div>` : ''}</div>`
+    })
+    html.push(`<div class="layer" id="lanes${i}" style="${shot.at > 0 ? 'visibility:hidden' : 'visibility:visible'}"><div class="lanes${filmed ? '' : ' plain'}" style="left:${box.x}px;top:${box.y}px;width:${box.w}px;height:${box.h}px">${rows.join('')}</div></div>`)
+    if (shot.at > 0) act('set', `#lanes${i}`, shot.at, { visibility: 'visible' })
+    if (shot.at + shot.len < spec.length - 0.01) act('set', `#lanes${i}`, shot.at + shot.len, { visibility: 'hidden' })
+    act('set', `#card${i}`, shot.at, { visibility: 'hidden' })
+    shot.lanes.forEach((l, j) => {
+      const digits = l.digits ?? 2
+      const show = (v) => v.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits }) + '\u200b'
+      const len = ends[j] - hold
+      const steps = Math.max(1, Math.round(len * 30))
+      act('set', `#ln${i}_${j}`, shot.at, { textContent: show(0) })
+      for (let k = 1; k <= steps; k++) act('set', `#ln${i}_${j}`, shot.at + hold + (len * k) / steps, { textContent: show((l.value * k) / steps) })
+      if (!filmed) js.push(`tl.fromTo("#lf${i}_${j}",{scaleX:0},{scaleX:${n3(l.value / most)},duration:${n3(len)},ease:"none"},${n3(shot.at + hold)});`)
+      act('set', `#lc${i}_${j}`, shot.at + ends[j], { backgroundColor: l.win ? theme.accent : theme.ink, color: theme.bg })
+      js.push(`tl.fromTo("#lc${i}_${j}",{scale:1},{scale:1.12,duration:0.1,yoyo:true,repeat:1,transformOrigin:"100% 0%"},${n3(shot.at + ends[j])});`)
+      if (l.badge) pop(`#lb${i}_${j}`, shot.at + ends[j] + 0.12, { y: 0 })
+    })
+  }
+
+  function table(shot, i) {
+    const t = shot.table
+    const cells = t.head.length
+    const rows = t.rows.map((r, j) => `<div class="tr">${`<div class="td who">${mark(r.icon, `row${i}_${j}`)}${esc(r.name)}</div>`}${r.cells.map((c) => `<div class="td${/^\*.*\*$/.test(c) ? ' best' : ''}">${esc(c.replace(/\*/g, ''))}</div>`).join('')}</div>`)
+    act('set', `#card${i}`, shot.at, { visibility: 'hidden' })
+    clip(`table${i}`, shot.at, shot.len, 4, `<div class="table" id="table${i}in" style="--n:${cells}"><div class="tr th"><div></div>${t.head.map((h) => `<div class="td">${esc(h)}</div>`).join('')}</div>${rows.join('')}${t.ask ? `<div class="askrow">${rich(t.ask)}</div>` : ''}${t.small ? `<div class="small">${rich(t.small)}</div>` : ''}</div>`)
+    js.push(`tl.fromTo("#table${i}in .tr:not(.th)",{opacity:0,x:-40},{opacity:1,x:0,duration:0.25,stagger:0.08,ease:"power3.out"},${n3(shot.at)});`)
+    js.push(`tl.fromTo("#table${i}in .best",{scale:0.8},{scale:1,duration:0.25,stagger:0.12,ease:"back.out(3)"},${n3(shot.at + 0.5)});`)
+    js.push(`tl.fromTo("#table${i}in",{scale:1},{scale:1.035,duration:${n3(shot.len)},ease:"none"},${n3(shot.at)});`)
+  }
 
   function race(shot, i) {
     const most = Math.max(...shot.race.map((r) => r.value))
@@ -326,6 +385,15 @@ kbd{display:block;min-width:132px;padding:26px 34px;border-radius:26px;text-alig
 .who{font-size:50px;font-weight:700;letter-spacing:-0.02em;padding-bottom:12px}.num{font-size:122px;font-weight:800;line-height:1;letter-spacing:-0.045em;font-variant-numeric:tabular-nums}
 .num span{display:inline-block}.num i{font-style:normal;font-size:46px;margin-left:12px;letter-spacing:0;color:${theme.dim}}.us .num span{color:${theme.accent}}
 .bar{grid-column:1/3;height:20px;border-radius:10px;background:#ffffff1c;overflow:hidden}.bar div{height:20px;border-radius:10px;background:#ff6b57;transform-origin:0 50%}.us .bar div{background:${theme.accent}}
+.lanes{position:absolute}.lane{position:absolute;left:0;width:100%;overflow:hidden;border-radius:30px;background:#0009;box-shadow:0 0 0 2px #ffffff24}.lane .flat>*{object-position:0 0}
+.tag,.clock,.badge{position:absolute;display:flex;align-items:center;gap:16px;border-radius:20px;font-weight:800;letter-spacing:-0.02em;box-shadow:0 10px 30px #0009}
+.tag{left:20px;bottom:20px;padding:12px 26px 12px 14px;font-size:44px;background:${theme.bg}f0}.tag img{width:58px;height:58px;object-fit:contain}
+.clock{right:20px;top:20px;padding:10px 26px;font-size:72px;gap:10px;background:${theme.bg}f0;font-variant-numeric:tabular-nums;letter-spacing:-0.035em}.clock i{font-style:normal;font-size:40px}
+.badge{right:20px;bottom:20px;padding:12px 24px;font-size:38px;background:${theme.accent};color:${theme.bg}}
+.plain .lane{background:#ffffff12}.fill{position:absolute;inset:0;transform-origin:0 50%;background:${theme.accent}59}.plain .tag{top:0;bottom:0;margin:auto 0;height:86px;font-size:52px;background:none;box-shadow:none}.plain .clock{top:0;bottom:0;margin:auto 0;height:110px}
+.table{position:absolute;left:40px;width:1000px;top:520px}.tr{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(var(--n),minmax(0,1fr));column-gap:10px;align-items:center;border-radius:26px;padding:0 20px;min-height:150px;margin-bottom:14px;background:#ffffff14}.th{background:none;min-height:60px;margin-bottom:6px;color:${theme.dim}}
+.td{font-size:44px;font-weight:750;text-align:center;letter-spacing:-0.03em;padding:12px 6px;border-radius:18px;font-variant-numeric:tabular-nums}.th .td{font-size:34px}.td.who{display:flex;align-items:center;gap:16px;text-align:left}.who img{width:64px;height:64px;object-fit:contain}.best{background:${theme.accent};color:${theme.bg}}
+.askrow{margin-top:44px;text-align:center;font-size:76px;font-weight:800;letter-spacing:-0.04em;line-height:1.05}.table .small{text-align:center}.askrow b{color:${theme.accent}}
 .small{margin-top:28px;font-size:25px;font-weight:500;line-height:1.35;color:${theme.dim}}
 .end{position:absolute;left:48px;width:984px;top:560px;display:flex;flex-direction:column;align-items:center;text-align:center}
 .icon{width:250px;height:250px;object-fit:contain}.name{font-size:170px;font-weight:800;letter-spacing:-0.05em;line-height:1.15}
@@ -401,7 +469,7 @@ export function check(file, sheet) {
   const len = Number(info.format.duration)
   say.push(`${v.width}x${v.height}, ${v.r_frame_rate} fps, ${len.toFixed(1)} s, ${(info.format.size / 1e6).toFixed(1)} MB`)
   if (v.width !== WIDE || v.height !== HIGH) bad('the size must be 1080x1920')
-  if (len > 45) bad('longer than 45 s')
+  if (len > 60) bad('longer than 60 s')
   const seen = run('ffmpeg', ['-hide_banner', '-i', file, '-vf', 'crop=1080:1400:0:420,scale=270:-2,freezedetect=n=0.0008:d=1.3,blackdetect=d=0.05', '-an', '-f', 'null', '-'])
   for (const m of seen.matchAll(/freeze_start: ([\d.]+)[\s\S]*?freeze_duration: ([\d.]+)/g)) bad(`nothing moves for ${Number(m[2]).toFixed(1)} s from ${Number(m[1]).toFixed(1)} s`)
   for (const m of seen.matchAll(/black_start:([\d.]+)/g)) bad(`black picture at ${m[1]} s`)
@@ -460,7 +528,7 @@ function main() {
   const library = join(pack, 'dist', 'skills', 'media-use', 'audio', 'assets', 'sfx')
   const silent = join(work, 'silent.mp4')
   const out = join(dir, `${spec.id || 'reel'}.mp4`)
-  const notes = [...seams(spec), ...pace(spec)]
+  const notes = [...seams(spec), ...late(spec), ...pace(spec)]
   if (mode === '--sound' && !existsSync(silent)) throw new Error('There is no picture yet. Run it once without --sound.')
   if (mode === '--sound' && words.length && statSync(timed).mtimeMs > statSync(silent).mtimeMs) notes.push('FIX  the voice is newer than the picture, so captions are at the old times. Render again without --sound.')
   if (mode !== '--sound') {

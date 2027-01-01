@@ -1,5 +1,5 @@
 import assert from 'node:assert'
-import { coverSpec, frame, groups, moves, pace, place, seams, slide } from './skills/video-machine/reel.mjs'
+import { coverSpec, frame, groups, moves, pace, place, seams, slide, laps, late } from './skills/video-machine/reel.mjs'
 import { screenBox } from './skills/video-machine/room.mjs'
 
 const speech = (text, step = 0.3) => text.split(' ').map((w, i, all) => ({ w, s: i * step, e: (i + 1) * step, end: i === all.length - 1 }))
@@ -52,4 +52,9 @@ for (const [i, m] of slide({ w: 900 }, [[0, 0.3], [2, 0.9]]).entries()) {
 assert.ok(!pace({ length: 9, shots: [{ at: 0, len: 9, split: { x: [[0, 0.3], [1.5, 0.9]] } }] }).some((n) => n.includes('first changes')))
 const roomCover = coverSpec({ length: 9, room: { src: 'r.png', camera: [[0, 0.5, 0.45, 1.1], [3, 0.5, 0.5, 1]] }, top: [{ text: 'Hi' }], shots: [{ at: 0, len: 9 }] })
 assert.deepEqual(roomCover.room, { src: 'r.png', camera: [[0, 0.5, 0.45, 1.1]] })
+const test = { at: 0, len: 4, rate: 2, lanes: [{ name: 'a', src: 'a.mp4', value: 3 }, { name: 'b', src: 'b.mp4', value: 6 }] }
+assert.deepEqual(laps(test), [1.85, 3.35])
+assert.equal(late({ shots: [test] }).length, 0)
+assert.equal(late({ shots: [{ ...test, rate: 1 }] }).length, 1)
+assert.deepEqual(laps({ at: 0, len: 4, hold: 0, lanes: [{ value: 100 }, { value: 400 }] }), [0.5, 2])
 console.log('ok')

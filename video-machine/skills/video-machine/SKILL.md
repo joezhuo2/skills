@@ -119,6 +119,8 @@ Order: voice first, then set `at` and `len` of each shot to the printed times, t
 | `full` | Fills the whole screen. Only for sources recorded at 9:16. |
 | `keys`, `label` | Drawn keys and a short label |
 | `race` | Two counters that run at the same speed: `[{label, value, unit}, {…}]`, the rival or the product's own heavier state first. In the first shot they start at 40% of the larger number, so the first frame already shows a winner. `raceNote` holds the small print. |
+| `lanes` | The test style: 2 to 4 rows `[{name, icon, value, unit, digits, win, badge, src, from}]`. With `src`, each row plays its own take from the moment of the start (`from`), and its clock stops at `value` seconds. Without `src`, each row is a bar with a number, for memory or price. `rate` plays every row and clock faster by the same factor, `hold` waits before the start. Say the factor in a `note` when it is not 1. Never set `rate` per row: the same speed for all is the point. |
+| `table` | The score: `{head: […], rows: [{name, icon, cells: ['*0.3 s*', 'no']}], ask, small}`. Stars mark the best cell of a column. Put a column the product loses in it. `ask` is the closing question. |
 | `cut` | `true` starts the shot without the small pop. Use it when the footage goes on. |
 | `split` | A before/after slider: `{ "src": "before.png", "from": 0, "x": [[0, 0.2], [1, 0.8], [2.4, 0.5]] }`. The other picture is on the left of the handle, `x` is where the handle is (0 left, 1 right) at each second. Needs no `camera`. |
 | `close` | In a reel with a room: show this shot as the large card in front of the room, not on the monitor |
