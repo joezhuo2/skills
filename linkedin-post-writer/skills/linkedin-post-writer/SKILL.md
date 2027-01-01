@@ -189,6 +189,10 @@ The rules above shape the post. These make it sound like Joe.
 - **Honest credit.** When the post is about using AI, name the AI openly. Never claim work the author did not do.
 - **No hashtags or emojis** unless he asks.
 
+## Posts by others
+
+If the notes hold a `_studied.md` in the posts folder (the Studied tab of The Signal in the Luna app), it lists every post by other people that was studied, with why it worked and what to try. Search it for `linkedin` before drafting, and borrow the hook and the structure, never the words. When you study a new post, add it there in the same format, and never study one that is listed.
+
 ## Where the numbers come from
 
 On Dec 31, 2026, 610 posts by 22 creators (324 with over 300 reactions) were compared with each author's own median, so audience size does not decide the result.
