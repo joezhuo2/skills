@@ -275,6 +275,7 @@ function build(dir, spec, words) {
     const hold = shot.hold ?? 0.35
     const filmed = shot.lanes.some((l) => l.src)
     const gap = 14
+    if (shot.src) Object.assign(box, { x: box.x + 24, y: box.y + 24, w: box.w - 48, h: box.h - 48 })
     const high = Math.min(filmed ? 620 : 250, Math.floor((box.h - gap * (shot.lanes.length - 1)) / shot.lanes.length))
     const most = Math.max(...shot.lanes.map((l) => l.value))
     const ends = laps(shot)
@@ -287,7 +288,7 @@ function build(dir, spec, words) {
     html.push(`<div class="layer" id="lanes${i}" style="${shot.at > 0 ? 'visibility:hidden' : 'visibility:visible'}"><div class="lanes${filmed ? '' : ' plain'}" style="left:${box.x}px;top:${box.y}px;width:${box.w}px;height:${box.h}px">${rows.join('')}</div></div>`)
     if (shot.at > 0) act('set', `#lanes${i}`, shot.at, { visibility: 'visible' })
     if (shot.at + shot.len < spec.length - 0.01) act('set', `#lanes${i}`, shot.at + shot.len, { visibility: 'hidden' })
-    act('set', `#card${i}`, shot.at, { visibility: 'hidden' })
+    act('set', `#card${i}`, shot.at, shot.src ? { filter: 'brightness(0.45)' } : { visibility: 'hidden' })
     shot.lanes.forEach((l, j) => {
       const digits = l.digits ?? 2
       const show = (v) => v.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits }) + '\u200b'
@@ -306,7 +307,7 @@ function build(dir, spec, words) {
     const t = shot.table
     const cells = t.head.length
     const rows = t.rows.map((r, j) => `<div class="tr">${`<div class="td who">${mark(r.icon, `row${i}_${j}`)}${esc(r.name)}</div>`}${r.cells.map((c) => `<div class="td${/^\*.*\*$/.test(c) ? ' best' : ''}">${esc(c.replace(/\*/g, ''))}</div>`).join('')}</div>`)
-    act('set', `#card${i}`, shot.at, { visibility: 'hidden' })
+    act('set', `#card${i}`, shot.at, shot.src ? { filter: 'brightness(0.45)' } : { visibility: 'hidden' })
     clip(`table${i}`, shot.at, shot.len, 4, `<div class="table" id="table${i}in" style="--n:${cells}"><div class="tr th"><div></div>${t.head.map((h) => `<div class="td">${esc(h)}</div>`).join('')}</div>${rows.join('')}${t.ask ? `<div class="askrow">${rich(t.ask)}</div>` : ''}${t.small ? `<div class="small">${rich(t.small)}</div>` : ''}</div>`)
     js.push(`tl.fromTo("#table${i}in .tr:not(.th)",{opacity:0,x:-40},{opacity:1,x:0,duration:0.25,stagger:0.08,ease:"power3.out"},${n3(shot.at)});`)
     js.push(`tl.fromTo("#table${i}in .best",{scale:0.8},{scale:1,duration:0.25,stagger:0.12,ease:"back.out(3)"},${n3(shot.at + 0.5)});`)
@@ -346,6 +347,7 @@ function build(dir, spec, words) {
   const names = spec.room ? spec.shots.filter((x) => x.end) : []
   const said = groups(words).filter((g) => !names.some((e) => g.from > e.at - 0.2 && g.from < e.at + e.len))
   for (const g of said) for (const e of names) if (g.from < e.at) g.to = Math.min(g.to, e.at)
+  for (const g of said) for (const h of heads) if (g.from < h.at - 0.1) g.to = Math.min(g.to, h.at)
   said.filter((g) => !heads.some((h) => g.from < h.at + h.len - 0.05 && g.to > h.at + 0.05)).forEach((g, i) => {
     const text = g.words.map((w) => w.w).join(' ')
     clip(`cap${i}`, g.from, Math.max(0.1, g.to - g.from), 7, `<div class="text" id="cap${i}in" style="font-size:${fit(text, 104, 1)}px"><span>${g.words.map((w, j) => `<em id="w${i}_${j}">${esc(w.w)}</em>`).join(' ')}</span></div>`)
@@ -390,10 +392,10 @@ kbd{display:block;min-width:132px;padding:26px 34px;border-radius:26px;text-alig
 .tag{left:20px;bottom:20px;padding:12px 26px 12px 14px;font-size:44px;background:${theme.bg}f0}.tag img{width:58px;height:58px;object-fit:contain}
 .clock{right:20px;top:20px;padding:10px 26px;font-size:72px;gap:10px;background:${theme.bg}f0;font-variant-numeric:tabular-nums;letter-spacing:-0.035em}.clock i{font-style:normal;font-size:40px}
 .badge{right:20px;bottom:20px;padding:12px 24px;font-size:38px;background:${theme.accent};color:${theme.bg}}
-.plain .lane{background:#ffffff12}.fill{position:absolute;inset:0;transform-origin:0 50%;background:${theme.accent}59}.plain .tag{top:0;bottom:0;margin:auto 0;height:86px;font-size:52px;background:none;box-shadow:none}.plain .clock{top:0;bottom:0;margin:auto 0;height:110px}
-.table{position:absolute;left:40px;width:1000px;top:520px}.tr{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(var(--n),minmax(0,1fr));column-gap:10px;align-items:center;border-radius:26px;padding:0 20px;min-height:150px;margin-bottom:14px;background:#ffffff14}.th{background:none;min-height:60px;margin-bottom:6px;color:${theme.dim}}
+.plain .lane{background:#16161ae0}.fill{position:absolute;inset:0;transform-origin:0 50%;background:${theme.accent}59}.plain .tag{top:0;bottom:0;margin:auto 0;height:86px;font-size:52px;background:none;box-shadow:none}.plain .clock{top:0;bottom:0;margin:auto 0;height:110px}
+.table{position:absolute;left:40px;width:1000px;top:520px}.tr{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(var(--n),minmax(0,1fr));column-gap:10px;align-items:center;border-radius:26px;padding:0 20px;min-height:150px;margin-bottom:14px;background:#1b1b20e6}.th{background:none;min-height:60px;margin-bottom:6px;color:${theme.dim}}
 .td{font-size:44px;font-weight:750;text-align:center;letter-spacing:-0.03em;padding:12px 6px;border-radius:18px;font-variant-numeric:tabular-nums}.th .td{font-size:34px}.td.who{display:flex;align-items:center;gap:16px;text-align:left}.who img{width:64px;height:64px;object-fit:contain}.best{background:${theme.accent};color:${theme.bg}}
-.askrow{margin-top:44px;text-align:center;font-size:76px;font-weight:800;letter-spacing:-0.04em;line-height:1.05}.table .small{text-align:center}.askrow b{color:${theme.accent}}
+.askrow{margin-top:44px;text-align:center;font-size:76px;font-weight:800;letter-spacing:-0.04em;line-height:1.05}.table .small{text-align:center;width:max-content;max-width:100%;margin-left:auto;margin-right:auto;padding:10px 24px;border-radius:16px;background:${theme.bg}d9}.askrow b{color:${theme.accent}}
 .small{margin-top:28px;font-size:25px;font-weight:500;line-height:1.35;color:${theme.dim}}
 .end{position:absolute;left:48px;width:984px;top:560px;display:flex;flex-direction:column;align-items:center;text-align:center}
 .icon{width:250px;height:250px;object-fit:contain}.name{font-size:170px;font-weight:800;letter-spacing:-0.05em;line-height:1.15}
