@@ -13,10 +13,10 @@
   <a href="#license">License</a>
 </p>
 
-> Nine Claude Code plugins in one repo. They make Claude talk less, ask first,
+> Ten Claude Code plugins in one repo. They make Claude talk less, ask first,
 > hand off work, design better pages, check its own UI, save context, ship
-> releases, apply for jobs and write LinkedIn posts. Install only the ones you
-> want.
+> releases, apply for jobs, write LinkedIn posts and make reels. Install only
+> the ones you want.
 
 ## Skills I'm using
 

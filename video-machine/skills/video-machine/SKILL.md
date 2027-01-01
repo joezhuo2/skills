@@ -1,7 +1,7 @@
 ---
 name: video-machine
-description: Use when making a reel, short, demo video, promo or launch clip for an app, tool, website, library or repo, mainly vertical video for Instagram Reels. Records the real product with demo data, writes the hook and script, makes voice, captions, music and sound effects, renders a finished 1080x1920 MP4 and checks it. Also for a new version of an existing reel, for hooks and scripts only, or for a post caption. Add reach or developer to choose the style.
-argument-hint: "[reach | developer] [product or repo folder] [what to show]"
+description: Use when making a reel, short, demo video, promo or launch clip for an app, tool, website, library or repo, mainly vertical video for Instagram Reels. Records the real product with demo data, writes the hook and script, makes voice, captions, music and sound effects, renders a finished 1080x1920 MP4 and checks it. Also for a new version of an existing reel, for hooks and scripts only, or for a post caption. Add test, reach or developer to choose the style.
+argument-hint: "[test | reach | developer] [product or repo folder] [what to show]"
 ---
 
 # video-machine
@@ -27,26 +27,28 @@ Two products must not end up with the same video. The hook, the demo content, th
 
 ## 2. Choose the style
 
-| | **Reach** | **Developer** |
-| --- | --- | --- |
-| For | As many people as possible | People who star, clone and use it |
-| Length | 10 to 16 s | 14 to 22 s |
-| Sound | Voice, captions, music under it | The same, drier and faster: one short line per feature |
-| Text | A hook, then captions | The technical truth as the hook, then captions. A `label` only for what the voice does not say. |
-| Ends with | The name, then "Comment WORD and I'll send you the link". The same request is on screen as a small chip from about 5 s. | A question and the repo path |
+| | **Test** | **Reach** | **Developer** |
+| --- | --- | --- | --- |
+| For | As many people as possible, for a product with famous rivals | As many people as possible | People who star, clone and use it |
+| Length | 25 to 60 s, as long as each test brings a new result | 10 to 16 s | 14 to 22 s |
+| Sound | Voice, captions, music under it | Voice, captions, music under it | The same, drier and faster: one short line per feature |
+| Text | The result as the hook, then a title per test | A hook, then captions | The technical truth as the hook, then captions. A `label` only for what the voice does not say. |
+| Ends with | A score table and "Which one are you on?" | The name, then "Comment WORD and I'll send you the link". The same request is on screen as a small chip from about 5 s. | A question and the repo path |
 
-They are two videos, not one compromise. If the user names none, make both, reach first. A product that is fun to look at but hard to explain can use the developer style for everybody: that is the close-up loop in styles.md.
+They are different videos, not one compromise. If the user names none, make a test when the product does the same job as something famous, else reach. A product that is fun to look at but hard to explain can use the developer style for everybody: that is the close-up loop in styles.md.
 
 ## 3. Write the hook and the script
 
-Look at what people already watch about the topic, then write **five** hooks from different patterns in styles.md, then keep the one a person who never heard of the product would stop for. Say in the report which ones you dropped.
+**The subject decides more than the editing.** On our own account four products kept their watch time within about half a second per product, whatever the length, hook, room or slider; only the first round of the editor did better. So look at what people already watch about the topic first: signed in to Instagram, the Reels tab of any account shows views. Compare reels inside one small account, the hit against the miss. Then write **five** hooks from different patterns in styles.md, then keep the one a person who never heard of the product would stop for. Say in the report which ones you dropped.
 
 - **Second 0 is a poster.** The product is already on screen, already moving, with the hook over it in at most 7 words. No fade in, no logo, no empty background, no "introducing".
 - **Most people are gone after 3 to 5 seconds.** So the picture changes by 1.5 s, and the payoff (the number, the before and after, the answer) is there by second 3. Nothing is saved for later.
+- If there is a result, it is the hook, already on the first frame: "VLC froze. mpv didn't." Not "let's see who wins".
 - By second 5 the viewer knows what it is and why it is unusual, and the request is on screen (`ask`).
 - Then two or three moments, 1 to 2 s each, each solving something. Drop the rest; they are the next reel.
 - 25 to 40 spoken words in total.
 - The name is spoken late, but the chip may show it early.
+- The end takes 2 s at most, over the product still moving, and asks for a choice people have an opinion on. Our end cards took 4 to 5 of 13 s, and nobody saw them.
 - The last line leads back into the first one, so the loop has no seam.
 - Speak like a person: short sentences, no "revolutionary", "seamless", "supercharge", "game changer". Read it aloud. One idea per line.
 - Give exact numbers on screen, rounded down when spoken ("over twelve hundred"). Small print gives the versions and conditions.
@@ -168,7 +170,7 @@ You cannot hear. Say that voice and music were measured, not heard, and ask the 
 Give the user the file, and for each video:
 
 - **A cover** from `--cover`. The profile grid shows only the middle, about x 135 to 945 and y 420 to 1500, so look at `build/cover-grid.jpg`: every word must be whole there, and readable at that size. At most 6 words.
-- **A caption of 1 or 2 short lines,** then 3 exact hashtags. Only the first line shows before "more", so it holds the hook or the request.
+- **A caption with substance.** The first line is the hook or the request, since only that shows before "more". Then 2 to 5 short lines with the results, the names of the apps, the conditions and "Send this to the friend who…", then 3 to 5 exact hashtags. Instagram and its search learn from it what the reel is about. All the hits in the study had such a caption; "comment X and I'll send it over" alone says nothing.
 - **A pinned comment** with the honest limit, asked as a question people will argue about.
 - **Alt text** in one sentence.
 
@@ -178,4 +180,10 @@ If the video asks for a comment, tell the user plainly that **every commenter mu
 
 Tell the user what helps after posting: put the repo link in the bio, answer the first comments, and add a trending track at very low volume in Instagram.
 
-**Then learn from it.** After a day, look at views, average watch time, shares, saves, comments and new followers of each reel. Watch time says whether the first seconds work, comments and saves whether the offer does. Change one thing at a time, and do not conclude anything from fewer than about four reels. Post one a day, never two within hours: of two reels posted 2 minutes apart, the second got a third of the views.
+- **The file name next to its caption,** so that the right caption goes with the right video. We once posted one reel twice, the first time with the caption of another.
+
+**Then learn from it.** After a day, look at views, average watch time, shares, saves, comments and new followers of each reel. Meta Business Suite, Insights, Content shows watch time for all reels in one table; the curve of where people leave is only in the phone app. Watch time says whether the subject and the first seconds work, comments and saves whether the offer does. Change one thing at a time, and do not conclude anything from fewer than about four reels. If two rounds of better editing do not move the watch time, change the subject.
+
+Read the comments for the next video. "You asked for X" with the comment on screen is a hook, and a test that viewers chose brings them back.
+
+The "AI content" label of Instagram is right for a made voice or a rendered room, and did not stop others: a labelled reel of an account with 4,000 followers got 73,000 views. Leave it on.

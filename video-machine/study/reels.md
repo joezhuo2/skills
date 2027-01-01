@@ -3,9 +3,9 @@
 Every Instagram reel studied for this skill, so none is studied twice. Check
 this list for the ID before you open a reel, and add a row for each new one.
 
-- Likes and comments are as shown on the day of the study. Views are not shown
-  to visitors, and follower counts were not checked, so a big account can lift
-  a weak video. Compare reels on the same subject first.
+- Likes and comments are as shown on the day of the study. Signed in, the Reels
+  tab of any account shows views, so from 2027-01-01 those are used. Before that,
+  follower counts were not checked, so a big account can lift a weak video. Compare reels on the same subject first.
 - Each reel was watched as 14 frames (0, 0.5, 1, 2, 3, 5 and 8 seconds, then
   spread to the end), not with sound.
 - Link: `https://www.instagram.com/reel/<ID>/`
@@ -114,6 +114,34 @@ this list for the ID before you open a reel, and add a row for each new one.
 | [Dgxc1tFRnkB](https://www.instagram.com/reel/Dgxc1tFRnkB/) | artillerytrades | 24 / 13 | 35 s | Trading practice app, well made | Good videos, few likes: the topic is weak here |
 | [DhAcvH7Tegj](https://www.instagram.com/reel/DhAcvH7Tegj/) | wickfy.io | 60 / 8 | 18 s | "Duolingo but for trading" | Show such an app through a stronger topic: work, a joke, a famous thing |
 
+## Studied on 2027-01-01
+
+Small accounts with one Windows tool, by views. Look at the spread inside one
+account: the same people made both the hit and the miss.
+
+| ID | Account (followers) | Views | Length | What it does | Lesson |
+| --- | --- | --- | --- | --- | --- |
+| [DhMH-8_ic_4](https://www.instagram.com/reel/DhMH-8_ic_4/) | gola.launcher (5.1K) | 419K | 64 s | "Rusty Files, Arke or File Pilot?" as an answer to a comment. Three timed tests against Explorer, one real catch, a score table, "Which one are you running?" | An honest test of apps people know, longer than any rule here allows. Not about its own product. |
+| [DhOKd52i1cu](https://www.instagram.com/reel/DhOKd52i1cu/) | gola.launcher | 225K | 61 s | "Chrome eats your RAM. Does it?" Four browsers, four tests, a table | Same format, a belief everybody holds, put to the test |
+| [Dho2o_fNqR7](https://www.instagram.com/reel/Dho2o_fNqR7/) | gola.launcher | 58K in 14 h | 47 s | "VLC froze. mpv didn't." Both running from frame 0, "Picked by 14 of you", ends on two buttons | The result is the hook. Comments choose the next test. |
+| [DhjaR-0t3SU](https://www.instagram.com/reel/DhjaR-0t3SU/) | gola.launcher | 4,012 | 18 s | "who needs a taskbar?", a beautiful demo of its own launcher | The miss: 100 times fewer views than the tests |
+| [DhowX7tJTYD](https://www.instagram.com/reel/DhowX7tJTYD/) | installember (2.5K) | 176K in 15 h | 20 s | "I sent one screenshot. Everyone lost it. Then Mom saw it." The app's own notifications tell the story | A story told inside the product. People share the joke. |
+| [DhfxEoSOSZs](https://www.instagram.com/reel/DhfxEoSOSZs/) | installember | 101K | 20 s | "your windows in 2026 / 2027", a slider over the whole picture, room and sky included, then a countdown of five steps | A slider alone is not enough: the date, the whole room changing and the countdown carry it |
+| [DhlsaTfvr4t](https://www.instagram.com/reel/DhlsaTfvr4t/) | twocode.nl (4.2K) | 73K | 30 s | "Does your Windows look like this?", then glass in three steps | Starts on the viewer's own desktop. Has the "AI content" label, so the label does not stop a reel. |
+| [DhiB0P2vvme](https://www.instagram.com/reel/DhiB0P2vvme/) | nexttab (12.5K) | 89K | 28 s | "Windows 11 needs 64 GB. This free OS: 12 GB." Blocks fall on a laptop until it breaks | One number of a giant against one of the small one |
+
+Seen by likes only, because the videos did not load any more:
+
+| ID | Account | Likes / comments | What it is |
+| --- | --- | --- | --- |
+| [DhEoeI-BmOt](https://www.instagram.com/reel/DhEoeI-BmOt/) | githubsignals | 3,417 / 123 | "A tiny native TradingView alternative that needs no login", 43.5 s |
+| [DhaqARABrIN](https://www.instagram.com/reel/DhaqARABrIN/) | axe.chekman | 1,707 / 75 | "Cancel TradingView Plus", the same app |
+| [DgXUw_dzx9X](https://www.instagram.com/reel/DgXUw_dzx9X/) | bhupesh.thukral | 948 / 740 | Another free TradingView alternative |
+| [DhbUP9jt8HF](https://www.instagram.com/reel/DhbUP9jt8HF/) | brodyautomates | 13,578 / 23,382 | Agent system on a screen, "Comment OS" |
+| [DgrtJ1OJ34-](https://www.instagram.com/reel/DgrtJ1OJ34-/) | codebyraydoan | 8,728 / 3,211 | How to build your first agent team |
+| [Dff39V1vpj7](https://www.instagram.com/reel/Dff39V1vpj7/) | murphmaxxing | 7,612 / 9,935 | "Opus plans, Haiku does the work", Comment PROMPT |
+| [Dg35rL_oOBJ](https://www.instagram.com/reel/Dg35rL_oOBJ/) | febrianrkk | 1,855 / 55 | VS Code against Zed, loading side by side |
+
 ## Our own first four
 
 Posted on 2026-12-26 and 27 from an account without followers, read on 2026-12-29.
@@ -130,6 +158,25 @@ No comments and no new followers. All views came from people who do not follow
 the account, so this is Instagram's first test audience, and nobody got as far
 as the request at the end. The famous name held people longest. The quiz asked
 for work before anybody cared.
+
+## All twelve of our own
+
+Read on 2027-01-01. Watch time is total watch time divided by views.
+
+| Product | First round, 24 to 29 s | Later rounds, 9 to 14 s | Views |
+| --- | --- | --- | --- |
+| Code editor | 4.6 s | 3.5 and 3.6 s (the same reel, posted twice) | 179, 125, 138 |
+| Windows look | 3.6 s | 3.7 and 3.4 s | 153, 181, 144 |
+| Agents | 3.1 s | 2.6 and 2.5 s | 169, 110, 114 |
+| Trading practice | 2.1 s | 1.8 and 1.9 s | 58, 21, 60 |
+
+- Half the length, rooms, sliders and new hooks did not change the watch time.
+  The subject did.
+- Views stop after a few hours, at the first test audience.
+- The second reel of a pair is not punished: the Windows look came second twice
+  and beat the first one both times. The trading reel was the weak one.
+- One comment and one new follower in total, both from "This is your taskbar.
+  This is mine."
 
 ## Found but not studied yet
 

@@ -10,4 +10,7 @@
   the profile grid, and warnings when a reel starts slowly.
 - A rendered room with a monitor for the product to play on, and a before/after
   slider.
+- A third style, test: known apps against the clock, with the result as the hook.
+- Lessons from our first twelve posted reels: the subject decides more than the
+  editing, shorter ends, captions with substance.
 - A log of the Instagram reels the hook patterns come from.

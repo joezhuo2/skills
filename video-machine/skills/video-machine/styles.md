@@ -1,6 +1,6 @@
 # Styles
 
-What about 60 studied reels that did well have in common, and what the ones that failed did. Based on likes and comments only; Instagram does not show views or followers there.
+What about 70 studied reels that did well have in common, and what the ones that failed did. The older ones are judged by likes and comments, those from 2027 on by views and followers.
 
 ## Hook patterns
 
@@ -8,6 +8,10 @@ Write five from different rows. Fill them with true things only.
 
 | Pattern | Shape | Works when |
 | --- | --- | --- |
+| The result | "VLC froze. mpv didn't." Both already running on frame 0. | You tested something people use every day |
+| A belief, tested | "Chrome eats your RAM. Does it?" | Everybody repeats it, nobody measured it |
+| A story inside the product | "I sent one screenshot. Everyone lost it. Then Mom saw it." The product's own messages tell it. | It has messages, notes or notifications. People share the joke, not the app. |
+| The date | "Your desktop in 2026 / 2027" | New year, back to school, a launch everybody talks about |
 | Not that | "This is not [famous thing]." The product looks like it. | It looks or works like something everybody knows |
 | One person | "One developer rebuilt [thing] from scratch." | It is true, and the thing is known to be huge |
 | Giant worried | "[Company] should be worried." then the number | There is a big measured difference |
@@ -25,6 +29,25 @@ Write five from different rows. Fill them with true things only.
 A strong hook has a known subject, a surprise, and proof in the same frame. Weak ones: the product's name, "check out this tool", "I built an app", a question nobody asks, a feature.
 
 **Pick the angle by what people already watch.** Before you write, look up three reels about the product's topic and compare their likes. Desktop looks, personal agent systems, famous editors and Rust get thousands; an app for practicing trades gets tens, however good the video. If the topic is weak, show the product through a stronger one: work, a joke, a look, a famous rival.
+
+## Test
+
+Real apps, the same job, a clock on each. The strongest format in the study for a small account: one maker of a Windows launcher got 58,000 to 419,000 views with such tests, and 4,000 with a beautiful film of the launcher itself.
+
+| Part | What |
+| --- | --- |
+| 0 to 3 s | The result in at most 6 words over two apps already running, their icons and names |
+| Each test, 6 to 12 s | Its title ("Open 100,000 files"), all apps at once in rows, a clock on each that stops when that app is done. Speed up long waits and write the factor on the picture. |
+| One test you lose | Your product must lose at least one, or nobody believes the rest |
+| The catch | One honest problem of the winner, shown, 3 s |
+| The end, 2 to 4 s | A table of all results, the best of each column marked, and "Which one are you on?" |
+
+- Famous names first. Your product is one row among the others, and its name is said once.
+- The same computer, the same files, a fresh start each time, default settings, at least 3 runs, the middle one shown. Versions, runs and the computer stand in small print and in the caption.
+- Film what you measure. A clock may only run as long as the app really took.
+- Rivals' names and icons only to say which app it is. No joke about the people who make or use it.
+- Measure **before** you write the hook. If your product loses most of it, make the video about the winner, or make another one.
+- Let the comments choose the next test.
 
 ## Reach
 
@@ -63,6 +86,8 @@ For small, charming or visual things. 7 to 12 s, no voice. One line of text on t
 
 ## On a desk
 
+A room and a slider alone did not help us (181 views), while a rival with the same room and slider got 101,000. Its whole picture changed with the slider, sky and lamp included, it had a date as its hook, and a countdown of five steps.
+
 For anything on a computer screen that is nice to look at: a monitor in a room, made with `room.mjs` (see SKILL.md). 9 to 14 s, often without a voice.
 
 1. The wide view first, with the picture on the screen **already moving**: a slider, a cursor, a live scene. A still or blank monitor lost everybody, in the same kind of room.
@@ -74,6 +99,9 @@ For anything on a computer screen that is nice to look at: a monitor in a room, 
 - For a before and after, both sides show the same screen at the same moment. Draw the old side yourself if you must, and say so in small print.
 
 ## What failed
+
+- A polished demo of your own unknown app, however pretty: 21 to 181 views for us, 4,000 for an account whose tests get 400,000.
+- Practicing trades as a subject: 21 to 60 views in three tries. The same kind of app as "a free, native TradingView" gets thousands of likes for others.
 
 - Words only, or drawn blocks and bars instead of the app: 24 to 364 likes, even with a good topic. Numbers may lie on top of the running product, never replace it.
 - A first second that is empty, dark, a logo, a keyboard or a fade in.
