@@ -171,7 +171,8 @@ You cannot hear. Say that voice and music were measured, not heard, and ask the 
 
 Only when the user asks for it, or when no pattern in [styles.md](styles.md) fits the product.
 
-- The user's list is `_studied.md` in the posts folder of their notes: the Studied tab of The Signal in the Luna app. Ask where it is if you cannot find it, and make no second list. Read it before you write hooks too, since it holds what worked and what to try next.
+- If the user's notes have a `reels` folder with a `_guide.md`, such as `career/reels/`, read the guide first and follow it. Put new rules, results and studied reels there in the same turn.
+- The user's list is `_studied.md` in that folder, or in the posts folder in older setups: the Studied tab of The Signal in the Luna app. Ask where it is if you cannot find it, and make no second list. Read it before you write hooks too, since it holds what worked and what to try next.
 - Skip every reel whose ID is in it, and reels older than 30 days, because their trend may be over.
 - Add each studied reel above the first `## ` heading: `## https://www.instagram.com/reel/ID/`, then one line each for `- from:`, `- numbers:`, `- studied: YYYY-MM-DD`, `- lasts:` (always, or trend when it depends on the moment), `- about:`, `- works:`, `- use:` and `- next:`. Never invent a number.
 

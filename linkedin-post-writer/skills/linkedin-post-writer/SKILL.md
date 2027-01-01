@@ -191,7 +191,9 @@ The rules above shape the post. These make it sound like Joe.
 
 ## Posts by others
 
-If the notes hold a `_studied.md` in the posts folder (the Studied tab of The Signal in the Luna app), it lists every post by other people that was studied, with why it worked and what to try. Search it for `linkedin` before drafting, and borrow the hook and the structure, never the words. When you study a new post, add it there in the same format, and never study one that is listed.
+If the notes have a `linkedin` folder with a `_guide.md`, such as `career/linkedin/`, read the guide first and follow it. It names the notes that hold the rules, findings, queue and studied posts, and its rules win over this skill. Put every new rule, finding, rating and studied post there in the same turn, and make no second list.
+
+Its `_studied.md` (the Studied tab of The Signal in the Luna app, in the posts folder in older setups) lists every post by other people that was studied, with why it worked and what to try. Read it before drafting, and borrow the hook and the structure, never the words. When you study a new post, add it there in the same format, and never study one that is listed.
 
 ## Where the numbers come from
 
