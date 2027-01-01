@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0] - 2027-01-01
+
+- Hooks no longer aim for 6 words. They use the fewest words that keep the number, date or name that makes them odd.
+- Each post gets one goal first: a story for reactions and comments, or a reference for saves and reposts.
+- A failure only works as a hook when the first two lines also show that something turned, with a date or a number.
+- The study has a second round: about 1,500 more posts, with results for small accounts.
+
 ## [0.3.0] - 2026-12-31
 
 - Hooks aim for 6 words or fewer, with 10 as the limit.
