@@ -1,0 +1,30 @@
+{
+  "name": "video-machine",
+  "version": "0.1.1",
+  "description": "Claude Code skill that makes reels and short demo videos: records the real product, writes the hook, adds voice, captions and music, and checks the result.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joezhuo2/skills.git",
+    "directory": "video-machine"
+  },
+  "bin": {
+    "video-machine": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    ".claude-plugin"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-plugin",
+    "skill",
+    "video",
+    "reels"
+  ]
+}

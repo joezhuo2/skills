@@ -1,7 +1,7 @@
 <h1 align="center">video-machine</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1.0-orange" alt="version 0.1.0">
+  <a href="https://www.npmjs.com/package/video-machine"><img src="https://img.shields.io/npm/v/video-machine?logo=npm&color=orange" alt="npm version"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows | macOS | Linux">
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node-22%2B-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 22+"></a>
@@ -25,7 +25,13 @@
 
 ## Install
 
-Run these inside Claude Code, then restart it:
+Run this in a terminal, then restart Claude Code:
+
+```bash
+npx video-machine
+```
+
+Or run these inside Claude Code:
 
 ```
 /plugin marketplace add joezhuo2/skills

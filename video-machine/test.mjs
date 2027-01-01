@@ -1,6 +1,12 @@
 import assert from 'node:assert'
+import { readFileSync } from 'node:fs'
 import { coverSpec, frame, groups, moves, pace, place, seams, slide, laps, late } from './skills/video-machine/reel.mjs'
 import { screenBox } from './skills/video-machine/room.mjs'
+
+const read = (f) => readFileSync(new URL(f, import.meta.url), 'utf8')
+const pkg = JSON.parse(read('package.json'))
+assert.equal(JSON.parse(read('.claude-plugin/plugin.json')).version, pkg.version, 'plugin.json version matches package.json')
+assert.equal(read('CHANGELOG.md').match(/^## \[(\d.+?)\]/m)[1], pkg.version, 'latest changelog release matches package.json')
 
 const speech = (text, step = 0.3) => text.split(' ').map((w, i, all) => ({ w, s: i * step, e: (i + 1) * step, end: i === all.length - 1 }))
 const text = (words) => groups(words).map((g) => g.words.map((w) => w.w).join(' '))
