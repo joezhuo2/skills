@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Studied reels are kept in the user's own list, the Studied tab of The Signal in
+  Luna. `study/reels.md` is closed.
 - First version of the skill: reach and developer reels from a real recording,
   with voice, captions, music, sound effects and automatic checks.
 - A recorder for web pages and web apps that takes every frame at its own

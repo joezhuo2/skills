@@ -87,7 +87,8 @@ All in [`skills/video-machine`](skills/video-machine):
 | `record.ps1` | Records one window on Windows |
 
 The hook patterns come from [`study/reels.md`](study/reels.md), a log of the
-reels that were studied.
+reels that were studied. Newer ones go into your own list, which can be the
+Studied tab of The Signal in [Luna](https://github.com/joezhuo2/luna).
 
 ## Demo videos
 

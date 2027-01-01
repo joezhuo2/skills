@@ -167,6 +167,14 @@ Look at the pictures from `--look`, `build/first.jpg` and `build/sheet.jpg` at p
 
 You cannot hear. Say that voice and music were measured, not heard, and ask the user to listen once.
 
+## Study more reels
+
+Only when the user asks for it, or when no pattern in [styles.md](styles.md) fits the product.
+
+- The user's list is `_studied.md` in the posts folder of their notes: the Studied tab of The Signal in the Luna app. Ask where it is if you cannot find it, and make no second list. Read it before you write hooks too, since it holds what worked and what to try next.
+- Skip every reel whose ID is in it, and reels older than 30 days, because their trend may be over.
+- Add each studied reel above the first `## ` heading: `## https://www.instagram.com/reel/ID/`, then one line each for `- from:`, `- numbers:`, `- studied: YYYY-MM-DD`, `- lasts:` (always, or trend when it depends on the moment), `- about:`, `- works:`, `- use:` and `- next:`. Never invent a number.
+
 ## 7. Hand over
 
 Give the user the file, and for each video:

@@ -1,7 +1,9 @@
 # Reel study log
 
-Every Instagram reel studied for this skill, so none is studied twice. Check
-this list for the ID before you open a reel, and add a row for each new one.
+The Instagram reels this skill was written from. The log is closed: new reels go
+into the user's own list, see "Study more reels" in
+[SKILL.md](../skills/video-machine/SKILL.md). Check both for the ID before you
+open a reel, so none is studied twice.
 
 - Likes and comments are as shown on the day of the study. Signed in, the Reels
   tab of any account shows views, so from 2027-01-01 those are used. Before that,
