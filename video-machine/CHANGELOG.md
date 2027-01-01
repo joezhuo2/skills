@@ -17,4 +17,5 @@
   a clock would not finish inside its shot.
 - Lessons from our first twelve posted reels: the subject decides more than the
   editing, shorter ends, captions with substance.
+- How to time known apps against each other from film, and the mistakes to avoid.
 - A log of the Instagram reels the hook patterns come from.

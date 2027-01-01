@@ -87,3 +87,18 @@ Take a still from the start, the middle and the end and look at each at full siz
 - No personal data anywhere, also in titles, paths, status bars and lists?
 
 Do a take again instead of hiding a mistake with an effect. Record 2 to 3 s more than you need. A moment that changes only one thing on screen needs a camera move toward it.
+
+## Time apps against each other
+
+For the test style. What went wrong for us, and what to do:
+
+- **Film every run** in front of a plain full-screen backdrop that changes color at the moment of the start, and read the times from the frames. Count from that color to the first frame where the content is complete.
+- **Judge only the content area** (the code, the chart, the file list), not the whole picture. A pop-up that closed late once turned 3.3 s into 13.4 s.
+- **Look at one take of each app before you believe any number.** One app showed only its installer, one was hidden behind the backdrop, and one showed an empty tab.
+- **Start the app from its own thread.** The call can block for half a second, and the window then waits behind the backdrop.
+- **Throw away the first run,** take at least 3 more, and use the median. Show a take that lies close to it.
+- **Measure only on a quiet computer:** processor under 15%, nothing compiling, nobody at the mouse. Hide the backdrop while you wait.
+- **Keep it equal:** new profiles, the same file and window size, no extensions. Say in the caption what was off, and what the memory figure counts.
+- **Never close or film the user's own running copy.** Start yours from another folder or with its own data folder.
+- **Installers with terms:** leave them to the user, or leave that app out.
+- **Report the test the product loses.** Ours opened a large log slower than a rival, and the reel says so.

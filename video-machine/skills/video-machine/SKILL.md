@@ -56,7 +56,7 @@ They are different videos, not one compromise. If the user names none, make a te
 
 ## 4. Record
 
-Follow capture.md. In short: the real app, **demo data that is itself worth watching**, a tall window, large text, 60 fps, and a still of every take checked for personal data before it is used.
+Follow capture.md. In short: the real app, **demo data that is itself worth watching**, a tall window, large text, 60 fps, and a still of every take checked for personal data before it is used. To time apps against each other, read its last section first.
 
 ## 5. Put it together
 
